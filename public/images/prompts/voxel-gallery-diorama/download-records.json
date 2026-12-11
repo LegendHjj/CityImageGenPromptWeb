@@ -1,0 +1,26 @@
+[
+  {
+    "example": 1,
+    "file": "before.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:StarBucksCoffee.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/StarBucksCoffee.JPG",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/StarBucksCoffee.JPG/960px-StarBucksCoffee.JPG",
+    "bytes": 111597
+  },
+  {
+    "example": 2,
+    "file": "before-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Flatiron_Building_by_Anthony-delanoix-14635.jpg/960px-Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "bytes": 138657
+  },
+  {
+    "example": 3,
+    "file": "before-3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_in_Singapore_%28Unsplash%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Building_in_Singapore_%28Unsplash%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Building_in_Singapore_%28Unsplash%29.jpg/960px-Building_in_Singapore_%28Unsplash%29.jpg",
+    "bytes": 155010
+  }
+]

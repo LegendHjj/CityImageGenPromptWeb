@@ -1,0 +1,56 @@
+[
+  {
+    "example": 1,
+    "originalPreviewDimensions": [
+      960,
+      641
+    ],
+    "cropBox": [
+      0,
+      1,
+      960,
+      641
+    ],
+    "topDimensions": [
+      960,
+      640
+    ],
+    "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+  },
+  {
+    "example": 2,
+    "originalPreviewDimensions": [
+      960,
+      640
+    ],
+    "cropBox": [
+      0,
+      0,
+      960,
+      640
+    ],
+    "topDimensions": [
+      960,
+      640
+    ],
+    "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+  },
+  {
+    "example": 3,
+    "originalPreviewDimensions": [
+      960,
+      625
+    ],
+    "cropBox": [
+      100,
+      0,
+      850,
+      500
+    ],
+    "topDimensions": [
+      960,
+      640
+    ],
+    "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+  }
+]

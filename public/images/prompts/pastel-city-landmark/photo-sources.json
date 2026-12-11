@@ -1,0 +1,35 @@
+[
+  {
+    "example": 1,
+    "subject": "Himeji Castle",
+    "author": "Drivephotographer",
+    "date": "2020-12-29",
+    "camera": "Xiaomi Mi 9",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle.jpg",
+    "originalFile": "before.jpg",
+    "provenance": "Own work, camera EXIF and CC0 verified on Commons. Full original JPEG reused byte-for-byte from isometric-travel-journal/before.jpg."
+  },
+  {
+    "example": 2,
+    "subject": "Tower Bridge, London",
+    "author": "Andy Li (Onthewings)",
+    "date": "2025-03-15",
+    "camera": "Google Pixel 8 Pro",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_2025-03-15.jpg",
+    "originalFile": "before-2.jpg",
+    "provenance": "Own work, camera EXIF and CC0 verified on Commons. Full original JPEG reused byte-for-byte from isometric-travel-journal/before-2.jpg."
+  },
+  {
+    "example": 3,
+    "subject": "Belém Tower, Lisbon",
+    "author": "E.3",
+    "date": "2014-06-22",
+    "camera": "Apple iPhone 5",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_in_the_Evening.jpg",
+    "originalFile": "before-3.jpg",
+    "provenance": "Own work, camera EXIF and CC0 verified on Commons; VRT permission ticket 2018122210004452. Full original JPEG reused byte-for-byte from isometric-travel-journal/before-3.jpg."
+  }
+]

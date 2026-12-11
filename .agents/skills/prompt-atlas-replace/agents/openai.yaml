@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replace a Prompt Atlas Entry"
+  short_description: "Replace a bilingual Prompt Atlas entry and its examples"
+  default_prompt: "Use $prompt-atlas-replace to replace [existing entry title] with my new prompt and create its before/after examples."

@@ -1,0 +1,26 @@
+[
+  {
+    "example": 1,
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Amsterdam_Canal_%2849000703426%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amsterdam_Canal_%2849000703426%29.jpg/960px-Amsterdam_Canal_%2849000703426%29.jpg",
+    "camera": "ILCE-6000",
+    "bytes": 213111
+  },
+  {
+    "example": 2,
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg/960px-Cat_in_a_bay_%28Unsplash%29.jpg",
+    "camera": "X-Pro2",
+    "bytes": 160923
+  },
+  {
+    "example": 3,
+    "page": "https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Morisekinoshita_Station_20261015.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Morisekinoshita_Station_20261015.jpg/960px-Morisekinoshita_Station_20261015.jpg",
+    "camera": "Canon EOS M200",
+    "bytes": 194802
+  }
+]

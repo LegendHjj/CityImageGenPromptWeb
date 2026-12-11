@@ -1,0 +1,99 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "preparedPhotoPixelSha256": "05c98096df0fb9cba23897d3d54a8dd4602c24d6ed6ed23b4f51ee6bd10e86f6",
+    "topPixelSha256": "05c98096df0fb9cba23897d3d54a8dd4602c24d6ed6ed23b4f51ee6bd10e86f6",
+    "topPixelsIdenticalToPreparedPhoto": true,
+    "photoPreparation": {
+      "example": 1,
+      "originalPreviewDimensions": [
+        960,
+        641
+      ],
+      "cropBox": [
+        0,
+        1,
+        960,
+        641
+      ],
+      "topDimensions": [
+        960,
+        640
+      ],
+      "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+    },
+    "encoding": "lossless WebP",
+    "bytes": 1545842,
+    "finalRoadRepair": "Selected lower half of native seam-repair output; upper prepared source photo restored unchanged."
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "preparedPhotoPixelSha256": "d8a0a2b3c743b217ba123c8b0cf4342c8e1e3a95a1519794e1d10883451a3774",
+    "topPixelSha256": "d8a0a2b3c743b217ba123c8b0cf4342c8e1e3a95a1519794e1d10883451a3774",
+    "topPixelsIdenticalToPreparedPhoto": true,
+    "photoPreparation": {
+      "example": 2,
+      "originalPreviewDimensions": [
+        960,
+        640
+      ],
+      "cropBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "topDimensions": [
+        960,
+        640
+      ],
+      "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+    },
+    "encoding": "lossless WebP",
+    "bytes": 1787806
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "preparedPhotoPixelSha256": "5f5d66fce8860172a65a4926eb940f4c976d6f7cb1cc68cd06c4852580f6941a",
+    "topPixelSha256": "5f5d66fce8860172a65a4926eb940f4c976d6f7cb1cc68cd06c4852580f6941a",
+    "topPixelsIdenticalToPreparedPhoto": true,
+    "photoPreparation": {
+      "example": 3,
+      "originalPreviewDimensions": [
+        960,
+        625
+      ],
+      "cropBox": [
+        100,
+        0,
+        850,
+        500
+      ],
+      "topDimensions": [
+        960,
+        640
+      ],
+      "operation": "Proportional 3:2 crop and uniform resize only; no color changes or retouching"
+    },
+    "encoding": "lossless WebP",
+    "bytes": 1952784
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "topPanelHeight": 636,
+    "lowerPanelHeight": 644,
+    "gapPixels": 0,
+    "sourcePixelSha256": "f0803188d1b4f9a5aa4470844c8f2062846e1674891baf720e4e5e4e560ddb8c",
+    "topPixelSha256": "f0803188d1b4f9a5aa4470844c8f2062846e1674891baf720e4e5e4e560ddb8c",
+    "topPixelsIdentical": true,
+    "originalDownloadedBytesSha256": "08511b79f2d40ac9b2e5d566ea7d026f87b69a7fceb9b42a0d3cddce933ec60e",
+    "backgroundHex": "#F7F3EC",
+    "lowerCornerRgb": [
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ]
+    ],
+    "nativeArtMode": "RGBA",
+    "nativeArtSize": [
+      1536,
+      1024
+    ],
+    "photoOperation": "None: full downloaded photo preview copied without crop/stretch/recolor/resynthesis",
+    "lowerOperation": "RGBA artwork proportionally fit onto exact opaque cream background; 1/255-alpha resampling dust discarded",
+    "encoding": "lossless WebP",
+    "bytes": 873654
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "topPanelHeight": 640,
+    "lowerPanelHeight": 640,
+    "gapPixels": 0,
+    "sourcePixelSha256": "0471fb6b05ad4c83837f48e74e3fcbb3b48951c901f924f50ac8157a26459afa",
+    "topPixelSha256": "0471fb6b05ad4c83837f48e74e3fcbb3b48951c901f924f50ac8157a26459afa",
+    "topPixelsIdentical": true,
+    "originalDownloadedBytesSha256": "d5cf1921f3dcebb37e03f940efcc69c26f4bb4afc80b3cde900213447719a199",
+    "backgroundHex": "#F7F3EC",
+    "lowerCornerRgb": [
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ]
+    ],
+    "nativeArtMode": "RGBA",
+    "nativeArtSize": [
+      1536,
+      1024
+    ],
+    "photoOperation": "None: full downloaded photo preview copied without crop/stretch/recolor/resynthesis",
+    "lowerOperation": "RGBA artwork proportionally fit onto exact opaque cream background; 1/255-alpha resampling dust discarded",
+    "encoding": "lossless WebP",
+    "bytes": 783694
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "topPanelHeight": 640,
+    "lowerPanelHeight": 640,
+    "gapPixels": 0,
+    "sourcePixelSha256": "b229f71e7978fb363e81ea10f968fccdb0c64da658c064bb6691fe38799d435d",
+    "topPixelSha256": "b229f71e7978fb363e81ea10f968fccdb0c64da658c064bb6691fe38799d435d",
+    "topPixelsIdentical": true,
+    "originalDownloadedBytesSha256": "d8fee983a5621568b9e77994ce4cb548d37a03c8be4625ce3ea34c255aa5a6a0",
+    "backgroundHex": "#F7F3EC",
+    "lowerCornerRgb": [
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ],
+      [
+        247,
+        243,
+        236
+      ]
+    ],
+    "nativeArtMode": "RGBA",
+    "nativeArtSize": [
+      1536,
+      1024
+    ],
+    "photoOperation": "None: full downloaded photo preview copied without crop/stretch/recolor/resynthesis",
+    "lowerOperation": "RGBA artwork proportionally fit onto exact opaque cream background; 1/255-alpha resampling dust discarded",
+    "encoding": "lossless WebP",
+    "bytes": 1183842
+  }
+]

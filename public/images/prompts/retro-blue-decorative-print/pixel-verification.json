@@ -1,0 +1,104 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "sourceDimensions": [
+      960,
+      640
+    ],
+    "nativeIllustrationDimensions": [
+      1086,
+      1448
+    ],
+    "insetBounds": [
+      744,
+      1128,
+      936,
+      1256
+    ],
+    "insetWidth": 192,
+    "insetHeight": 128,
+    "insetWidthPercent": 20,
+    "marginRight": 24,
+    "marginBottom": 24,
+    "keylineWidth": 4,
+    "originalPhotoBytesSha256": "ec9c6687f505b42f81b7cfe677f77d0d17e313e8da9039242dbdbb1483e1b956",
+    "expectedResizedPhotoPixelSha256": "c546f00495cd42c4648de77b84d28778c01c15e8d58056fc4e155b32356a6cf6",
+    "savedInsetPixelSha256": "c546f00495cd42c4648de77b84d28778c01c15e8d58056fc4e155b32356a6cf6",
+    "insetPixelsMatchProportionalSourceResize": true,
+    "photoOperation": "Full source photograph proportionally resized only; no crop/recolor/resynthesis/retouching",
+    "encoding": "lossless WebP",
+    "bytes": 1866126
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "sourceDimensions": [
+      960,
+      720
+    ],
+    "nativeIllustrationDimensions": [
+      1086,
+      1448
+    ],
+    "insetBounds": [
+      744,
+      1112,
+      936,
+      1256
+    ],
+    "insetWidth": 192,
+    "insetHeight": 144,
+    "insetWidthPercent": 20,
+    "marginRight": 24,
+    "marginBottom": 24,
+    "keylineWidth": 4,
+    "originalPhotoBytesSha256": "b4d2bed0e6a7a153374413aa4bce81a62de053927a1fd4506ad677f99faa98d1",
+    "expectedResizedPhotoPixelSha256": "f3c2e99547846a5856e505d9673e0780d3d7a52eb863308745150899dfb82790",
+    "savedInsetPixelSha256": "f3c2e99547846a5856e505d9673e0780d3d7a52eb863308745150899dfb82790",
+    "insetPixelsMatchProportionalSourceResize": true,
+    "photoOperation": "Full source photograph proportionally resized only; no crop/recolor/resynthesis/retouching",
+    "encoding": "lossless WebP",
+    "bytes": 1541286
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 960,
+    "height": 1280,
+    "aspectRatio": "3:4",
+    "sourceDimensions": [
+      960,
+      640
+    ],
+    "nativeIllustrationDimensions": [
+      1086,
+      1448
+    ],
+    "insetBounds": [
+      744,
+      1128,
+      936,
+      1256
+    ],
+    "insetWidth": 192,
+    "insetHeight": 128,
+    "insetWidthPercent": 20,
+    "marginRight": 24,
+    "marginBottom": 24,
+    "keylineWidth": 4,
+    "originalPhotoBytesSha256": "cbd61cf501a177615ada7f22e0876aa0cc864f349b3f939649d1aa514bb90896",
+    "expectedResizedPhotoPixelSha256": "0e2f41d7bd60c3a8d847f3989be9d78d2e63f519a3f4ece8c08cfff86027b781",
+    "savedInsetPixelSha256": "0e2f41d7bd60c3a8d847f3989be9d78d2e63f519a3f4ece8c08cfff86027b781",
+    "insetPixelsMatchProportionalSourceResize": true,
+    "photoOperation": "Full source photograph proportionally resized only; no crop/recolor/resynthesis/retouching",
+    "encoding": "lossless WebP",
+    "bytes": 1352802
+  }
+]

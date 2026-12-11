@@ -1,0 +1,38 @@
+[
+  {
+    "example": 1,
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg/960px-Cat_in_a_bay_%28Unsplash%29.jpg",
+    "camera": "X-Pro2",
+    "bytes": 160923,
+    "author": "Timothy Meinberg",
+    "date": "2017-04-28",
+    "license": "CC0 1.0",
+    "provenance": "Fujifilm X-Pro2 EXIF; Commons documented pre-5 June 2017 Unsplash CC0 publication."
+  },
+  {
+    "example": 2,
+    "file": "Flower_market_buckets_(Unsplash).jpg",
+    "author": "Alisa Anton",
+    "date": "2017-02-27",
+    "camera": "Sony DSLR-A700",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flower_market_buckets_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flower_market_buckets_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flower_market_buckets_%28Unsplash%29.jpg/960px-Flower_market_buckets_%28Unsplash%29.jpg",
+    "provenance": "Commons documents pre-5 June 2017 Unsplash CC0 publication; source https://unsplash.com/photos/gBaXljNA6HI ; Sony camera EXIF verified."
+  },
+  {
+    "example": 3,
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Amsterdam_Canal_%2849000703426%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amsterdam_Canal_%2849000703426%29.jpg/960px-Amsterdam_Canal_%2849000703426%29.jpg",
+    "camera": "ILCE-6000",
+    "bytes": 213111,
+    "author": "André Silva",
+    "date": "2019-08-08",
+    "license": "CC0 1.0",
+    "provenance": "Sony ILCE-6000 EXIF; Commons FlickreviewR 2 confirmed Flickr CC0 on 2024-04-02."
+  }
+]

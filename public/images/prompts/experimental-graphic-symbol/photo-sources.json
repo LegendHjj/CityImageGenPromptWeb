@@ -1,0 +1,41 @@
+[
+  {
+    "example": 1,
+    "subject": "Tower Bridge, London",
+    "author": "Andy Li (Onthewings)",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_2025-03-15.jpg",
+    "camera": "Google Pixel 8 Pro",
+    "date": "2025-03-15",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before-2.jpg",
+    "reusedFrom": "pastel-city-landmark/before-2.jpg",
+    "afterImage": "after.jpg",
+    "after": "AI-generated one-panel abstract print, informed by the photographed subject."
+  },
+  {
+    "example": 2,
+    "subject": "Flatiron Building, New York City",
+    "author": "Anthony Delanoix",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "camera": "Not recorded on Commons; only resolution metadata retained",
+    "date": "Unknown; published before 2017-03-16",
+    "beforeImage": "/images/prompts/experimental-graphic-symbol/before-2.jpg",
+    "reusedFrom": "voxel-gallery-diorama/before-2.jpg",
+    "afterImage": "after-2.jpg",
+    "after": "AI-generated one-panel abstract print, informed by the photographed subject."
+  },
+  {
+    "example": 3,
+    "subject": "Amsterdam canal",
+    "author": "André Silva",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg",
+    "camera": "Sony ILCE-6000",
+    "date": "2019-08-08",
+    "beforeImage": "/images/prompts/experimental-graphic-symbol/before-3.jpg",
+    "reusedFrom": "korean-flat-illustration/before-2.jpg",
+    "afterImage": "after-3.jpg",
+    "after": "AI-generated one-panel abstract print, informed by the photographed subject."
+  }
+]

@@ -1,0 +1,1728 @@
+[
+  {
+    "id": "f60572db-89c3-4f9b-a555-161a61607ac1",
+    "slug": "minimal-travel-illustration",
+    "title": "Minimal Travel Illustration",
+    "shortDescription": "Transform a real photo into a clean, minimalist travel-style illustration with simplified forms, soft colors, generous negative space, and recognizable architectural details.",
+    "beforeImage": "/images/prompts/minimal-travel-illustration/before.webp",
+    "afterImage": "/images/prompts/minimal-travel-illustration/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/minimal-travel-illustration/before-2.jpg",
+        "afterImage": "/images/prompts/minimal-travel-illustration/after-2.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Create a “real-photo vintage Japanese travel-poster stamp window” artwork for each uploaded travel photo. Output each photo separately; never combine uploads.\nOriginal Photo: Use the original photo as the full-canvas base. Preserve the original subject identity, count, pose, proportions, position, camera angle, perspective, natural lighting, shadows, colors, textures, and spatial relationships. The area outside the artwork window must remain fully photographic and realistic. Do not repaint or stylize the entire image.\nStamp Window: Place one flat, compact postage-stamp-shaped artwork window directly over the core subject area. The stamp must sit precisely on the original subject footprint. Inside the stamp, reinterpret the exact same scene as a vintage Japanese tropical travel poster illustration, inspired by classic Okinawa tourism posters.\nArtwork Style: The illustration should resemble a clean 1960s–1980s Japanese travel poster rather than modern anime. Use:\n- simplified hand-painted shapes\n- clean graphic silhouettes\n- subtle vintage ink outlines\n- flat poster-like color blocks\n- slightly faded but vibrant tropical colors\n- turquoise / cyan skies and water\n- warm coral, orange, cream, and muted green accents\n- soft vintage print grain\n- lightly weathered paper texture\n- simplified clouds, vegetation, architecture, roads, and landscapes\n- elegant graphic composition with generous areas of calm color\n  The result should feel like a premium vintage Japanese tourism poster printed onto a postage stamp, with a nostalgic, artistic, slightly retro atmosphere.\n  Important: Do not make the illustration look like contemporary anime, manga, comic-book art, 3D rendering, vector clip art, or heavily detailed digital painting. Avoid excessive linework. Prioritize large, beautiful graphic shapes and atmospheric color fields, similar to a classic Japanese destination poster.\n  Scene Continuity: The illustrated stamp must depict the exact same moment and composition as the photograph underneath. Keep the subject count, position, scale, pose, direction, perspective, horizon, architecture, landscape, and major visual elements unchanged.\n  Important edges such as roads, sidewalks, waterlines, buildings, vehicles, people, trees, and horizons must connect naturally across the stamp boundary. Do not move, duplicate, resize, or reinterpret the subject.\n  Stamp Proportion: Use only:\n- Vertical 3:4 for people, towers, vertical architecture, or vertically oriented scenes.\n- Horizontal 4:3 for vehicles, boats, buildings, stalls, coastlines, landscapes, or wider scenes.\n  Keep the stamp moderate in size, approximately 42–50% of the full image height for vertical stamps or 44–54% of the full image width for horizontal stamps. Leave clear photographic breathing room around the stamp.\n  Perforation: Add clean, evenly spaced postage-stamp perforations on all four sides. The stamp should lie completely flat against the photograph.\n  No thickness, drop shadow, curling, perspective distortion, floating-card effect, tilted paper, or 3D appearance.\n  Graphic Treatment Inside Stamp: Simplify the photograph into approximately 4–6 dominant colors while maintaining the most recognizable colors and visual characteristics of the original scene. Use broad flat shapes, subtle tonal variation, vintage print imperfections, and restrained grain.\n  Preserve approximately 35–60% of the stamp interior as calm sky, water, pavement, architectural surfaces, or other simple color fields. The composition should feel spacious and elegant rather than busy.\n  Typography: No added text whatsoever.\n  Do not generate titles, captions, labels, descriptions, dates, logos, location names, Japanese characters, English words, numbers, stamps, badges, or decorative typography.\n  Any text that already physically exists in the original photograph may remain exactly as it appears and should not be artificially translated, redesigned, or replaced.\n  Overall Aesthetic: Premium vintage Japanese travel poster × Okinawa tourism artwork × postage stamp × real photography. The contrast between the photorealistic original scene outside and the stylized vintage travel-poster interpretation inside the stamp should be clear but seamless.\n  Negative: No full-frame illustration, no full-image anime conversion, no collage, no duplicated subject, no changed pose, no changed perspective, no moved objects, no oversized stamp, no elongated stamp, no narrow stamp, no uneven perforations, no rounded card, no drop shadow, no floating paper, no 3D, no modern anime, no manga aesthetic, no photorealistic rendering inside the stamp, no excessive detail, no clutter, no added text, no typography, no logo, no watermark, no UI elements.",
+      "zh": "为每一张上传的旅行照片创建一张「真实照片 × 复古日系旅行海报邮票窗口」风格的艺术作品。\n每张照片必须分别输出，绝对不要把多张上传照片合并在同一张图片中。\n原始照片：\n以原始照片作为整张画布的基础。\n必须保留原始主体的：\n- 身份与外观特征\n- 数量\n- 姿势\n- 比例\n- 位置\n- 相机角度\n- 透视关系\n- 自然光线\n- 阴影\n- 原始色彩\n- 材质纹理\n- 空间关系\n艺术窗口以外的区域必须保持完全真实、摄影感和写实效果。\n不要重新绘制整张照片，也不要把整张照片全部风格化。\n邮票艺术窗口：\n在照片的核心主体区域上方，放置一个平整、紧凑的「邮票形艺术窗口」。\n邮票必须准确覆盖在原始主体所在的位置，与原始主体的轮廓和占位范围对应。\n在邮票内部，将完全相同的场景重新诠释为：\n复古日本热带旅行海报插画\n整体灵感来自经典的冲绳旅游海报。\n艺术风格：\n插画应更接近干净、优雅的 1960–1980 年代日本旅行海报，而不是现代动漫风格。\n使用以下视觉元素：\n- 简化的手绘造型\n- 干净清晰的图形剪影\n- 细微的复古油墨轮廓\n- 平面海报式色块\n- 略微褪色但仍然鲜明的热带色彩\n- 青绿色 / 青蓝色 / Cyan 色调的天空和水面\n- 温暖的珊瑚色、橙色、奶油色和低饱和绿色点缀\n- 柔和的复古印刷颗粒\n- 轻微做旧的纸张质感\n- 简化的云朵、植物、建筑、道路和自然景观\n- 优雅、留白充足的平面构图\n- 保留大面积安静、干净的色块区域\n最终效果应该像是一张高品质复古日本旅游海报，被印刷在邮票上。\n整体氛围应具有：\n怀旧感 × 艺术感 × 轻微复古感\n重要：\n不要让插画看起来像：\n- 现代日本动漫\n- Manga 漫画\n- 美式漫画\n- Comic Book 风格\n- 3D 渲染\n- 矢量 Clip Art\n- 高度细节化的数码绘画\n避免过多、过密的线条。\n优先使用：\n大型、优美、简洁的图形轮廓 + 大面积具有氛围感的色块。\n整体感觉应该更接近经典的日本旅游目的地宣传海报。\n场景连续性：\n邮票内部的插画必须表现与下方原始照片完全相同的时刻与构图。\n必须保持以下内容不变：\n- 主体数量\n- 主体位置\n- 主体大小\n- 主体姿势\n- 主体朝向\n- 透视关系\n- 地平线\n- 建筑位置\n- 景观结构\n- 主要视觉元素\n不能随意重新设计场景。\n特别是以下重要边缘必须能够自然地跨越邮票边界，与外部真实照片连接：\n- 道路\n- 人行道\n- 水岸线\n- 建筑物\n- 车辆\n- 人物\n- 树木\n- 地平线\n- 山脉轮廓\n- 建筑边缘\n- 其他明显的视觉结构\n不要：\n- 移动主体\n- 复制主体\n- 改变主体大小\n- 改变主体位置\n- 重新设计主体\n- 改变主体姿势\n邮票比例：\n只能使用以下两种比例：\n竖版 3:4：\n适用于：\n- 人物\n- 高塔\n- 垂直建筑\n- 竖向构图\n- 明显偏高的主体\n横版 4:3：\n适用于：\n- 车辆\n- 船只\n- 建筑\n- 摊位\n- 海岸线\n- 风景\n- 宽阔场景\n- 横向构图\n邮票尺寸：\n邮票大小应保持适中，不要过大。\n竖版邮票：\n约占整张图片高度的 42–50%。\n横版邮票：\n约占整张图片宽度的 44–54%。\n邮票四周必须保留明显的真实摄影区域，让照片具有足够的「呼吸空间」。\n不要让邮票几乎覆盖整张照片。\n邮票齿孔：\n在邮票四周加入：\n- 干净\n- 均匀\n- 等距\n- 一致\n的经典邮票齿孔。\n邮票必须完全平贴在照片表面。\n禁止：\n- 厚度\n- 阴影\n- Drop Shadow\n- 翘起纸张\n- 卷曲边缘\n- 透视变形\n- 浮空卡片效果\n- 倾斜纸张\n- 3D 效果\n邮票内部的图形处理：\n将原始照片简化成大约 4–6 种主要颜色。\n但仍然必须保留原始场景最容易辨认的：\n- 主色\n- 视觉特征\n- 建筑颜色\n- 环境颜色\n- 主体颜色关系\n使用：\n- 大面积平面色块\n- 轻微的色调变化\n- 复古印刷瑕疵\n- 克制的颗粒质感\n- 微弱的纸张老化纹理\n邮票内部约 35–60% 的区域应该保留为较为安静、简单的视觉空间，例如：\n- 天空\n- 水面\n- 道路\n- 地面\n- 建筑墙面\n- 屋顶\n- 简化的背景\n- 其他大面积纯净色块\n整个构图应该：\n宽松、优雅、有呼吸感，而不是拥挤和复杂。\n文字排版：\n绝对不要添加任何新文字。\n禁止生成：\n- 标题\n- Caption\n- 标签\n- 描述\n- 日期\n- Logo\n- 地点名称\n- 日文\n- 英文\n- 数字\n- 印章文字\n- Badge\n- 装饰性字体\n- 任何额外 Typography\n如果原始照片中本来就真实存在文字，可以保持原样。\n不要：\n- 翻译它\n- 重新设计它\n- 改写它\n- 替换它\n- 美化成其他字体\n整体美学：\n高品质复古日本旅行海报\n× 冲绳旅游艺术\n× 邮票\n× 真实摄影\n邮票外部：\n保持真实、自然、Photorealistic 的原始照片。\n邮票内部：\n变成风格化的复古日本旅行海报插画。\n两者之间的对比必须明显，但整体连接应该自然、协调、无缝。\nNegative / 禁止出现：\n不要出现：\n- 全画面插画化\n- 整张照片动漫化\n- 全图 Anime 转换\n- 拼贴画\n- Collage\n- 重复主体\n- 多出人物\n- 多出建筑\n- 改变主体姿势\n- 改变透视\n- 移动物体\n- 改变场景结构\n- 超大邮票\n- 过长邮票\n- 过窄邮票\n- 不规则邮票比例\n- 不均匀齿孔\n- 圆角卡片\n- Drop Shadow\n- 浮空纸张\n- 立体纸张\n- 3D 效果\n- 现代 Anime\n- Manga 漫画风\n- Comic 风格\n- 邮票内部写实摄影效果\n- 邮票内部 Photorealistic Rendering\n- 过度细节\n- 过度线条\n- 杂乱画面\n- 额外文字\n- Typography\n- Logo\n- Watermark\n- UI 元素\n最终目标：\n保留一张完整真实的旅行照片，在核心主体区域精准覆盖一个平整的复古日本邮票艺术窗口；邮票内部展示与原照片完全一致的场景和构图，但转换成优雅、简洁、怀旧的日本复古旅游海报插画风格。"
+    },
+    "category": "Illustration",
+    "styles": [],
+    "tags": [],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-23",
+    "featured": false,
+    "notes": "",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@nowinto/post/DdekNfrH1Ug",
+      "author": "@nowinto"
+    },
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "tokyo-miniature",
+    "slug": "photo-paper-editorial",
+    "title": "Photo & Paper Editorial",
+    "shortDescription": "An authentic photo above a small handmade visual poem. A 3:4 editorial poster with equal halves and generous paper negative space.",
+    "beforeImage": "/images/prompts/photo-paper-editorial/before.jpg",
+    "afterImage": "/images/prompts/photo-paper-editorial/after.png",
+    "prompt": {
+      "en": "Create **one independent high-end editorial poster for each uploaded photo**. Never combine photos into a collage; each photo must become a separate poster.\n\n**FORMAT**\nStrict **3:4 vertical composition**, divided horizontally into two exactly equal **50/50 sections**. The two halves should feel visually connected as one refined art-publication cover.\n\n**TOP 50% — ORIGINAL PHOTO**\nPreserve the original photograph as faithfully as possible: **composition, subjects, identity, facial features, body proportions, pose, expression, clothing, objects, spatial relationships, perspective, realistic texture, lighting, shadows, atmosphere, and original color mood**. Apply only subtle premium editorial color grading. Keep it fully **photorealistic and authentic**, never over-retouched or stylized. If needed, naturally extend sky, ground, walls, or environmental background to fit 3:4. **Never stretch, distort, reshape, replace, or alter the main subject.**\n\n**BOTTOM 50% — MINIMAL HAND-DRAWN PAPER ILLUSTRATION**\nExtract the most recognizable **subject, silhouette, proportions, pose, key objects, and narrative relationships** from the photo and reinterpret them as a **minimal hand-drawn paper-cover illustration**. Simplify aggressively; remove unnecessary details while keeping immediate recognition.\n\nUse **delicate imperfect hand-drawn lines, a few bold acrylic-style flat color shapes, rough paper texture, visible brush marks, organic edges, and subtle handmade imperfections**. Keep the illustrated subject **small, centered, and approximately 10–20% of the bottom half**, surrounded by **large negative space**. Use a warm white, off-white, or pale natural paper background, with only a few marks suggesting the environment.\n\n**COLOR**\nExtract the dominant colors from the original photo and reduce them to **no more than 4 restrained, harmonious colors**. Use controlled flat color blocks with subtle paper grain and handmade texture.\n\n**TYPOGRAPHY**\nOptional and minimal: a short title, keyword, location, year, number, or phrase. Keep it understated and editorial, naturally placed within the negative space. **Do not force text if it does not fit.**\n\n**VISUAL DIRECTION**\n**Quiet · Poetic · Refined · Minimal · Innocent · Relaxed · Artistic · Thoughtful · Premium**\nCore concept: **a small subject surrounded by a large amount of empty space**. The result should resemble an **independent art-book cover**, not an advertisement.\n\n**AVOID**\nColored-pencil, crayon, watercolor bleeding, pure line art, complex realistic illustration, heavy oil painting, polished digital illustration, 3D rendering, glossy textures, commercial cartoon aesthetics, cute character design, advertising layouts, generic templates, excessive decoration, busy composition, or excessive typography.\n\n**FINAL PRIORITY**\nTop = **authentic editorial photography**.\nBottom = **small handmade visual poem derived from the same photo**.\nPrioritize **recognition, restraint, negative space, material texture, subtle imperfection, editorial sophistication, and storytelling** over decorative complexity.",
+      "zh": "为每一张上传的照片创作**一张独立的高端编辑风格海报**。绝对不要将多张照片拼成拼贴画；每张照片都必须成为一张单独的海报。\n\n**画面格式**\n严格采用 **3:4 竖版构图**，以水平分界将画面分成上下两个**完全相等、各占 50% 的区域**。上下两部分应在视觉上彼此呼应，如同一张精致完整的艺术出版物封面。\n\n**上半部 50% — 原始照片**\n尽可能忠实地保留原始照片的**构图、主体、身份特征、面部五官、身体比例、姿势、表情、服装、物件、空间关系、透视、真实材质纹理、光线、阴影、氛围及原有色彩情绪**。只进行细微、高级的编辑风格调色。保持完全**真实、自然的摄影质感**，绝不过度修饰或风格化。如有需要，可自然延展天空、地面、墙面或环境背景，以适配 3:4 画面。**绝不可拉伸、扭曲、重塑、替换或改变主要主体。**\n\n**下半部 50% — 极简手绘纸质封面插画**\n从照片中提取最具辨识度的**主体、剪影、比例、姿势、关键物件及叙事关系**，重新诠释为**极简手绘纸质封面插画**。大胆简化，去除不必要的细节，同时保持一眼可辨的特征。\n\n使用**纤细且略带不规则的手绘线条、少量大胆的丙烯风格平涂色块、粗糙纸张纹理、可见笔触、自然边缘以及细微的手工瑕疵**。插画主体须保持**小巧、居中，约占下半部的 10–20%**，四周保留**大量留白**。采用暖白、米白或浅色天然纸张背景，仅以少量笔触暗示环境。\n\n**色彩**\n提取原始照片的主色，精简为**不超过 4 种克制、和谐的颜色**。使用有节制的平面色块，结合细微的纸张颗粒与手工质感。\n\n**文字排版**\n可选，且尽量精简：可以是简短标题、关键词、地点、年份、数字或短语。排版应低调、具有编辑设计感，自然融入留白区域。**如果不适合，就不要强行添加文字。**\n\n**视觉方向**\n**安静 · 诗意 · 精致 · 极简 · 纯真 · 松弛 · 艺术感 · 耐人寻味 · 高级**\n核心概念：**小小的主体，被大面积的空白包围**。成品应像一本**独立艺术书的封面**，而不是广告。\n\n**避免**\n彩色铅笔、蜡笔、水彩晕染、纯线稿、复杂写实插画、厚重油画、过度精修的数码插画、3D 渲染、光滑亮面质感、商业卡通美学、可爱角色设计、广告式排版、通用模板、过度装饰、繁杂构图或过多文字。\n\n**最终优先级**\n上半部 = **真实的编辑风格摄影**。\n下半部 = **源于同一张照片的小幅手工视觉诗**。\n优先考虑**辨识度、克制、留白、材质纹理、细微的不完美、精致的编辑设计感与叙事性**，而非复杂的装饰。"
+    },
+    "category": "Photography",
+    "styles": [
+      "Editorial",
+      "Hand-drawn",
+      "Minimal"
+    ],
+    "tags": [
+      "Editorial",
+      "Photography",
+      "Paper texture",
+      "Negative space",
+      "3:4",
+      "编辑风格",
+      "手绘",
+      "留白",
+      "纸张质感"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-21",
+    "featured": true,
+    "notes": "Three independent examples: coffee shop and mountain, aurora and coastal cabins, and a snowy mountain village. English prompt supplied by the user; full Chinese translation included.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/photo-paper-editorial/before-2.jpg",
+        "afterImage": "/images/prompts/photo-paper-editorial/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/photo-paper-editorial/before-3.png",
+        "afterImage": "/images/prompts/photo-paper-editorial/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@inkacalinka/post/DddBLOIFD0K",
+      "author": "@inkacalinka"
+    }
+  },
+  {
+    "id": "klcc-travel-poster",
+    "slug": "paper-sculpture-editorial",
+    "title": "Paper Sculpture Editorial",
+    "shortDescription": "Original photography above layered matte paper art, with refined typography and a restrained palette. A vertical 3:4 editorial poster.",
+    "beforeImage": "/images/prompts/paper-sculpture-editorial/before.png",
+    "afterImage": "/images/prompts/paper-sculpture-editorial/after.png",
+    "prompt": {
+      "zh": "请为每一张输入照片分别制作一张独立的编辑感海报。不要做拼贴。每张照片单独输出。整体采用竖版 3:4 构图，上下严格均分，各占画面 50%。\n\n上半部分保留原始照片。保持主体不变，同时保留真实质感、自然光影和原有色彩氛围。只做轻微的编辑级调色，使画面呈现艺术杂志、独立出版物或展览摄影的质感。为适应构图，你可以适度延展天空、地面或周围环境背景，但不要拉伸、扭曲或改变主体。\n\n下半部分将照片中最具识别性的主体、轮廓、姿态和场景关系，重新演绎为极简的分层纸雕 / 纸艺构成。使用一个主要主体作为视觉锚点。不要逐字逐句地机械复制所有细节，而是通过折叠、裁切、叠层和遮挡来重建关键轮廓、比例和结构。将少量环境辅助元素转化为前景、中景和背景的纸层。通过尺度对比、留白、整洁对齐以及前后遮挡关系，让主体一眼可辨，同时保持克制的编辑式构图。\n\n色彩方案从原图中最鲜明、最有辨识度的颜色提取，再压缩为有限且和谐的纸艺配色。以温暖的象牙白或浅色纸张作为底色，辅以少量更鲜明的主色、较深的结构色、柔和的叠层过渡色，以及极少量强调色。材质应呈现高品质哑光卡纸的质感，可见细微纸纤维、整洁切边，以及自然漫射光下柔和的接触阴影。强调真实手工制作的触感。避免出现光亮塑料感的 3D 效果、廉价手工纸质感、霓虹色和彩度过高的复杂渐变。\n\n加入一套精致的编辑排版系统。根据主体的身份、地点、动作、材质、情绪或象征意义，创建一个简短的主标题。再添加 2 到 4 组较小的辅助文字，内容可以包括物体名称、地点信息、数字、序列标记、类似坐标的数字、方向词、状态词、材质词、分类标签，或一句非常短的诗意短语。不要使用年份。主标题需要承载情绪和身份感，小字则用于增加节奏、秩序和精致感。\n\n将文字自然整合进画面，使其与纸雕造型发生互动。让文字沿纸层边缘、主体轮廓、几何轴线或留白区域排列。可以采用横排、竖排、旋转排版、宽字距、贴边对齐、角落布局、跨区块布局、嵌入式文字或遮挡式叠压等方式。主标题可以带有轻微的纸雕感或折纸感，小字则应保持纤细、现代、克制。最终效果应当优雅、有触感、平衡，并具有鲜明的编辑感。",
+      "en": "Create one independent editorial poster for each input photograph. Do not make a collage. Output each photograph separately. Use an overall vertical 3:4 composition, divided strictly into two equal halves, each occupying 50% of the image.\n\nPreserve the original photograph in the upper half. Keep the subject unchanged, retaining realistic textures, natural light and shadows, and the original color atmosphere. Apply only subtle editorial color grading to give the image the quality of an art magazine, independent publication, or exhibition photograph. To fit the composition, you may moderately extend the sky, ground, or surrounding environmental background, but do not stretch, distort, or alter the subject.\n\nIn the lower half, reinterpret the photograph's most recognizable subject, silhouette, pose, and scene relationships as a minimal layered paper sculpture / paper-art composition. Use one main subject as the visual anchor. Do not mechanically reproduce every detail; instead, rebuild the key contours, proportions, and structures through folding, cutting, layering, and occlusion. Translate a few supporting environmental elements into foreground, middle-ground, and background paper layers. Use contrasts in scale, negative space, clean alignment, and overlapping layers to make the subject immediately recognizable while maintaining a restrained editorial composition.\n\nExtract the most vivid and distinctive colors from the original photograph, then reduce them to a limited, harmonious paper-art palette. Use warm ivory or pale paper as the base, complemented by a few stronger primary colors, darker structural colors, soft transitional colors between layers, and very few accent colors. The material should resemble high-quality matte cardstock, with subtle visible paper fibers, clean cut edges, and soft contact shadows under naturally diffused light. Emphasize the tactile quality of authentic handcraft. Avoid glossy plastic-looking 3D effects, cheap craft-paper textures, neon colors, and overly saturated complex gradients.\n\nAdd a refined editorial typography system. Create a short main title based on the subject's identity, location, action, material, mood, or symbolic meaning. Add 2 to 4 smaller groups of supporting text, which may include object names, location details, numbers, sequence markers, coordinate-like numbers, directional words, status words, material terms, category labels, or a very short poetic phrase. Do not use years. The main title should convey mood and identity, while the smaller text adds rhythm, order, and refinement.\n\nIntegrate the typography naturally into the composition so that it interacts with the paper sculpture. Arrange text along paper-layer edges, subject contours, geometric axes, or areas of negative space. You may use horizontal, vertical, or rotated text; wide letter spacing; edge alignment; corner placement; layouts spanning sections; embedded text; or overlapping text partially obscured by layers. The main title may have a subtle paper-sculpture or origami quality, while the smaller text should remain thin, modern, and restrained. The final result should be elegant, tactile, balanced, and distinctly editorial."
+    },
+    "category": "Poster",
+    "styles": [
+      "Editorial",
+      "Paper art",
+      "Typography"
+    ],
+    "tags": [
+      "Paper sculpture",
+      "Layered paper",
+      "Editorial",
+      "Typography",
+      "3:4",
+      "纸雕",
+      "纸艺",
+      "编辑感",
+      "排版"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-20",
+    "featured": true,
+    "notes": "Three independent examples: riverside elevated train at sunset, a mountain street, and a lakeside pavilion with blossoms. The prompt requests a strict 50/50 split; generated examples may vary slightly at the divider.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/paper-sculpture-editorial/before-2.png",
+        "afterImage": "/images/prompts/paper-sculpture-editorial/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/paper-sculpture-editorial/before-3.png",
+        "afterImage": "/images/prompts/paper-sculpture-editorial/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@lch1776244/post/DdX5RZBm7Wc",
+      "author": "@lch1776244"
+    }
+  },
+  {
+    "id": "hong-kong-cinematic",
+    "slug": "impasto-memory-poster",
+    "title": "Impasto Memory Poster",
+    "shortDescription": "Authentic travel photography paired with a thick acrylic memory island on ivory paper, finished with restrained editorial text.",
+    "beforeImage": "/images/prompts/impasto-memory-poster/before.png",
+    "afterImage": "/images/prompts/impasto-memory-poster/after.png",
+    "prompt": {
+      "zh": "请将我上传的每一张旅行照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。\n\n整体采用3:4竖版构图，由真实照片与风格化转绘构成两个边界清晰的区域。真实照片占整张画面约40%–50%，转绘区域占另一主要部分；两者使用笔直、清楚、没有羽化和渗透的水平边界。比例可以根据主体适当调整，不必机械等分，但原图对比必须清楚可见。\n\n照片区域忠实保留原始照片的主体身份、数量、建筑结构、地形、人物或交通工具、观察角度、空间关系、真实材质、自然光影与原有色彩。仅进行克制的艺术出版物或摄影展调色，并添加极薄胶片颗粒。不得扭曲、镜像、移动、增删或重塑主体。\n\n转绘区域使用温暖的象牙色天然纸张背景，并保留约38%–55%的连续纸面留白。不要沿用原照片的完整取景进行等比例重画，而是从照片中提取一个最具识别度的主体、建筑组合、交通工具或地形关系，重新组织成一件安放在纸面上的“厚涂记忆微缩”。\n\n主体必须嵌入一块不规则的重体丙烯颜料之中，像从颜料内部生长出来。颜料具有约5–15毫米的视觉厚度，清楚表现调色刀峰脊、圆钝隆起、深沟、刮痕、抬起的厚边、颜料侧壁、堆积断面、微小颜料碎屑，以及局部湿润反光与干燥哑光之间的差异。颜料与纸面之间具有短而清楚的真实接触投影。\n\n这不是纸张叠层、撕纸、纸浆、石膏板、浮雕纸片或普通微缩模型。厚度必须来自真实丙烯颜料的体积、侧壁和调色刀痕迹。\n\n根据照片主体主动选择颜料岛形态：\n\n- 高塔、教堂或建筑群可形成垂直堆积的颜料山体；\n- 湖面、道路、海岸或车辆可形成低矮、横向延伸的颜料岛；\n- 单一人物、船只或小型主体可以缩小并嵌入少量颜料笔触中。\n\n只保留维持地点身份和故事所需的最少结构。建筑外缘逐渐融入纯粹的刮刀色块、颜料碎屑和裸露纸张，不形成矩形风景画。色盘完全从照片中提取，压缩为1–3个主色、一种深色与一个小面积强调色。\n\n默认加入一组清楚可读的编辑文字：\n\n- 一个1–3个英文单词的地点或主题标题；\n- 一个类似“STUDY NO. 01”的档案字段；\n- 一句5–12个英文单词的原创观察句。",
+      "en": "Turn each uploaded travel photograph into one independent premium design poster. Do not combine multiple photographs into a collage; output each photograph separately.\n\nUse an overall vertical 3:4 composition with two clearly bounded regions: an authentic photograph and a stylized reinterpretation. The photographic region should occupy approximately 40%–50% of the full image, with the reinterpretation occupying the other main portion. Separate the two with a straight, clear horizontal boundary, without feathering or bleeding across it. Adjust the proportions to suit the subject rather than dividing mechanically into equal halves, but keep the comparison with the original clearly visible.\n\nIn the photographic region, faithfully preserve the original subject's identity and count, architectural structures, terrain, people or vehicles, viewing angle, spatial relationships, realistic materials, natural light and shadows, and original colors. Apply only restrained art-publication or photography-exhibition color grading and an extremely thin layer of film grain. Do not distort, mirror, move, add, remove, or reshape subjects.\n\nUse warm ivory natural paper as the background of the reinterpretation region, preserving approximately 38%–55% as continuous blank paper. Do not redraw the entire original framing at the same proportions. Instead, extract one highly recognizable subject, architectural grouping, vehicle, or terrain relationship and reorganize it into an “impasto memory miniature” placed on the paper.\n\nThe subject must be embedded within an irregular mass of heavy-body acrylic paint, as if growing out of the paint itself. Give the paint approximately 5–15 millimeters of apparent thickness, clearly showing palette-knife ridges, rounded mounds, deep grooves, scratches, lifted thick edges, paint sidewalls, accumulated cross-sections, tiny paint fragments, and contrasts between locally wet reflections and dry matte surfaces. The paint should cast short, clearly defined, realistic contact shadows onto the paper.\n\nThis is not layered paper, torn paper, paper pulp, plasterboard, embossed paper shapes, or an ordinary miniature model. The thickness must come from the volume, sidewalls, and palette-knife marks of real acrylic paint.\n\nActively choose the shape of the paint island according to the photographic subject:\n\n- Tall towers, churches, or architectural groups may form vertically accumulated paint mounds.\n- Lakes, roads, coastlines, or vehicles may form low, horizontally extended paint islands.\n- A single person, boat, or small subject may be reduced in size and embedded within a few paint strokes.\n\nRetain only the minimum structures needed to preserve the place's identity and story. Architectural edges should gradually dissolve into pure palette-knife color blocks, paint fragments, and exposed paper, without forming a rectangular landscape painting. Derive the palette entirely from the photograph and reduce it to 1–3 main colors, one dark color, and one small-area accent color.\n\nBy default, include one clearly readable set of editorial text:\n\n- A location or theme title consisting of 1–3 English words.\n- An archive field similar to “STUDY NO. 01”.\n- One original observational sentence of 5–12 English words."
+    },
+    "category": "Poster",
+    "styles": [
+      "Impasto",
+      "Acrylic",
+      "Editorial"
+    ],
+    "tags": [
+      "Heavy-body acrylic",
+      "Palette knife",
+      "Travel photography",
+      "Editorial",
+      "3:4",
+      "厚涂",
+      "重体丙烯",
+      "颜料岛",
+      "旅行摄影",
+      "编辑海报"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-19",
+    "featured": false,
+    "notes": "Three independent examples: a waterfront clock-tower building, an autumn steam train, and an alpine church village. Each poster combines an authentic photographic region with an acrylic impasto interpretation and English editorial text.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/impasto-memory-poster/before-2.png",
+        "afterImage": "/images/prompts/impasto-memory-poster/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/impasto-memory-poster/before-3.png",
+        "afterImage": "/images/prompts/impasto-memory-poster/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "colmar-storybook",
+    "slug": "paper-relief-editorial",
+    "title": "Paper Relief Editorial",
+    "shortDescription": "Original photography paired with distilled matte paper relief, shallow layered depth, and refined editorial typography.",
+    "beforeImage": "/images/prompts/paper-relief-editorial/before.png",
+    "afterImage": "/images/prompts/paper-relief-editorial/after.png",
+    "prompt": {
+      "en": "Source:Use each uploaded photo as the only visual source.Create one independent editorial poster per upload and output each separately.Do not make a collage and do not combine multiple photos into one image. Format:Use a **vertical 3:4 composition** divided into two **strictly equal horizontal halves**,with the **top 50% and bottom 50%** occupying the frame equally.The overall result should feel refined,balanced,and clearly editorial. Upper Half · Original Photograph:Keep the upper half photographic and faithful to the uploaded image.Preserve the original main subject without alteration,including its identity,structure,pose,and key visual relationships.Maintain the **real texture,natural light,and original color atmosphere** of the photograph.Apply only **subtle editorial-grade color grading** so the image feels like a page from an **art magazine,independent publication,or exhibition photography series**.To fit the composition,you may gently extend the surrounding **sky,ground,or nearby environmental background**,but never stretch,distort,or redesign the subject.Do not turn the upper half into illustration. Lower Half · Minimal Layered Paper Relief Reconstruction:Reinterpret the most recognizable **subject,contour,pose,and scene relationship** from the photograph as a **minimal layered papercraft / paper relief composition**.Use **one dominant main subject** as the visual anchor.Do not mechanically copy every detail from the original image.Instead,rebuild the scene through **folding,cutting,layering,masking,and partial occlusion**,retaining only the most essential **silhouette,proportion,and structural logic**.Translate a small number of supporting environmental elements into **foreground,middle-ground,and background paper layers**.Use **scale contrast,generous negative space,clean alignment,and overlapping depth relationships** to keep the subject instantly recognizable while maintaining a restrained editorial composition. Papercraft Logic and Construction:Build the lower half from **high-quality matte cardstock or paperboard** with a refined handmade feel.The forms should feel intentionally simplified and carefully arranged,not overly decorative or overly literal.Let the paper layers create the illusion of shallow spatial depth through **stacking,edge separation,and contact shadow**.Some pieces may be slightly folded or lifted to enhance the tactile handcrafted effect.Keep the structure elegant,calm,and precise. Color System:Extract the most vivid and most recognizable colors from the original photo,then compress them into a **limited,harmonious papercraft palette**.Use a **warm ivory or light paper tone** as the base color.Add only a few stronger hues for the main subject,a deeper structural color for form definition,soft transitional layer colors,and a very small amount of accent color.The palette should feel curated,quiet,and editorial rather than loud.Avoid glossy plastic-looking 3D,cheap craft-paper textures,neon colors,and high-saturation complex gradients. Material and Surface Quality:Show the tactile quality of **premium matte paper** with **fine paper fibers,clean cut edges,and soft contact shadows under natural diffuse light**.Emphasize the believable feeling of a real handcrafted object.Preserve subtle physical paper qualities rather than digital slickness.The lower half should feel touchable,elegant,and materially rich. Typography System:Integrate a **refined editorial typography system** into the lower half.Create a **short main title** based on the subject’s identity,place,action,material,mood,or symbolic meaning.Then add **2 to 4 smaller supporting text groups**.These may include object names,location cues,numbers,sequence markers,coordinate-like strings,directional words,state words,material terms,classification tags,or one extremely short poetic phrase.Do **not** use any year.The **main title** should carry the emotional and identity weight,while the **smaller text** should add rhythm,order,and sophistication. Typography Placement and Interaction:Integrate the text naturally into the composition so it interacts with the paper forms.Arrange text **along the edges of paper layers,around the main silhouette,on geometric axes,or inside areas of negative space**.Typography may appear **horizontal,vertical,rotated,with wide letter spacing,flush-edge alignment,corner placement,cross-block layout,embedded placement,or partially overlapped/occluded placement**.The **main title** may have a subtle folded-paper or relief-like character,while the smaller text should remain **thin,modern,precise,and restrained**.The typography should enhance the editorial feel without overpowering the image. Overall Style Goal:The final poster should feel like **real photography above and a distilled paper-sculpture editorial reinterpretation below**.Elegant,tactile,balanced,and highly designed.The result should have a clear sense of **editorial sophistication,material sensitivity,and visual calm**,while still making the relationship between the original photo and the reconstructed paper subject immediately understandable. Negative:No collage of multiple photos,no unequal split,no overcrowded composition,no literal full-detail copy of the original scene,no glossy plastic 3D,no cheap craft look,no neon palette,no oversaturated gradient,no messy layout,no decorative clutter,no random typography,no year,no watermark,no logo,no UI,and no unrelated extra elements.",
+      "zh": "来源：\n以每张上传照片作为唯一的视觉来源。每张照片分别制作成一张独立的编辑风格海报，并单独输出。不要制作拼贴，不要将多张照片合并到一张图中。\n\n画面格式：\n采用**3:4竖版构图**，以水平分界将画面分成**严格相等的上下两半**，**上半部50%、下半部50%**，各占相同面积。整体应精致、平衡，并具有明确的编辑设计感。\n\n上半部 · 原始照片：\n保持上半部的摄影质感，忠实于上传的图片。保留原始主要主体，不改变其身份、结构、姿态及关键视觉关系。维持照片的**真实材质纹理、自然光线及原有色彩氛围**。只进行**细微的编辑级调色**，使照片像出自**艺术杂志、独立出版物或展览摄影系列**。为适应构图，可轻柔延展周围的**天空、地面或邻近环境背景**，但绝不可拉伸、扭曲或重新设计主体。不要将上半部转成插画。\n\n下半部 · 极简分层纸浮雕重构：\n将照片中最具识别度的**主体、轮廓、姿态及场景关系**重新演绎为**极简分层纸艺／纸浮雕构成**。以**一个占主导的主要主体**作为视觉锚点。不要机械复制原图的每一个细节，而应通过**折叠、裁切、叠层、遮罩及局部遮挡**重建场景，仅保留最重要的**剪影、比例和结构逻辑**。将少量辅助环境元素转化为**前景、中景及背景纸层**。通过**尺度对比、充足留白、整洁对齐及层间遮挡的纵深关系**，使主体一眼可辨，同时保持克制的编辑式构图。\n\n纸艺逻辑与制作：\n使用**高品质哑光卡纸或纸板**构建下半部，呈现精致的手工质感。形体应经过有意识的简化和仔细安排，不要过度装饰或过于照搬实景。让纸层通过**堆叠、边缘分离及接触阴影**，营造浅层空间深度。部分纸片可轻微折叠或翘起，以增强手工制作的触感。整体结构保持优雅、安静和精准。\n\n色彩系统：\n提取原照片最鲜明、最具辨识度的颜色，压缩成**有限且和谐的纸艺配色**。以**温暖象牙白或浅色纸张色调**作为底色。主要主体仅使用少量较鲜明的颜色，辅以较深的结构色来定义形体、柔和的层间过渡色，以及极少量强调色。配色应经过精心挑选、安静且富有编辑感，避免喧闹。避免光亮塑料感的3D效果、廉价手工纸纹理、霓虹色和高饱和度复杂渐变。\n\n材质与表面品质：\n呈现**高级哑光纸张**的触感，包括**细微纸纤维、整洁切边，以及自然漫射光下柔和的接触阴影**。强调真实手工作品的可信质感。保留细微的物理纸张特性，避免数码式的光滑精修。下半部应富有触感、优雅，并具有丰富的材质表现。\n\n文字排版系统：\n将**精致的编辑排版系统**融入下半部。根据主体的身份、地点、动作、材质、情绪或象征意义，创作一个**简短主标题**，再添加**2至4组较小的辅助文字**。内容可包括物体名称、地点提示、数字、序列标记、类似坐标的字符串、方向词、状态词、材质词、分类标签，或一句极短的诗意短语。**不要使用任何年份**。**主标题**承担情绪和身份表达，**小字**则增加节奏、秩序及精致感。\n\n文字的位置与互动：\n将文字自然融入构图，使其与纸艺形体互动。沿**纸层边缘、主要剪影周围、几何轴线或留白区域**安排文字。可采用**横排、竖排、旋转排版、宽字距、贴边对齐、角落布局、跨区块布局、嵌入式排版，或局部被纸层叠压遮挡的排版**。**主标题**可具有轻微折纸或浮雕效果，小字保持**纤细、现代、精准且克制**。文字应强化编辑感，而不压过图像。\n\n整体风格目标：\n最终海报应呈现**上方真实摄影、下方提炼后的纸雕编辑式重构**。优雅、富有触感、平衡，并具有鲜明设计感。成品应具有明确的**编辑设计精致度、材质敏感度和视觉宁静感**，同时让原始照片与重构纸艺主体之间的关系立即可理解。\n\n避免：\n多张照片拼贴、不均等分区、拥挤构图、逐项照搬原图全部细节、光亮塑料3D、廉价手工感、霓虹配色、过度饱和渐变、杂乱排版、装饰堆砌、随机文字、年份、水印、标志、界面元素及无关额外元素。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Paper relief",
+      "Editorial",
+      "Typography"
+    ],
+    "tags": [
+      "Layered papercraft",
+      "Matte cardstock",
+      "Editorial",
+      "Typography",
+      "3:4",
+      "纸浮雕",
+      "分层纸艺",
+      "哑光卡纸",
+      "编辑海报"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-18",
+    "featured": false,
+    "notes": "Three independent examples: a red double-decker bus and clock tower, a kimono wearer with a red parasol and golden pavilion, and a coastal tram with a cyclist.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/paper-relief-editorial/before-2.png",
+        "afterImage": "/images/prompts/paper-relief-editorial/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/paper-relief-editorial/before-3.png",
+        "afterImage": "/images/prompts/paper-relief-editorial/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@lch1776244/post/DdX5RZBm7Wc",
+      "author": "@lch1776244",
+      "notes": "Expanded and translated adaptation of the shared paper-sculpture prompt."
+    }
+  },
+  {
+    "id": "langkawi-minimal",
+    "slug": "line-displacement-editorial",
+    "title": "Line Displacement Editorial",
+    "shortDescription": "Real landscape photography meets sculpted horizontal-line relief.",
+    "beforeImage": "/images/prompts/line-displacement-editorial/durdle.jpg",
+    "afterImage": "/images/prompts/line-displacement-editorial/after.png",
+    "prompt": {
+      "en": "3:4 vertical diptych from the uploaded photo, two equal halves.\n\nTOP: the original photo, unchanged.\n\nBOTTOM: same scene and composition as line-displacement art. Thin, evenly spaced, parallel horizontal white lines on a flat muted background color sampled from the photo. Lines stay straight over empty areas (sky, water, ground) and bend and rise to sculpt the main subjects as smooth 3D embossed relief, with soft light and shadow. No outlines, no fills, no extra colors.\n\nTEXT: tiny lowercase thin white sans-serif, wide letter spacing. Three stacked words upper-left of the bottom half, three stacked words lower-right, a short poetic phrase about the scene.\n\nMinimalist, calm, editorial graphic design, crisp lines.",
+      "zh": "根据上传的照片创作一张 3:4 竖版双联画，上下两部分严格等高。\n\n上半部：原始照片，保持不变。\n\n下半部：用线条位移艺术重现相同场景与构图。在从照片提取的一种柔和纯色背景上，排列纤细、等距、相互平行的水平白线。线条经过空白区域（天空、水面、地面）时保持笔直；遇到主要主体时弯曲、抬升，以柔和光影将其塑造成平滑的 3D 浮雕。不要轮廓线、填色或额外颜色。\n\n文字：极小的白色小写细体无衬线字，采用宽字距。下半部左上角竖向排列三个单词，右下角竖向排列三个单词，组成一句与场景有关的简短诗意短语。\n\n整体呈现极简、宁静的编辑设计感，线条清晰利落。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Line displacement",
+      "Editorial",
+      "Embossed relief"
+    ],
+    "tags": [
+      "Line displacement",
+      "Photography",
+      "Editorial",
+      "Landscape",
+      "线条位移",
+      "摄影海报"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-17",
+    "featured": false,
+    "notes": "Three independent before/after examples: Durdle Door, Matterhorn, and Grand Canyon. Before images are sourced camera photos, not AI-generated.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/line-displacement-editorial/matterhorn.jpg",
+        "afterImage": "/images/prompts/line-displacement-editorial/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/line-displacement-editorial/canyon.jpg",
+        "afterImage": "/images/prompts/line-displacement-editorial/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@cicichang.journal/post/DeVeCrTnyqX",
+      "author": "@cicichang.journal"
+    }
+  },
+  {
+    "id": "penang-sketch",
+    "slug": "color-palette-poster",
+    "title": "Color Palette Poster",
+    "shortDescription": "An original photograph paired with a quiet geometric color study.",
+    "beforeImage": "/images/prompts/color-palette-poster/kyoto-station.jpg",
+    "afterImage": "/images/prompts/color-palette-poster/after.png",
+    "prompt": {
+      "en": "Using the uploaded photo, create a 3:4 vertical color-palette poster.\n\nLayout:\n- Top 45%: the original photo, full width, unaltered, edge to edge.\n- Bottom 55%: a flat warm cream background (#E8E0CF) with generous negative space.\n\nIn the cream area:\n- Center: a small minimalist flat vector illustration that abstracts the photo's main subject into simple geometric shapes (circles, ovals, rectangles, thin lines). Use only 3–4 colors sampled from the photo, with soft semi-transparent overlaps, sitting on one thin dark horizontal baseline. No outlines, gradients, shadows, or texture.\n- Bottom left: a poetic English title of 3–4 words describing the scene, in two lines, in an elegant serif font, colored with the photo's darkest dominant color.\n- Below the title: that color's hex code in small gray sans-serif text.\n\nStyle: clean, calm, modern editorial, Pantone-card feel. No other text, borders, or watermarks.",
+      "zh": "使用上传的照片，创作一张 3:4 竖版色彩调色板海报。\n\n版式：\n- 上方 45%：原始照片，横向铺满画面，保持不变，延伸至画面边缘。\n- 下方 55%：纯平的暖奶油色背景（#E8E0CF），保留充足留白。\n\n在奶油色区域内：\n- 中央：一幅小型极简平面矢量插画，用简单几何形状（圆形、椭圆形、矩形和细线）抽象呈现照片的主要主体。只使用从照片中提取的 3–4 种颜色，允许柔和的半透明重叠，整体落在一条纤细的深色水平基线上。不要轮廓线、渐变、阴影或纹理。\n- 左下角：以优雅的衬线字体排成两行，写一个描述场景、富有诗意的 3–4 词英文标题；文字颜色取自照片中最深的主色。\n- 标题下方：用小号灰色无衬线字体标出该颜色的十六进制色值。\n\n风格：简洁、宁静、现代编辑设计，具有潘通色卡般的感觉。不要其他文字、边框或水印。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Color palette",
+      "Vector",
+      "Editorial"
+    ],
+    "tags": [
+      "Color palette",
+      "Photography",
+      "Vector illustration",
+      "Editorial",
+      "色彩调色板",
+      "摄影海报"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-16",
+    "featured": false,
+    "notes": "Three independent examples: Kyoto Station, Montserrat cable car, and Sydney Opera House. Before images are sourced camera photos, not AI-generated.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/color-palette-poster/montserrat-cable-car.jpg",
+        "afterImage": "/images/prompts/color-palette-poster/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/color-palette-poster/sydney-opera-house.jpg",
+        "afterImage": "/images/prompts/color-palette-poster/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@cicichang.journal/post/DeP9xtEEuzn",
+      "author": "@cicichang.journal"
+    }
+  },
+  {
+    "id": "singapore-paper",
+    "slug": "five-color-geometric-split",
+    "title": "Five-color geometric split",
+    "shortDescription": "Natural photography beside a bold geometric reinterpretation in coral, teal, yellow, deep purple-blue, and white.",
+    "beforeImage": "/images/prompts/five-color-geometric-split/before.jpg",
+    "afterImage": "/images/prompts/five-color-geometric-split/after.png",
+    "prompt": {
+      "en": "Use a left/right split composition with an aspect ratio of approximately 1:1.\nLeft: the complete real photograph, preserving its natural colors and light.\nRight: transform the photograph into a contrasting-color geometric illustration:\n\n【Color system — five highly saturated but restrained colors】\nUse only these five bold, highly saturated colors:\n- Coral orange #FF6B5B (main architecture / key decorative accents)\n- Teal #00B4A6 (trees / plants / cool accents)\n- Sun yellow #FFC845 (sunlight / lights / warm accents)\n- Deep purple-blue #2D2A5C (sky / shadows / dark structures)\n- Pure white (background / negative space / highlights)\n\nChoose colors so that each creates strong contrast with the others (for example, coral orange with deep purple-blue, or teal with sun yellow), creating visual energy while strictly staying within five colors to avoid clutter.\n\n【Shape treatment — crisp geometry rather than realism】\n- Simplify buildings and scenery into clear combinations of geometric shapes (rectangles, triangles, trapezoids, and circles). Keep the edges clean and crisp, combining modern straight lines with sharp angles rather than a rounded, cute style. Do not pursue realistic detail.\n- Leave clear white negative-space gaps between every geometric color block, rather than separating them with drawn outlines. This allows the blocks to remain independent while coexisting harmoniously, and is the key technique for keeping the composition uncluttered.",
+      "zh": "版面為左右分割構圖，比例約1:1。\n左側：完整真實攝影照片，保留自然\n色彩與光線。\n右側：將照片轉換為撞色幾何插畫\n設計：\n【配色系統 — 高飽和但克制的5色】\n僅使用5種高飽和撞色：\n- 珊瑚橘 #FF6B5B（建築主體/\n重點裝飾）\n- 青綠色 #00B4A6（樹木/植物/\n冷色點綴）\n- 太陽黃 #FFC845（陽光/燈光/\n暖色點綴）\n- 深紫藍 #2D2A5C（天空/陰影/\n深色結構）\n- 純白色（背景/留白/高光）\n色彩選擇需遵循「每種顏色之間\n形成強烈對比」的原則（如珊瑚橘\n配深紫藍、青綠配太陽黃），\n製造視覺跳動感，但嚴格限制\n在5色以內，避免雜亂\n【造型處理 — 俐落幾何不寫實】\n- 建築與景物簡化為清晰的幾何\n形狀組合（矩形、三角形、\n梯形、圓形），形狀邊緣乾淨\n俐落（非圓潤可愛風，而是\n俐落現代的直線與銳角並存），\n不追求寫實細節\n- 每個幾何色塊之間保留清晰的\n白色負空間分隔（而非描邊線\n分隔），讓色塊彼此獨立又\n和諧並存，此為維持「不雜亂」\n的關鍵技巧"
+    },
+    "category": "Illustration",
+    "styles": [
+      "Geometric",
+      "Color blocking",
+      "Split composition"
+    ],
+    "tags": [
+      "Geometric illustration",
+      "Five-color palette",
+      "Photography",
+      "White negative space",
+      "1:1",
+      "幾何插畫",
+      "撞色",
+      "左右分割",
+      "五色",
+      "留白"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-15",
+    "featured": false,
+    "notes": "Three independent square examples: Kanda Myojin gate, Enjuji temple, and Tokyo Tower. Left = photography; right = five-color geometric illustration. The before images are authentic camera photographs. The generated posters reframe or reconstruct parts of their photographic panels and simplify scene details; those panels are not pixel-identical copies of the originals. Minor edge shading and color variation may remain despite the five-color instruction.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/five-color-geometric-split/before-2.jpg",
+        "afterImage": "/images/prompts/five-color-geometric-split/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/five-color-geometric-split/before-3.jpg",
+        "afterImage": "/images/prompts/five-color-geometric-split/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ryobiyori/post/DeN9-wZk60m",
+      "author": "@ryobiyori"
+    }
+  },
+  {
+    "id": "amsterdam-isometric",
+    "slug": "candy-sticker-split",
+    "title": "Candy sticker split",
+    "shortDescription": "Natural photography beside a soft candy-colored illustration with rounded shapes, white sticker borders, and tiny smiling details.",
+    "beforeImage": "/images/prompts/candy-sticker-split/before.jpg",
+    "afterImage": "/images/prompts/candy-sticker-split/after.png",
+    "prompt": {
+      "en": "The layout is a split composition with a ratio of about 1:1.\n\nLeft side: a complete real-life photograph, preserving natural\ncolors and lighting.\n\nRight side: the photo is converted into a rounded candy-colored block\nwith an illustration design, not a realistic illustration:\n\n- Only 5 colors are used: mint green, peach pink,\ncream yellow, sky blue, and milky white (depending on the content of the photo,\nthe architectural elements use peach pink or sky blue,\ntree/leaves/red leaves/signs use cream yellow\nor mint green, background use milky white)\n\n- All surface elements are simplified into rounded geometric color blocks,\nno sharp right angles or pointed edges appear.\nThe architecture is simplified into rounded square and semi-circular combinations\n(the roof is half-circular arch, windows are rounded\nsquare or round), the tree canopy is simplified into\nround or cloud-like clusters, and the mountain shape is treated\nas rounded, not presenting sharp triangular shapes\n\n- Clear white rounded edges are preserved between all color blocks\n(about 2-3pt), making each color block\nlook like an independent sticker or candy\n\n- Natural elements such as clouds, sun, and trees are simplified\ninto a fluffy shape stacked in a round form, which can be added to 1-2 places\nwith a minimalist cute expression (two eyes+\n(Smile arc line + light pink blush)\n\n- If there are any sign text in the photo, it must be faithfully presented\nThe actual content, the font can be processed into a cute font with a rounded and full appearance, but the content cannot be changed or omitted",
+      "zh": "版面採用左右分割構圖，比例約為 1:1。\n\n左側：完整的真實攝影照片，保留自然\n色彩與光線。\n\n右側：將照片轉換為圓潤的糖果色塊\n插畫設計，而非寫實插畫：\n\n- 僅使用 5 種顏色：薄荷綠、蜜桃粉、\n奶油黃、天空藍和奶白色（依照片內容而定，\n建築元素使用蜜桃粉或天空藍，\n樹木／葉片／紅葉／招牌使用奶油黃\n或薄荷綠，背景使用奶白色）\n\n- 所有表面元素皆簡化為圓潤的幾何色塊，\n不出現尖銳直角或尖角。\n建築簡化為圓角方形與半圓形的組合\n（屋頂為半圓拱形，窗戶為圓角\n方形或圓形），樹冠簡化為\n圓形或雲朵般的團簇，山形也採用\n圓潤處理，不呈現尖銳的三角形\n\n- 所有色塊之間保留清晰的白色圓角邊緣\n（約 2–3pt），使每個色塊\n看起來都像獨立的貼紙或糖果\n\n- 雲朵、太陽、樹木等自然元素，簡化為\n以圓形堆疊的蓬鬆造型，可在其中 1–2 處\n加入極簡可愛的表情（兩隻眼睛＋\n微笑弧線＋淡粉色腮紅）\n\n- 如果照片中有任何招牌文字，必須忠實呈現\n其實際內容；字體可處理成圓潤飽滿的可愛字體，\n但文字內容不能更改或省略"
+    },
+    "category": "Illustration",
+    "styles": [
+      "Pastel",
+      "Rounded geometry",
+      "Sticker illustration",
+      "Split composition"
+    ],
+    "tags": [
+      "Candy colors",
+      "Rounded shapes",
+      "White sticker borders",
+      "Photography",
+      "1:1",
+      "糖果色",
+      "圓角幾何",
+      "貼紙插畫",
+      "左右分割",
+      "招牌文字保留"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-14",
+    "featured": false,
+    "notes": "Three independent square examples: a Shirakawa farmhouse, Portland Japanese Garden entry gate, and Lotusland pond and bridge. Left = photography; right = rounded candy-colored illustration. Original camera photos are retained as before images. Generated photographic panels are reframed/reconstructed and may change details or lighting; they are not pixel-identical originals. The pastel palette contains minor tonal variations. These examples contain no prominent legible signs, so exact sign transcription is not demonstrated; the prompt retains that requirement.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/candy-sticker-split/before-2.jpg",
+        "afterImage": "/images/prompts/candy-sticker-split/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/candy-sticker-split/before-3.jpg",
+        "afterImage": "/images/prompts/candy-sticker-split/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@alveenjauhar/post/DeF9MxMgfwZ",
+      "author": "@alveenjauhar",
+      "notes": "The post credits @ryobiyori as inspiration."
+    }
+  },
+  {
+    "id": "kyoto-teahouse",
+    "slug": "isometric-travel-journal",
+    "title": "Isometric travel journal",
+    "shortDescription": "A photograph above a detailed isometric diorama, with quiet paper space, poetic navy typography, and location coordinates.",
+    "beforeImage": "/images/prompts/isometric-travel-journal/before.jpg",
+    "afterImage": "/images/prompts/isometric-travel-journal/after.png",
+    "prompt": {
+      "en": "3:4 vertical image, two stacked halves, no gap.\n\nTOP: the uploaded photo, unaltered, full width.\n\nBOTTOM: minimalist editorial poster. Rebuild the photo's architecture and surroundings as a hyper-detailed isometric miniature diorama (45° high angle), keeping original structure, materials, colors and day/night lighting, on a thin dark-gray base slab. Warm off-white paper background, diorama lower-right, generous negative space.\n\nThin dark-navy sans-serif text: left-middle 3-line uppercase poetic title, \"/\" and a 4-line verse; bottom-left \"001\", thin line, CITY / COUNTRY; bottom-right thin line and GPS coordinates. Auto-identify the location and write all text.\n\nPhotorealistic 3D render, quiet premium travel-journal style, no logo, no watermark.",
+      "zh": "3:4 直式圖片，上下兩個半幅，之間不留間隙。\n\n上半部：上傳的照片，保持原樣，滿版寬度。\n\n下半部：極簡編輯風格海報。以超精細的等距微縮場景模型（45° 高角度）重建照片中的建築與周邊環境，保留原有結構、材質、色彩，以及日景／夜景光線，放置在薄薄的深灰色底板上。採用溫暖的米白紙張背景，微縮場景位於右下方，保留大量留白。\n\n使用纖細的深海軍藍無襯線文字：左側中段放置三行全大寫詩意標題、「/」及四行短詩；左下方放置「001」、細線及「城市 / 國家」；右下方放置細線與 GPS 座標。自動辨識地點並撰寫所有文字。\n\n擬真 3D 渲染，安靜、高級的旅行手帳風格，無標誌、無浮水印。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Isometric",
+      "Miniature",
+      "Editorial",
+      "Photorealistic 3D"
+    ],
+    "tags": [
+      "Travel journal",
+      "Diorama",
+      "Architecture",
+      "Navy typography",
+      "Location coordinates",
+      "3:4",
+      "等距微縮",
+      "旅行手帳",
+      "編輯風格",
+      "地點座標"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-09-13",
+    "featured": false,
+    "notes": "Three independent 3:4 examples: Himeji Castle in Himeji, Tower Bridge in London, and Belem Tower in Lisbon. Each combines a top photographic panel with a lower isometric miniature on warm off-white paper. Generated photographic panels are reframed/reconstructed and can change framing, lighting or details; they are not unaltered, pixel-identical copies of the before photos. Diorama geometry and panel proportions are approximate. Landmark names and approximate coordinates were checked and supplied as sample guidance; these runs do not establish reliable automatic location identification from arbitrary uploads. The prompt retains the original unaltered-photo and auto-identification instructions.",
+    "sample": false,
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/isometric-travel-journal/before-2.jpg",
+        "afterImage": "/images/prompts/isometric-travel-journal/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/isometric-travel-journal/before-3.jpg",
+        "afterImage": "/images/prompts/isometric-travel-journal/after-3.png"
+      }
+    ],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "7aadfe9d-3113-414f-8f47-432d38fd5c77",
+    "slug": "vintage-travel-keepsake",
+    "title": "Vintage travel keepsake",
+    "shortDescription": "An untouched photo above an ivory-paper travel keepsake, with a small hand-drawn motif, faded passport stamps, and boarding-pass details.",
+    "beforeImage": "/images/prompts/vintage-travel-keepsake/before.jpg",
+    "afterImage": "/images/prompts/vintage-travel-keepsake/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/vintage-travel-keepsake/before-2.jpg",
+        "afterImage": "/images/prompts/vintage-travel-keepsake/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/vintage-travel-keepsake/before-3.jpg",
+        "afterImage": "/images/prompts/vintage-travel-keepsake/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Use a single uploaded image as the sole visual source to create one complete vertical before-and-after design, made of two equally tall panels stacked vertically. The top and bottom must each occupy exactly 50% of the final canvas. The top panel must preserve the complete original uploaded image as faithfully to its pixels as possible. Do not redraw, retouch, recolor, sharpen, blur, remove, add, cover, alter people, alter objects, or distort any content; do not crop away important parts of the original to fit the layout. Generate only the bottom panel. The two panels must meet directly at the precise midpoint, with no gap, border, divider, labels, shadows, overlap, or extra decoration between them. The final image must clearly read as a direct comparison: original photograph above / design reinterpretation below.\n\nFor the bottom panel, first understand the country, city, location, cultural context, representative activities, people's clothing, architecture, natural landscape, and most recognizable visual memories shown in the photograph. Redesign that information as a collectible “minimal vintage passport × boarding pass × travel souvenir ticket.” Do not redraw the entire photograph or copy its contents object by object. Extract only the most representative subject, landmark, cultural symbol, or scene memory, and condense it into a tiny, refined, hand-drawn signature illustration that serves as the bottom panel's main visual focus.\n\nUse warm ivory, cream, or naturally aged paper as the base, with subtle paper fibers, light print grain, slightly faded ink, and a gentle sense of age. Primarily extract colors from the original photograph, then reduce their saturation into quiet, soft, vintage pastel tones. Use thin vintage ticket borders, refined small serif lettering, typewriter fonts, postmark-style type, and generous clean negative space. Keep the design flat, front-facing, orderly, balanced, elegant, and refined like a premium editorial layout. Avoid clutter, a collage-like appearance, excessive decoration, 3D effects, and photorealistic illustration.\n\nBased on the photograph, automatically determine and include suitable country names, famous cities or shooting locations, country codes, miniature flags, representative local flowers, cultural symbols, landmarks, or activity motifs. Tiny boarding-pass details may include DESTINATION, CITY, GATE 01, SEAT A12, CLASS EXPLORER, and DATE 2026. Vintage passport-stamp elements may include the country name, PASSPORT, a destination code, and a year. The passport stamp may incorporate the location's most recognizable architecture, mountains, cultural motifs, or travel symbols, while remaining simple, small, and slightly worn like a real ink impression.\n\nThe bottom panel is not intended to create an actual usable boarding pass or passport. It is a collectible travel graphic inspired by passports, boarding passes, and souvenir tickets. The overall feeling must be “tiny, elegant, nostalgic, playful, quiet, premium, and worth collecting,” like a paper keepsake left after a journey. Viewers must immediately recognize how the bottom design translates the location, culture, and story of the original photograph above.",
+      "zh": "使用單一上傳圖像作為唯一視覺來源，創建一張完整的垂直前後對比設計圖，由上下兩個等高面板垂直堆疊組成，上下必須嚴格各佔最終畫面的 50%。上方面板必須完整保留上傳的原始圖像，盡可能維持像素忠實，不得重繪、修飾、重新著色、銳化、模糊、移除、添加、遮蓋、改變人物、改變物件或扭曲內容；不得為了適應版面而裁掉原圖的重要內容。僅生成下方面板。上下兩個面板必須在畫面精確中點直接銜接，不加入間隙、邊框、分隔線、標籤、陰影、重疊或額外裝飾；最終觀看時必須能清楚形成「上方原始照片／下方設計轉譯」的直接前後對照。下方面板請先理解原始照片所呈現的國家、城市、地點、文化背景、代表性活動、人物服飾、建築、自然景觀與最具辨識度的視覺記憶點，再將這些資訊重新設計成一張可收藏的「極簡復古護照 × 登機證 × 旅行紀念票券」。不要把原始照片完整重畫，也不要逐物複製照片；只提取最具有代表性的主體、地標、文化符號或場景記憶點，濃縮成一個微小、精緻、具有手繪感的標誌性插圖，作為下方面板的主要視覺焦點。整體採用溫暖象牙白、奶油色或自然舊紙色作為紙張基底，加入細微紙張纖維、輕微印刷顆粒、略微褪色的油墨與柔和歲月感；色彩優先從原始照片提取並重新降低飽和度，轉化為安靜、柔和、復古的粉彩色調。版面使用細薄復古票券邊框、精緻的小型襯線字、打字機字體、郵戳字體與大量乾淨留白，保持平面、正視、整齊、平衡、優雅且具有高級編輯設計感，避免雜亂、拼貼感、過度裝飾、3D效果與寫實照片風格。根據原始照片內容，自動判斷並加入適合的國家名稱、著名城市或拍攝地點、國家代碼、迷你國旗、當地代表花卉、文化符號、代表性地標或活動元素；可加入 DESTINATION、CITY、GATE 01、SEAT A12、CLASS EXPLORER、DATE 2026 等微型登機證資訊，以及國家名稱、PASSPORT、目的地代碼與年份等復古護照印章元素。護照印章可融合該地最具代表性的建築、山景、文化圖騰或旅行符號，但保持簡潔、小巧、略微磨損的蓋章質感。下方面板的核心不是製作真實可使用的登機證或護照，而是創作一件受到護照、登機證與旅行紀念票券啟發的收藏型旅行平面設計。整體視覺必須呈現「微小、優雅、懷舊、俏皮、安靜、高級、值得收藏」的感覺，像是一趟旅程結束後留下來的紙本旅行紀念品，同時讓觀者可以一眼看出下方設計是由上方原始照片的地點、文化與故事轉譯而來。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Vintage",
+      "Travel ticket",
+      "Hand-drawn",
+      "Minimal"
+    ],
+    "tags": [
+      "Travel keepsake",
+      "Passport-inspired",
+      "Boarding pass",
+      "Aged paper",
+      "Negative space",
+      "50/50",
+      "旅行紀念票券",
+      "復古護照",
+      "登機證",
+      "原照保留",
+      "上下對照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "A new library entry; no existing entry was replaced. Three independent examples: Seoul / Republic of Korea (KOR), Prague / Czech Republic (CZE), and Cappadocia / Türkiye (TUR). Each output has exactly equal-height panels with no gap. Native photo dimensions determine the overall vertical aspect ratio; no photo crop or resize is used. The entire top panel retains the source photograph's decoded pixels exactly, verified by matching pixel hashes; the final WebP encoding is lossless. Only the bottom design is AI-generated and resized to fit its panel. Tiny generated lettering, flag details, motifs and paper texture may vary. Source-page locations were supplied as generation guidance, so these examples do not establish reliable automatic geolocation from arbitrary photos. This is souvenir artwork with fictional ticket fields, not usable travel documentation."
+  },
+  {
+    "id": "676e311c-eb91-4da0-a335-20806d4fbe32",
+    "slug": "tilt-shift-miniature-comparison",
+    "title": "Tilt-shift miniature",
+    "shortDescription": "An untouched photo above the same scene as a vivid miniature, with matte resin buildings, fluffy foliage, and a narrow band of sharp focus.",
+    "beforeImage": "/images/prompts/tilt-shift-miniature-comparison/before.jpg",
+    "afterImage": "/images/prompts/tilt-shift-miniature-comparison/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/tilt-shift-miniature-comparison/before-2.jpg",
+        "afterImage": "/images/prompts/tilt-shift-miniature-comparison/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/tilt-shift-miniature-comparison/before-3.jpg",
+        "afterImage": "/images/prompts/tilt-shift-miniature-comparison/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Create a vertical before-and-after comparison image, aspect ratio 3:4, split into two equal horizontal halves with no border or gap. Top half: the uploaded photo exactly as it is, realistic and unedited. Bottom half: the same scene with identical composition and camera angle, transformed into a tilt-shift miniature model — buildings as smooth matte resin scale models, trees as fluffy model foliage, vivid saturated colors, bright blue water and sky with puffy white clouds, sharp focus band in the middle ground with heavy blur on foreground and background. No text, no labels, no watermark.",
+      "zh": "建立一張 3:4 直式前後對照圖，上下分成兩個等高的水平半幅，之間沒有邊框或間隙。上半部：上傳的照片完全保持原樣，真實且未經編修。下半部：相同場景，維持完全相同的構圖與拍攝角度，轉換為移軸微縮模型——建築呈現為表面光滑的消光樹脂比例模型，樹木呈現為蓬鬆的模型植被，色彩鮮豔飽和，明亮的藍色水面與天空搭配蓬鬆白雲，中景有一條清晰銳利的合焦帶，前景與背景則強烈模糊。無文字、無標籤、無浮水印。"
+    },
+    "category": "Photography",
+    "styles": [
+      "Tilt-shift",
+      "Miniature",
+      "Matte resin",
+      "Shallow depth of field"
+    ],
+    "tags": [
+      "Tilt-shift miniature",
+      "Resin scale model",
+      "Fluffy model foliage",
+      "Saturated colors",
+      "Focus band",
+      "3:4",
+      "移軸微縮",
+      "樹脂模型",
+      "淺景深",
+      "上下對照",
+      "原照保留"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "A new entry; all previous library entries are preserved. Three independent examples: Amsterdam canal, a tabby cat beside a harbor, and Morisekinoshita Station. Each final image is exactly 960x1280 (3:4), with two 960x640 panels meeting at the precise midpoint without a gap or added separator. The top preserves the published before-photo preview pixels exactly, verified after lossless WebP encoding. Only the lower panel is generated and fitted to the source dimensions. Its resin model geometry, cat proportions, signage and object placement may vary slightly despite the identical-composition instruction. Original photographed signs remain scene details; no comparison labels or extra typography were added to the artwork."
+  },
+  {
+    "id": "49a620d7-5208-412e-8c47-9137dd29fbe2",
+    "slug": "abstract-geometric-editorial",
+    "title": "Abstract geometric editorial",
+    "shortDescription": "An original photo above a small abstract geometric study, with airy ivory paper, delicate Didone type, and muted Risograph textures.",
+    "beforeImage": "/images/prompts/abstract-geometric-editorial/before.jpg",
+    "afterImage": "/images/prompts/abstract-geometric-editorial/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/abstract-geometric-editorial/before-2.jpg",
+        "afterImage": "/images/prompts/abstract-geometric-editorial/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/abstract-geometric-editorial/before-3.jpg",
+        "afterImage": "/images/prompts/abstract-geometric-editorial/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Generate one independent poster for each uploaded photo; do not combine or mix photos. Use a 3:4 portrait canvas with a strict 1:1 top/bottom split, each occupying 50%, divided by a clean, straight horizontal boundary, without borders, cards, tape, torn paper, curled edges, or collage shadows. The upper half must fully preserve the corresponding original photo: do not change the subject, people's identities or facial features, hairstyles and clothing, actions and expressions, objects, environment, composition, proportions, perspective, materials, depth of field, natural light and shadow, or color relationships. Only subtle refined color grading, exposure optimization, and natural background extension are allowed. The photo must fill the top, left and right edges and the dividing boundary. Remove watermarks, logos, and text that is not part of the scene, and add no unrelated elements.\nUsing the same original photo as the sole basis, completely deconstruct and reconstruct its subject, contours, pose, spatial flow, environment, colors, light and shadow, and visual center of gravity as modern abstract geometric art in the lower half. Retain the photo's compositional memory and emotional connection, but leave no realistic photographic areas; this is neither a filter nor geometry overlaid on a photo. Draw on Bauhaus, Swiss experimental graphic design, vintage independent art magazines, and Risograph stencil printing. Reduce the overall core geometric composition by about 70%, to about 30% of its usual scale, forming a refined, concentrated visual center that may shift according to the photo's center of gravity. Maintain a rich hierarchy of large, medium, and small elements within the subject, with extensive warm-white, off-white, or ivory paper space outside it.\nStrictly prohibit rectangles, squares, block collages, checkerboards, rectangular grids, and right-angled frames enclosed by lines. Use only circles, semicircles, rings, arcs, sectors, ellipses, triangles, wedges, cones, crescents, irregular curved surfaces, open contours, notches, thin straight lines, dashed lines, curves, nodes, dots, trajectories, and negative space. All forms, directions, and details must derive from the original photo; add no unrelated patterns. Extract colors from the original photo and establish depth through lightness variations within the same color families. Avoid cheap gradients, neon colors, and chaotic highly saturated palettes.\nIn the lower half, add a meaningful one-to-four-word English art title related to the photo, plus a small amount of English supporting text, indexing, or numbering. Use thin, tall, high-contrast Didot, Bodoni, or Didone-style serif typography in freely asymmetrical layouts: horizontal, vertical, offset, or partially italic, without a fixed template. No garbled text, pseudo-English, watermarks, or commercial logos. Connect the subject to the blank space with a few thin lines, open arcs, dot patterns, and structural nodes. The paper should have delicate warm fibers, light Risograph grain, subtle screen-print registration offsets, and naturally irregular edges, while text and lines remain crisp. Output only one high-resolution art poster.",
+      "zh": "每张上传照片分别生成一张独立海报，不拼接、不混合。3:4竖版画布，上下严格1:1，各占50%，以干净平直水平线分界，无边框、卡片、胶带、撕纸、卷边或拼贴阴影。上半区完整保留对应原始照片，主体、人物身份五官、发型服饰、动作表情、物体、环境、构图、比例、透视、材质、景深、自然光影与色彩关系均不得改变；仅允许轻微高级调色、曝光优化与背景自然延展，满版覆盖顶部、左右及分界线，清除水印、Logo和非场景文字，不增加无关元素。\n下半区以同一原照为唯一依据，将照片主体、轮廓、姿态、空间走势、环境、色彩、光影和视觉重心彻底拆解并重构为现代抽象几何艺术，保留原照的构图记忆与情绪联系，但不残留任何写实摄影区域，不是滤镜或几何覆盖照片。采用包豪斯、瑞士实验平面设计、复古独立艺术杂志与Risograph孔版印刷气质。核心几何组合整体缩小约70%，以约30%常规尺度形成精致集中的视觉中心，可依原照重心自由偏移；主体内部保持丰富的大中小层级结构，主体外部保留大面积暖白、米白或象牙白纸面留白。\n严格禁止矩形、正方形、方块拼贴、棋盘格、矩形网格及由线条围合出的直角框架。仅使用圆形、半圆、圆环、圆弧、扇形、椭圆、三角形、楔形、锥形、弯月形、不规则曲面、开放轮廓、缺口、细直线、虚线、曲线、节点、圆点、轨迹与负空间；所有形体、方向和细节必须源自原照，不添加无关图案。颜色从原照提取，以同色系明度变化建立层次，避免廉价渐变、霓虹色和杂乱高饱和配色。\n下半区加入与照片内容相关、具有真实含义的1—4词英文艺术标题，以及少量英文辅助文字、索引或编号；使用Didot、Bodoni、Didone式纤细修长、高对比度衬线字体，自由非对称排版，可横向、纵向、错位或局部斜体，不固定模板，不出现乱码、伪英文、水印或商业Logo。以少量细线、开放圆弧、点阵和结构节点连接主体与留白。纸面具有细腻温暖纤维、轻微Risograph颗粒、丝网印刷套印偏差与自然不规则边缘，文字线条保持清晰。最终只输出一张高清艺术海报。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Abstract geometry",
+      "Bauhaus",
+      "Risograph",
+      "Didone typography"
+    ],
+    "tags": [
+      "Geometric art",
+      "Editorial poster",
+      "Negative space",
+      "Paper grain",
+      "3:4",
+      "抽象幾何",
+      "復古印刷",
+      "上下對照",
+      "原照保留",
+      "留白"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "A new entry; all 12 prior library entries are preserved. Three independent 960x1280 comparisons (3:4), each with two exactly equal 960x640 halves meeting at the midpoint, without a gap or added separator. The top preserves the published source preview pixels exactly; these watermark-free photos require no cleanup. Only the lower panel is generated: flat abstract flower rhythms, a geometric harbor cat, and willow/pond reflections, on warm paper with readable English art titles. The written brief takes precedence over reference images: no photographic fragments or rectangular collage blocks in the lower artwork. Small-cluster scale, exact typeface, grain and individual generated shapes remain approximate; these are visual examples, not a guarantee that every future generation will satisfy all geometric constraints.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@yusradalyilmaz/post/DfFsPV_jBYz",
+      "author": "@yusradalyilmaz",
+      "notes": "Translated and adapted from the shared prompt."
+    }
+  },
+  {
+    "id": "7c48dac3-03bb-43e3-84db-018476cdcd26",
+    "slug": "torn-paper-reveal",
+    "title": "Torn-paper reveal",
+    "shortDescription": "A warm photographic scene above a hand-torn opening in ivory paper, revealing its subject rebuilt as a tactile layered-paper collage.",
+    "beforeImage": "/images/prompts/torn-paper-reveal/before.jpg",
+    "afterImage": "/images/prompts/torn-paper-reveal/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/torn-paper-reveal/before-2.jpg",
+        "afterImage": "/images/prompts/torn-paper-reveal/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/torn-paper-reveal/before-3.jpg",
+        "afterImage": "/images/prompts/torn-paper-reveal/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "【Creative task overview】\nTransform the real photographs I provide into refined three-dimensional paper-art collage works. Use an overall layout of two images stacked vertically: the upper section is an optimized presentation of the original photo, while the lower section is an artistic creation centered on a hand-torn opening in paper, through which a paper-art reconstruction of the original subject can be glimpsed. The work should perfectly combine photographic aesthetics with the warm tactility of handmade paper, creating a poetic dialogue between \"reality and handcraft.\"\n【Part One: Defining the core layout structure】\nA vertically stacked two-image layout system\nOverall structure:\nImage proportions: adjust optimally according to the original proportions of the supplied photograph, ensuring the best visual effect when the two images are stacked vertically\nUpper section: photographic presentation of the original subject (approximately 45–50%)\nLower section: paper-art collage creation (approximately 50–55%)\nNo hard dividing line between the two sections; create a natural visual transition\nUpper-section design principles:\nPresent the original photo's central subject and scene\nColor optimization: intelligently adjust the image according to its content to create a warm, clear, richly textured photographic style\nRetain the photo's realism and everyday atmosphere\nModerately enhance visual depth and mood\nCore visual element of the lower section — a hand-torn paper opening:\nBackground: off-white/ivory/pale gray-white paper texture\nCenter: an irregular hand-torn opening, torn inward from the paper surface\nOpening shape: organic curves with naturally torn edges and exposed fibers\nInside the opening: a paper-art rendition of the original subject is visible through the tear\nAround the opening: small torn paper scraps may float nearby to enhance realism\nThe opening may be accompanied by minimal line decorations, such as ellipses, circles, and other geometric outlines drawn with fine black lines\n【Part Two: Paper texture system】\nPaper types and texture simulation\nMain background paper (the lower-section backing):\nTexture: thick art paper/watercolor paper/cotton paper\nSurface: slightly grainy matte texture, with subtly visible fibers\nColor: warm off-white, ivory, pale gray-white\nTactile suggestion: evoke the thickness and warmth of the paper\nHand-torn opening texture:\nEdges: irregular tears with fluffy, exposed fibers\nThickness: visible layers and thickness in the paper's cross-section\nCurling: naturally slightly curled edges that convey authentic torn paper\nShadows: natural shadows around the opening create three-dimensional space\nTexture of the paper-art elements inside the opening:\nWashi/xuan paper texture: used for soft, flowing elements; translucent, with visible fibers",
+      "zh": "【创作任务概述】\n将我提供的真实照片转化为精致的立体纸艺拼贴风格艺术作品。整体采用双画面垂直排列的版式设计：上半部分为原始照片的优化呈现，下半部分为以手撕纸张裂口为核心视觉的艺术创作，从裂口中窥见原图主体的纸艺化重构。作品需完美结合摄影美学与手作纸张的温润质感，形成\"真实与手作\"的诗意对话。\n【第一部分：核心版式结构定义】\n双画面垂直布局体系\n整体结构：\n画面比例：依据我提供照片的原始比例进行最优调整，确保双画面垂直排列后呈现最佳视觉效果\n上半部分：原图主体的摄影呈现（占比约45-50%）\n下半部分：纸艺拼贴艺术创作（占比约50-55%）\n两部分之间无硬性分割线，视觉自然过渡\n上半部分设计原则：\n呈现原图的核心主体与场景\n色调优化：根据照片内容智能调整，使整体呈现温润、清透、有质感的影像风格\n保留照片的真实感与生活气息\n适度提升画面层次感与氛围感\n下半部分核心视觉元素——手撕纸张裂口：\n背景：米白色/象牙白/浅灰白的纸张质感肌理\n中央：一道不规则的手撕裂口，从纸张表面向内撕开\n裂口形态：有机曲线，边缘呈现自然手撕效果，纤维外露\n裂口内部：透过裂口看见原图主体的纸艺化呈现\n裂口周围：可有小片撕落的纸屑漂浮，增添真实感\n裂口可搭配简约线条装饰（细黑线勾勒的椭圆、圆圈等几何轮廓）\n【第二部分：纸艺质感体系】\n纸张类型与质感模拟\n主背景纸张（下半部分底板）：\n质感：厚实的美术纸/水彩纸/棉纸质感\n表面：略带颗粒感的哑光肌理，纤维隐约可见\n色泽：温暖的米白、象牙白、浅灰白\n触感暗示：仿佛能感受到纸张的厚度与温度\n手撕裂口质感：\n边缘：不规则撕裂，纤维蓬松外露\n厚度：可见纸张断面的层次与厚度感\n卷曲：边缘自然微卷，呈现真实撕纸效果\n阴影：裂口处有自然投影，营造立体空间感\n裂口内部纸艺元素质感：\n和纸/宣纸质感：用于柔软飘逸的元素，半透明、纤维可见"
+    },
+    "category": "Paper art",
+    "styles": [
+      "Torn paper",
+      "Layered collage",
+      "Paper relief",
+      "Handcrafted"
+    ],
+    "tags": [
+      "Torn-paper reveal",
+      "Cotton paper",
+      "Washi",
+      "Exposed fibers",
+      "Curled edges",
+      "Photo comparison",
+      "手撕紙藝",
+      "立體拼貼",
+      "紙張裂口",
+      "紙纖維",
+      "上下對照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 13 preceding library entries are preserved. Three independent examples: an Italian cafe counter with coffee and pastries; a Leiden flower market; and a birthday cake with seven candles. The user's flexible format is retained: photographic presentation occupies approximately 45–50% above paper artwork occupying approximately 50–55%, with a soft tonal transition and no added divider. Cafe output is 1024x1536 (2:3); market and cake are 1086x1448 (3:4). After images are fully generated, including the optimized photographic upper area: it may alter framing, details, source lettering and textures, and is not pixel-identical to the original. Lower scenes are paper reconstructions behind fibrous tears, with curled edges, depth shadows and sparse ellipse outlines. No reference slogans or extra poster typography were requested; HAPPY BIRTHDAY belongs to the original cake scene. Paper folds, tiny fibers, text fidelity and panel proportions remain approximate. Web assets retain native generated dimensions, encoded at WebP quality94."
+  },
+  {
+    "id": "227689b8-4e99-4aee-9cfe-20e589fc4025",
+    "slug": "korean-flat-illustration",
+    "title": "Korean flat illustration",
+    "shortDescription": "Real photography above a bright, relaxed flat illustration, with rounded shapes, broken black hand-drawn lines, and a playful handwritten title.",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before.jpg",
+    "afterImage": "/images/prompts/korean-flat-illustration/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/korean-flat-illustration/before-2.jpg",
+        "afterImage": "/images/prompts/korean-flat-illustration/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/korean-flat-illustration/before-3.jpg",
+        "afterImage": "/images/prompts/korean-flat-illustration/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "A single 3:4 portrait poster, divided strictly into two equal top and bottom halves, each occupying 50% of the image height. Each individual photo corresponds to one independent poster; do not make a photo montage. 【Upper half | Real photographic treatment】Preserve the subject, original composition, realistic textures, natural light and shadow, and native colors of the reference photograph. Apply only subtle, refined photographic color grading for the photographic feel of an art magazine or independent publication. The background may be naturally extended; do not stretch, distort, or alter the subject's form. 【Lower half | Korean-style flat illustration】Extract the original subject's outline, pose, and relationships between objects, retain the core composition, and reinterpret them as rounded, simple, slightly exaggerated geometric forms. Visual treatment: rough, casual, slightly thick black hand-drawn lines with occasional breaks; high-value solid flat colors; remove details; no realistic light and shadow or complex perspective. Compositional rhythm: relaxed and not perfectly symmetrical, using differences in scale, offsets, overlaps, and negative space to create visual rhythm. Background: a large, bright, solid-color field, taking its color from the original photo and increasing its lightness and color purity. No gradients or shadows; avoid a plastic 3D appearance. 【Typography】Add one short handwritten-style title with a small amount of very tiny English annotation. Slightly tilt and offset the lettering, weaving it between the subject and empty space as part of the composition. Overall style: real photography × Korean-style flat illustration, designed as an independent-magazine poster, with a bright, childlike, relaxed, approachable yet considered tone. The two halves should visually echo each other. Avoid a cheap cartoon look, excessive realism, or a templated result.",
+      "zh": "3:4竖版单张海报，画面严格上下1:1等分，各占50%画面高度，单张照片对应单张独立海报，不拼图。 【上半区｜真实摄影处理】保留参考图照片主体、原有构图、真实质感、自然光影与原生色彩，仅做轻微高级摄影调色，呈现艺术杂志、独立出版物摄影质感；可自然扩展背景，禁止拉伸、扭曲、改动主体形态。 【下半区｜韩系扁平插画】提取原图主体轮廓、姿态与物体关系，保留核心构图，重新概括为圆润简洁、略带夸张的几何造型。视觉表现：粗糙随性微粗局部断开黑色手绘线条，高明度纯色平涂，删除细节，无写实光影，无复杂透视。构图节奏：轻松不完全对称，依靠大小差、错位、遮挡、留白制造视觉节奏。背景：大面积明亮纯色背景，颜色取自原图，提升明度与纯度，无渐变、无阴影，拒绝3D塑料质感。 【文字设计】画面内加入1组简短手写感标题，搭配少量极小字号英文注释；文字轻微倾斜错位，穿插在主体和留白之间，作为构图一部分。 整体风格：真实摄影 × 韩系扁平插画，独立杂志海报设计，调性明快、童趣松弛亲切，富有设计感；上下区域视觉互相呼应，规避廉价卡通感、过度写实、模板化效果。"
+    },
+    "category": "Illustration",
+    "styles": [
+      "Korean flat illustration",
+      "Hand-drawn",
+      "Solid colors",
+      "Editorial"
+    ],
+    "tags": [
+      "Flat illustration",
+      "Broken black lines",
+      "Rounded shapes",
+      "Handwritten title",
+      "Bright colors",
+      "3:4",
+      "韓系扁平插畫",
+      "手繪黑線",
+      "明亮純色",
+      "上下對照",
+      "原照保留"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "A new library entry; all 14 previous entries are preserved. Three independent examples: river kayaker, Amsterdam canal and Morisekinoshita Station in Natori, Japan. Every output is exactly 960x1280 (3:4), with equal 960x640 photographic and illustrated panels meeting without a gap or added separator. Top panels preserve the published before-photo preview pixels exactly, without cropping, stretching, color grading or resynthesizing subjects. Only bottom panels are AI-generated and resized. Handwritten titles and short English annotations are integrated into the illustration, while small source lettering and architecture are simplified. Lower palettes are brightened from source colors. Flatness, outline breaks, tiny lettering, detail reduction and object geometry remain approximate; slight printed color variation may remain in generated fills."
+  },
+  {
+    "id": "b5b6c14a-1ff1-4433-955c-d06ad136d53e",
+    "slug": "second-world-continuation",
+    "title": "Second-world continuation",
+    "shortDescription": "A real photograph flows across the midpoint into ivory paper, cut-paper fragments, and tiny line-drawn interactions that reveal a connected second world.",
+    "beforeImage": "/images/prompts/second-world-continuation/before.jpg",
+    "afterImage": "/images/prompts/second-world-continuation/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/second-world-continuation/before-2.jpg",
+        "afterImage": "/images/prompts/second-world-continuation/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/second-world-continuation/before-3.jpg",
+        "afterImage": "/images/prompts/second-world-continuation/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Extend a landscape, portrait, or pet photograph into a vertically continuous second-world poster. Preserve real photography above; below, use ivory paper, cut-paper collage, and minimal lines to continue the roads, water, or actions in the photograph. Suitable for photo-to-collage transformations, creative photographic posters, and Xiaohongshu visual content, with a sense of story while retaining the original image's recognizability. A 3:4 portrait canvas, divided strictly horizontally into two equal halves: the upper half occupies 50%, and the lower half occupies 50%. The upper half retains realistic photographic texture; the lower half becomes an extended \"second world.\" Both halves must be regarded as one complete scene.\n\n【Upper half】\nStrictly preserve the original photograph's realism. Retain its subject, pose, spatial relationships, color atmosphere, and natural light. Do not redesign, redraw, replace, or rearrange anything. Only necessary proportional cropping to fit the aspect ratio is allowed.\n\n【Continuity — highest priority】\nFind a source structure in the original image that naturally reaches the central dividing seam: a road, coastline, flowing water, reflection, branch, beam of light, architectural fragment, or bodily action. This structure must cross the boundary and continue into the lower half. The \"second world\" begins in the photograph itself: the same scene passes through the seam, with only its physical rules changing.\n\n【Transition edge】\nAn irregular torn-paper edge may be used at the central division, but its tear must follow the source structure's direction and must never serve merely as decoration. Elements from the source image may touch, follow, break through, or extend beyond the torn edge. Do not mechanically impose the same torn outline on every image.\n\n【Lower half】\nIvory paper with a delicate fiber texture and generous negative space. Extend downward precisely from the point where the source structure meets the central seam, then reinterpret it through a restrained combination of photographic fragments, cut-paper forms, and minimal black hand-drawn lines. Physical elements in the lower world must remain clearly connected to those above. Never isolate them as unrelated portals, windows, stages, plinths, or floating illustrations unless they clearly originate from the upper photograph.\n\n【Second-world logic】\nConsider: if this structure became touchable, usable, enterable, or transformable, what would it naturally become? Tailor one specific interaction to the scene. For example, flowing water remains connected while being pulled, a road continues into a hand-drawn path, or a beam of light becomes a physical object that can be held. Do not mechanically repeat the same action.\n\n【Human figures】\nAdd zero to three minimal, tiny black line-drawn figures only when genuinely needed. They must physically interact with the extended structure. If the original photograph already contains strong human action, add no figures. Never use figures as mere decoration.\n\n【Narration】\nBased on the action in the image, add one short handwritten English caption of two to six words. Keep it natural, relaxed, and slightly humorous, with accurate spelling. Do not use motivational quotations or a fixed \"Same..., different...\" formula. 【Visual style】Realistic photography above; warm paper, minimal black-line doodles, delicate handmade collage textures, and an independent-magazine aesthetic below. Bright, clear, and restrained. The overall impression should be that the second world was already hidden within the photograph and has simply continued downward. 【Negative prompt】No disconnected lower illustration, generic torn-paper template, isolated portal, unrelated miniature illustration, broken continuity, dense illustration, arbitrary decoration, crowded groups, altered photo colors, redesigned upper half, glossy smooth 3D, scrapbook clutter, garbled text, watermarks, logos, or UI.",
+      "zh": "把风景、人像或宠物照片延展成上下连贯的第二世界海报，上半保留真实摄影，下半用象牙白纸张、剪纸拼贴和极简线条接续照片里的道路、水流或动作。适合做照片转拼贴、创意摄影海报和小红书视觉内容，画面有故事感，也保留原图辨识度。3:4 竖版画布，严格水平等分为上下两半：上半部分占 50%，下半部分占 50%。上半部分保持真实摄影质感；下半部分成为延展出的“第二世界”。上下两部分必须整体视作同一个完整场景。\n\t\n【上半部分】\n严格保留原照片的真实度。保留主体、姿态、空间关系、色彩氛围与自然光线。不要重新设计、重绘、替换或重新编排。仅允许因比例适配进行的必要等比裁切。\n\t\n【连续性（最高优先级）】\n在原图中找出一条自然触及中线分割线的源结构：道路、海岸线、水流、倒影、树枝、光束、建筑局部或肢体动作。该结构必须跨越边界并顺延进入下半部分。“第二世界”始于照片本身，因此同一场景穿透接缝，仅仅是改变了其物理运行法则。\n\t\n【过渡边缘】\n中心分割处可采用不规则的撕纸边缘，但撕裂走势必须依循源结构走向，绝不能仅仅充当装饰。源图像元素可以触碰、顺应、突破或延伸出撕纸边缘。切勿在每张图上生硬套用相同的撕纸轮廓。\n\t\n【下半部分】\n带有细腻纤维质感的象牙白纸张，伴随充裕的留白空间。从该结构恰好接触中线接缝的位置精准向下延伸，随后以克制结合的照片碎片、剪纸形体与极简黑色手绘线条对其进行重新诠释。下半世界的实体必须与上方保持清晰连接，绝不要将其孤立成互不相干的独立传送门、视窗、舞台、底座或漂浮插画，除非它明显源于上方照片。\n\t\n【第二世界逻辑】\n思考：如果该结构变得可触碰、可使用、可进入或可变形，它会自然演变成什么？请根据画面量身定制一种特定的交互。例如，水流在被拉扯时仍保持相连，道路延展为一条手绘小径，或者光束变成可以手持的实体。不要机械重复同一种动作。\n\t\n【人物元素】\n仅在确有必要时添加 0 到 3 个极简微型黑色线条小人。他们必须与延展出来的结构发生真实的物理互动。如果原照片中已经包含强烈的人类动作，则不添加任何小人。绝不将人物作为纯装饰使用。\n\t\n【旁白短句】\n基于画面中的动作，添加一条简短的手写英文旁白（2-6 个单词）。自然、轻松、带有一点幽默感。拼写必须准确。不要使用励志名言，也不要使用固定的“Same..., different...”句式。【视觉风格】上方为写实摄影，下方为温暖纸张、极简黑色线条涂鸦、细腻的手工拼贴质感与独立杂志美学。明亮、通透、克制。整体感觉就像第二世界原本就潜藏在照片内部，只是顺势向下延伸出来。 【负向提示词】无脱节的下半部分插画，无通用撕纸模板，无孤立传送门，无不相干小插画，无断裂连续性，无密集插画，无随意装饰，无拥挤人群，无篡改照片色彩，无重新设计上方画面，无光滑高光 3D，无剪贴簿杂乱堆砌，无乱码文字，无水印，无 Logo，无 UI。"
+    },
+    "category": "Paper art",
+    "styles": [
+      "Photo continuation",
+      "Cut-paper collage",
+      "Minimal linework",
+      "Editorial"
+    ],
+    "tags": [
+      "Second world",
+      "Seam continuity",
+      "Ivory paper",
+      "Interactive doodles",
+      "Handwritten caption",
+      "3:4",
+      "第二世界",
+      "場景延伸",
+      "剪紙拼貼",
+      "極簡線條",
+      "上下連貫"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 15 preceding library entries are preserved. Three different source-derived interactions: the autumn road becomes a drawn path ('Taking the scenic detour'); Oirase stream becomes an attached water-paper ribbon being tugged ('Just one more tug'); the oak trunk continues into a root seat supporting a reader ('Reserved by the roots'). Each example contains one tiny interacting line figure. All final posters are exactly 960x1280 (3:4), with equal 960x640 halves and no added gap or separator. Original before JPEGs remain intact. Upper panels preserve the prepared photo crops exactly, with no color grading, retouching or subject synthesis; matching hashes are in pixel-verification.json. Source1 has a one-pixel proportional framing crop; source3 has a larger proportional trunk-focused crop to carry the trunk through the seam. The road centerline, stream and trunk visibly connect across the join; their generated width, material texture and fine geometry at the seam remain approximate. Lower panels use restrained source-derived photographic fragments, cut-paper forms, ivory fibers and black linework rather than isolated portals or repeated torn frames. Tiny English captions and doodles may vary in future generations.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@grace.hollin192026/post/Dd3vDCVma0W",
+      "author": "@grace.hollin192026",
+      "notes": "Translated and adapted from the shared Second World prompt."
+    }
+  },
+  {
+    "id": "61a22a53-ff10-4220-9bb8-cc4b55eec1a8",
+    "slug": "impasto-miniature-landscape",
+    "title": "Impasto miniature landscape",
+    "shortDescription": "An intact photograph above a sculptural oil-painted miniature, with thick palette-knife ridges, luminous color, and wet paint dissolving into warm-white paper.",
+    "beforeImage": "/images/prompts/impasto-miniature-landscape/before.jpg",
+    "afterImage": "/images/prompts/impasto-miniature-landscape/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/impasto-miniature-landscape/before-2.jpg",
+        "afterImage": "/images/prompts/impasto-miniature-landscape/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/impasto-miniature-landscape/before-3.jpg",
+        "afterImage": "/images/prompts/impasto-miniature-landscape/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Create one 3:4 portrait editorial poster, divided strictly into two equal halves: the upper 50% is photography and the lower 50% is an impasto oil-painted miniature landscape, with a one-to-one correspondence. No collage layout or border, and no watermarks or logos.\nUpper half: completely preserve the photograph I provide. Keep its composition, colors, lighting, and atmosphere unchanged; apply only refined color grading to achieve exhibition-quality photography. If the aspect ratio does not fit, naturally extend the existing environment. Do not stretch, crop, or replace the scene. No text in the upper half.\nLower half: reconstruct the same scene as a 3D impasto oil-painted miniature landscape. Do not mechanically copy the photograph. Instead, rebuild its 【core elements, such as wooden cabins/roads/palm trees/beaches】 as an exquisite, three-dimensional physical miniature model: a sculptural little scene \"painted\" with thick oil paint.\nTexture — essential: clearly visible piled-up paint, multiple layers of color, palette-knife scraping and spreading marks, rough raised paint edges, translucent soft light, and sculptural volume.\nEdges — essential: no hard outlines, cut-paper look, or sharply defined boundaries. From the finely detailed miniature core outward, the paint should naturally bleed, melt, and scatter: expanding pools of color, splatters, wet paint soaking into paper, and brushstrokes dissolving into specks. The farther out, the looser and more fragmented it becomes, as though the image has \"grown\" on the paper and is still wet.\nComposition: place a large miniature subject near the center, slightly to the right, along a diagonal visual axis. Below it, a translucent impasto color ribbon drawn from the original photo becomes ground, a path, water, or a band of light that interacts with the subject. Add water reflections and soft patches of light. Keep only a few impasto clouds, a sun halo, or thin mist in the background, with abundant clean warm-white paper breathing space around the edges.\nColor: take only the brightest, most vibrant colors from the original photo, remix and purify them — 【list 4–6 colors】. Keep them vivid without being harsh, sunny, fresh, and soothing. No dull muddy colors, faded low saturation, dark Morandi palettes, deep-brown filters, fluorescent colors, or cheap candy colors.\nTypography: a short, handwritten calligraphic English title of two to three words at the upper left of the lower half; a short English sentence describing the scene's mood at the lower left; beneath it, a very small number and \"prompt by awen.\" Never obscure the artwork.\nAvoid: hard outlines, cut-paper or sticker appearance, sharply defined boundaries, dull muddy colors, Morandi palettes, fluorescent colors, flat vectors, cartoons or anime, smooth 3D rendering, plastic texture, absent brushstrokes, watermarks or logos, large attention-grabbing text, or multiple images joined into a collage.",
+      "zh": "请生成一张 3:4 竖版编辑风海报，画面严格上下二等分：上半区 50% 为摄影，下半区 50% 为厚涂油画微缩景观，一一对应，不拼贴、不加边框，禁止任何水印和 logo。\n上半区：完整保留我提供的照片。​ 构图、色彩、光影和氛围全部不变，只做高级感调色，达到展览摄影品质。比例不适配时沿原环境自然延展，禁止拉伸、裁切、换景。上半区不加文字。\n下半区：把同一场景重构成 3D 厚涂油画微缩景观——不机械照搬照片，而是把【照片核心元素，如木屋/道路/棕榈树/沙滩】重建成一个精致立体的微缩实体模型，用厚重油画颜料“画”出来的雕塑感小景。\n质感（核心）： 颜料堆叠肌理清晰可见，多层叠色，调色刀刮抹痕迹，起伏粗糙的颜料边缘，半透明柔光，雕塑般体积感。\n边界（核心）：没有硬轮廓、没有剪纸感、没有清晰边界——颜料从精细的微缩核心向外自然晕开、融化、溅散：色池扩散、飞溅斑点、湿颜料融入纸面、笔触散成碎点，越靠边缘越松散解体，像画面“长”在纸上、还没干透。\n构图： 微缩主体居中略偏右、对角视觉轴线，在画面中占比要大；下方半透明厚涂色带（从原图取色）化作地面、路径、水面、光带，与主体互动，加水面反光、柔光斑；背景只留少量厚涂云朵、阳光光晕、薄雾；四周大量纯净暖白纸面呼吸留白。\n色彩： 只取原图最鲜亮、最有生命力的颜色重新调配并提纯——【列出 4-6 色】；鲜艳但不刺眼，阳光清新治愈。禁止灰暗脏色、褪色低饱和、莫兰迪暗调、深棕滤镜、荧光色、廉价糖果色。\n文字： 下半区左上手写花体英文短标题（2-3 词）；左下英文短句形容画面情绪，下方极小编号和 \"prompt by awen\"；绝不遮挡画面。\n禁止： 硬轮廓、剪纸贴纸感、清晰边界、灰暗脏色、莫兰迪、荧光色、扁平矢量、卡通动漫、光滑 3D 渲染、塑料质感、无笔触、水印 logo、大号醒目文字、多图拼接。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Impasto",
+      "Miniature landscape",
+      "Palette knife",
+      "Dissolving paint"
+    ],
+    "tags": [
+      "Oil-painted miniature",
+      "Sculptural paint",
+      "Wet pigment",
+      "Warm-white paper",
+      "Calligraphic title",
+      "3:4",
+      "厚塗油畫",
+      "微縮景觀",
+      "調色刀肌理",
+      "顏料暈散",
+      "上下對照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 16 previous library entries remain unchanged. Three independent examples: a snowy alpine resort, a Bali sunset with palm silhouettes and a shrine/parasol, and Oirase Mountain Stream. Every final poster is exactly 960x1280 (3:4), with equal 960x640 halves and no border or added gap. The entire upper photo is unchanged: no cropping, stretching, extension, grading, resynthesis or text; exact preservation is checked after lossless encoding. All three source previews already fit the required ratio. Only lower art is generated: raised impasto miniature forms, palette-knife ridges, translucent ground/water/light bands and dissolving outer paint flecks. Six primary color families per example are listed in generation-manifest.json; tones and mixtures are not a literal six-color quantization. Handwritten English titles, English mood lines, small indices and the exact requested 'prompt by awen' credit appear only below. Generated sculptural depth, paint boundaries, scene geometry and tiny lettering remain approximate. The original generic prompt is not converted into template variables because the scene and palette depend on the supplied photograph."
+  },
+  {
+    "id": "0687dcf3-e60c-4d66-bb26-dc32a6b066da",
+    "slug": "pastel-crayon-memory",
+    "title": "Pastel crayon memory",
+    "shortDescription": "An intact photograph above a tiny pastel crayon memory: loose powdery outlines, a few familiar doodles, and generous clean near-white paper.",
+    "beforeImage": "/images/prompts/pastel-crayon-memory/before.jpg",
+    "afterImage": "/images/prompts/pastel-crayon-memory/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/pastel-crayon-memory/before-2.jpg",
+        "afterImage": "/images/prompts/pastel-crayon-memory/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/pastel-crayon-memory/before-3.jpg",
+        "afterImage": "/images/prompts/pastel-crayon-memory/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Please turn each photograph I upload into its own independent, premium design poster. Do not combine multiple photos; output each photograph separately. Use an overall 3:4 portrait composition, with the two areas divided strictly 1:1 in height, each occupying 50% of the image.\nPreserve the original photograph in the upper half, keeping the subject's identity, structure, pose, realistic texture, natural lighting, and original color atmosphere. Apply only subtle, refined color grading for the quality of an art magazine, independent publication, or exhibition image. The environmental background may be naturally extended to fit the format, but do not stretch, distort, or alter the subject.\nFor the lower half, first understand the photograph's most memorable **core theme, subject relationships, structural flow, emotion, and visual metaphors, then reconstruct them as a pastel crayon doodle illustration on retro-textured paper. Do not copy objects one by one or redraw everything in full. Keep only the most representative contours, poses, directions, and visual memory points. Through reduction, simplification, slight exaggeration, and recombination, make the connection to the photograph above immediately recognizable.\nDraw the main subject with **coarse-grained chalk / crayon hand-drawn outlines**: slightly thick, relaxed, dry lines with powdery grain, intermittent pigment loss, slight wobble, and edges that do not close completely, with naturally blunt, rounded stroke ends. Add only very few pastel color patches, simple grids, stripes, dots, or casual scribbles inside the subject, suggesting structure with minimal information and without realistic volume or complete detail.\nUse **the same line language** for the small surrounding elements, but reduce them further to recognizable doodle symbols made with one or a few strokes. Stars, flowers, plants, objects, environmental clues, or abstract symbols should be simple, naive, open, and incompletely closed, primarily single-line outlines with very little fill. Do not turn them into polished icons, stickers, or separate little illustrations.\nMaintain the relationship between **small, stamp-like elements and expansive negative space**. Arrange elements freely according to the subject's direction, proportions, and visual center of gravity; they may sit off-center, against an edge, suspended, or partially cropped. The subject and very few doodle symbols should form a loose but clearly defined visual cluster; deliberately leave the rest empty. **Negative space itself is a primary compositional element**, creating breath, distance, and pauses through empty versus occupied space, gathering versus dispersion, scale contrasts, and asymmetry. Draw less rather than fill the image.\nThe background must use **an extremely pale, bright, clean paper color**, such as cream white, ivory white, pale off-white, pale apricot white, extremely light gray-white, or a near-white paper tone intelligently matched to the original photograph's overall color temperature. Keep paper fibers and grain very subtle; it must not lean brown, yellow, or gray, or look aged. **The background must be noticeably brighter than the subject's lines and color patches so that every crayon contour, small symbol, and piece of text remains clearly visible instead of blending into the background.**\nExtract **2–4 of the most lively, approachable colors that best represent the spirit of the photograph** and remix them as bright, soft pastel crayon colors. These may naturally become peach pink, apricot orange, cream yellow, mint teal, sky blue, pale purple, and other airy colors. For the subject's lines, favor coral pink, soft blue, teal, warm orange, pale purple, or deeper cream tones that remain clearly distinct from the background……",
+      "zh": "请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。\n上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志、独立出版物与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。\n下半部分先理解原照片最值得被记住的**核心主题、主体关系、结构走势、情绪与视觉隐喻，再重构为复古纸张肌理的粉彩蜡笔涂鸦插画。不要逐物复制照片，也不要把所有内容完整转绘，只保留最能代表原物的轮廓、姿态、方向和视觉记忆点，通过删减、概括、轻微夸张和重新组合，使人一眼感受到它与上方照片之间的对应关系。\n主体使用**粗颗粒粉笔 / 蜡笔式手绘轮廓**：线条略粗、松弛、干涩，带有粉末颗粒、断续掉色、轻微抖动和不完全闭合的边缘，笔端自然钝圆。主体内部只加入极少量粉彩色块、简单网格、条纹、圆点或随手涂抹，用最少信息提示结构，不做写实体积和完整细节。\n周围小元素与主体使用**同一种线条语言**，但进一步压缩为一笔或几笔即可识别的涂鸦符号。星星、花朵、植物、器物、环境线索或抽象符号都应简单、稚拙、开放、不完全闭合，以单线轮廓为主，极少填色。不要画成精致图标、贴纸或独立小插画。\n构图保持**小尺度章印与大面积留白**的关系，根据主体自身的方向、比例和视觉重心自由安排位置，可偏心、贴边、悬置或局部裁切。主体与极少量涂鸦符号形成松散但明确的视觉群落，其余空间主动留空。**留白本身就是主要构图元素**，通过空与实、聚与散、大小反差和不对称关系形成呼吸感、距离感与停顿感；宁可少画，也不要填满。\n背景必须使用**极浅、明亮、干净的纸张底色**，例如奶油白、象牙白、浅米白、淡杏白、极浅灰白或根据原图综合色温智能匹配的近白纸色。纸张只保留非常轻微的纤维与颗粒，不能偏棕、偏黄、偏灰或显得陈旧。**背景明度必须明显高于主体线条与色块，确保所有蜡笔轮廓、小符号和文字清楚可见，不得与背景糊在一起。**\n配色从上方照片中提取 **2–4 种最鲜活、最有亲和力、最能代表画面精神的颜色**重新调制，转化为明亮柔和的粉彩蜡笔色。可自然形成蜜桃粉、杏橙、奶油黄、薄荷青、天空蓝、淡紫等轻盈色彩；主体线条优先使用比背景更清晰的珊瑚粉、柔蓝、青绿、暖橙、淡紫或奶油深色调……"
+    },
+    "category": "Poster",
+    "styles": [
+      "Pastel crayon",
+      "Coarse outlines",
+      "Minimal",
+      "Negative space"
+    ],
+    "tags": [
+      "Chalk grain",
+      "Open contours",
+      "Photo memory",
+      "Near-white paper",
+      "3:4",
+      "粉彩蜡笔",
+      "粗颗粒轮廓",
+      "稚拙涂鸦",
+      "大面积留白",
+      "上下对照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 17 previous library entries remain unchanged. Three independent examples: a harbor tabby, flower-market buckets, and a shared pedal-boat journey on an Amsterdam canal. All final posters are exactly 960x1280 (3:4), with equal 960x640 halves and no added gap or border. Source previews already fit: the entire upper photograph is copied without cropping, extension, stretching, color grading, text or resynthesis. Only the lower artwork is generated and resized to fit. Coarse dry crayon contours, small loose clusters, very few source-related motifs and extensive clean near-white paper follow the written brief. Two to four primary pastel families are requested per scene; generated hue mixtures, contour openness, geometry and drawing scale remain approximate. No strict palette quantization is applied. The original trailing ellipsis is retained without inventing missing prompt text. No scene-specific details are inserted into the prompt."
+  },
+  {
+    "id": "3286d6d7-9ec4-47d7-a6da-0877eca57383",
+    "slug": "pastel-city-landmark",
+    "title": "Pastel city landmark",
+    "shortDescription": "A real city view reimagined as a pastel vector-style travel poster, with ivory architectural outlines, a pink-purple sun, and a small cherry-blossom accent.",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before.jpg",
+    "afterImage": "/images/prompts/pastel-city-landmark/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/pastel-city-landmark/before-2.jpg",
+        "afterImage": "/images/prompts/pastel-city-landmark/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/pastel-city-landmark/before-3.jpg",
+        "afterImage": "/images/prompts/pastel-city-landmark/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Use the uploaded real city photograph as the original source material.\n\nPreserve the landmark's identity, silhouette, architectural proportions, defining details, shooting angle, perspective relationships, and subject position. The final result must still be clearly recognizable as the same place.\n\nTransform the scene into a refined pastel city landmark vector poster. Reconstruct the architecture using simple geometric shapes, crisp ivory outlines, simplified details, soft gradients, and subtle glowing highlights.\n\nUse powder blue, pink, lilac, violet, and ice-blue tones, with a few warm-gold accents. Place a large, soft pink-purple circular sun behind the landmark, and add a small, elegant cluster of cherry blossoms in one lower corner.\n\nRemove distracting pedestrians, cars, signs, wires, and unrelated background clutter. Keep the composition spacious and the landmark as the main subject.\n\nThe transformed result should look like a fully redesigned editorial vector travel poster, rather than a pale filter simply applied over a photograph.\n\nOutput one 1080 × 1920 portrait comparison image:\nUpper 50% = original photograph\nLower 50% = AI-filtered poster version\n\nDo not add titles, letters, labels, logos, signatures, watermarks, frames, or borders. Avoid photorealism, watercolor, oil painting, heavy texture, cyberpunk neon styling, and replacing the original architecture with generic buildings.",
+      "zh": "使用上传的真实城市照片作为原始素材。\n\t\n保留地标的身份、轮廓、建筑比例、标志性细节、拍摄角度、透视关系和主体位置。最终结果必须仍能清楚辨认出是同一个地点。\n\t\n将场景转换为精致的粉彩城市地标矢量海报。使用简洁的几何形状、清晰的象牙白描边、简化的细节、柔和渐变和细微的发光高光来重新构建建筑。\n\t\n使用粉蓝、粉色、丁香紫、紫罗兰和冰蓝色调，并加入少量暖金色点缀。在地标后方放置一个大型柔和的粉紫色圆形太阳，并在下方一角加入一小簇优雅的樱花。\n\t\n移除干扰画面的行人、汽车、招牌、电线和无关的背景杂物。保持构图宽松，让地标始终作为画面主体。\n\t\n转换后的效果应像一张经过完整重新设计的编辑风矢量旅行海报，而不是在照片上简单套用浅色滤镜。\n\t\n输出一张 1080 × 1920 的竖版对比图：\n上半部分 50% = 原始照片\n下半部分 50% = AI 滤镜后的海报版本\n\t\n不要添加标题、字母、标签、Logo、签名、水印、画框或边框。避免写实摄影、水彩、油画、厚重纹理、赛博朋克霓虹风格，以及用通用建筑替换原始建筑。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Pastel vector",
+      "Ivory outlines",
+      "Soft gradients",
+      "Landmark illustration"
+    ],
+    "tags": [
+      "City landmark",
+      "Circular sun",
+      "Cherry blossom",
+      "Travel poster",
+      "9:16",
+      "1080 × 1920",
+      "粉彩城市",
+      "地标矢量海报",
+      "象牙白描边",
+      "樱花",
+      "上下对照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 18 previous library entries remain unchanged. Three independent examples: Himeji Castle, Tower Bridge and Belém Tower. Final outputs are exactly 1080x1920 (9:16), with the photographic view above and a newly drawn pastel landmark interpretation below; each half is 1080x960. Before images retain complete original camera JPEG bytes. The upper comparison photos are proportionally reframed from those wider sources to fit the half-panel ratio, with no stretching or AI redraw; see photo-framing.json. Only lower illustrations remove visitors and visual clutter and add the pink-purple sun and small lower-corner blossoms. These are raster illustrations with a vector-like visual style, not editable vector files. Generated window counts, ornamental details, contour thickness, precise geometry and alignment are approximate; they are not exact architectural tracings. Colors and gradients follow the requested palette without strict color quantization."
+  },
+  {
+    "id": "3e4d8458-f815-4c40-926f-2c6e72ee48b1",
+    "slug": "japanese-watercolor-art-print",
+    "title": "Japanese watercolor art print",
+    "shortDescription": "An untouched photograph above a small, transparent watercolor keepsake, centered on ivory paper with generous negative space and a tiny scene-specific English caption.",
+    "beforeImage": "/images/prompts/japanese-watercolor-art-print/before.jpg",
+    "afterImage": "/images/prompts/japanese-watercolor-art-print/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/japanese-watercolor-art-print/before-2.jpg",
+        "afterImage": "/images/prompts/japanese-watercolor-art-print/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/japanese-watercolor-art-print/before-3.jpg",
+        "afterImage": "/images/prompts/japanese-watercolor-art-print/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Create a vertical, portrait before-and-after composite: the original photograph above, and a Japanese minimalist watercolor art print of the same scene below.\nUpper section, approximately 48%–55%: use the original photograph directly, keeping it realistic and clear. Fully preserve the original composition, viewpoint, proportions, subjects, buildings, people, pets, vehicles, mountains, rivers, trees, streets, sky, lights, and all other actual content. Do not illustrate, redraw, or recolor it, and do not add or remove objects.\nLower section, approximately 45%–52%: use an expansive warm-white / ivory watercolor-paper background with a delicate paper-fiber texture. Based on the photograph above, draw a small Japanese-style hand-painted watercolor illustration in the center. Retain the original's most recognizable core elements and approximate compositional relationships, subject positions, viewpoint, proportions, and scene characteristics. Simplify only cluttered details; do not replace the scene or invent content.\nThe watercolor illustration must be noticeably small: approximately 28%–40% of the image width, with abundant clean negative space on all sides. Do not fill the lower section. Aim for the refined breathing space of a Japanese travel keepsake painting, creative postcard, gallery art print, or independent art publication.\nStyle: Japanese minimalist hand-painted watercolor, travel sketching, and transparent watercolor art prints. Use low-saturation, high-value, clear, restrained colors extracted from the original photo. Retain slight watercolor bleeding, glazing, watermarks from drying pigment, paper grain, and naturally dissolving edges. A few fine pencil or pen lines may support the structure; keep them natural and irregular. Sky, clouds, distant mountains, smoke, or ambient color may be reduced to loose watercolor washes, but the subject must remain clearly recognizable. No oil painting, impasto, anime, children's illustration, 3D, thick outlines, or intense colors.\nTypography: add very little English text directly below the illustration, derived from the image's subject, place, weather, season, time, light, or mood. Do not use fixed copy. Options include a two-to-four-word English title, three keywords joined with “・”, a one-line title plus a short poetic English phrase, or one very short sentence. Keep the text tiny, using handwriting, pencil lettering, a typewriter feel, or a minimalist art typeface, with slightly expanded letter spacing. Use dark gray, gray-blue, or a harmonious low-saturation color. An additional very small line reading “2026” may appear below.\nFinal effect: real photography above and a small minimalist watercolor of the same scene below. Quiet, romantic, restrained, and clear, like a Japanese travel art book, personal travel album, or premium creative art print.",
+      "zh": "生成一张纵向竖版上下对照合成图：上方为原始照片，下方为同一场景的日系极简水彩艺术印刷作品。\n上半部分约占 48%–55%： 直接使用原始照片，保持真实清晰，完整保留原图构图、视角、比例、主体、建筑、人物、宠物、车辆、山川、树木、街景、天空、灯光等实际内容；不得插画化、重绘、改色，不增加或删除物体。\n下半部分约占 45%–52%： 使用大面积暖白 / 象牙白水彩纸背景，带细腻纸张纤维纹理。根据上方原图，在画面中央绘制一幅小尺寸日系手绘水彩插画，保留原图最具识别度的核心元素，并保持大致构图关系、主体位置、视角、比例和场景特征，仅简化杂乱细节，不更换场景、不凭空添加内容。\n水彩插画必须明显偏小： 约占画面宽度的 28%–40%，四周保留大量干净留白，不得铺满下半区域。整体呈现日本旅行纪念画、文创明信片、gallery art print、独立艺术印刷品的高级留白感。\n风格要求： 日系极简手绘水彩、旅行速写、透明水彩艺术印刷品；低饱和、高明度、清透克制，颜色从原图提取。保留轻微水彩渗化、叠色、水痕、纸张颗粒和自然消散边缘，可加入少量纤细铅笔线或钢笔线辅助结构，线条自然不规则。天空、云层、远山、烟雾或环境色可概括为松散水彩色块，但主体必须清晰可辨。禁止油画、厚涂、动漫、儿童插画、3D、粗描边和浓艳色彩。\n文字排版： 在插画正下方加入极少量英文文字，根据图片主题、地点、天气、季节、时间、光线或氛围生成，不使用固定文案。可采用 2–4 词英文标题、3 个关键词用 “・” 连接、一行标题加短诗意英文，或一行极简短句。文字很小，使用手写体、铅笔字、打字机感或极简艺术字体，字距略宽，颜色为深灰、灰蓝或与画面协调的低饱和色。下方可加入一行很小的 “2026”。\n最终效果： 上方真实摄影，下方同一场景的极简水彩小画，安静、浪漫、克制、清透，像日本旅行画册、私人旅行纪念册和高级文创艺术印刷品。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Japanese watercolor",
+      "Minimal art print",
+      "Transparent washes",
+      "Fine pencil"
+    ],
+    "tags": [
+      "Travel keepsake",
+      "Small vignette",
+      "Ivory paper",
+      "Negative space",
+      "Tiny English caption",
+      "3:4",
+      "日系极简水彩",
+      "旅行速写",
+      "水彩艺术印刷",
+      "大面积留白",
+      "上下对照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 19 previous entries remain unchanged. Three independent examples cover modern Japanese architecture, a harbor cat, and a human activity on a river. Each final comparison is exactly 960x1280 (3:4) with 960x640 halves; the chosen 50/50 split falls within both requested percentage ranges. The entire upper camera-photo preview is preserved without crop, stretching, color changes, additions, removals or AI redraw. All source photos already fit. Lower paintings are visually estimated at roughly 33-39% of canvas width, with natural translucent edges and extensive ivory paper margins. Captions are scene-specific: 'Station Morning', 'A Harbor Stroll', and 'Quiet Water'; each has a tiny 2026 below. The year is part of the current art-print design, not an assertion about when older source photographs were captured. Exact subject details, small lettering, geometry and pigment boundaries remain approximate in generated art. No source location is invented for the harbor or river photo."
+  },
+  {
+    "id": "c136d304-0fa0-4738-b7f7-dfdb19a64e43",
+    "slug": "voxel-gallery-diorama",
+    "title": "Voxel gallery diorama",
+    "shortDescription": "A faithful photograph above a floating voxel interpretation of the same scene, with scattered edge pixels, a soft shadow, and one widely spaced title on plain cream.",
+    "beforeImage": "/images/prompts/voxel-gallery-diorama/before.jpg",
+    "afterImage": "/images/prompts/voxel-gallery-diorama/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/voxel-gallery-diorama/before-2.jpg",
+        "afterImage": "/images/prompts/voxel-gallery-diorama/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/voxel-gallery-diorama/before-3.jpg",
+        "afterImage": "/images/prompts/voxel-gallery-diorama/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Vertical 3:4 image, two stacked panels. The top photo meets the bottom cream area directly, with no divider line, gap or border between them.\n\nTOP: the uploaded photo, reproduced faithfully, filling the panel edge to edge.\n\nBOTTOM: the same scene as a minimalist pixel-art diorama on a plain cream background (#F7F3EC). Keep the main subject's shape, colors and text accurate in crisp 3D voxel blocks. Simplify the surroundings into soft pastel pixels, with edges dissolving into scattered pixels. Add a soft floating shadow underneath. Below it, put a centered title (the main name or place from the photo) in uppercase, thin, widely spaced sans-serif. Nothing goes under the title.\n\nClean gallery-poster style, no numbers, no extra text, no watermark.",
+      "zh": "纵向 3:4 图像，由上下两个面板堆叠组成。上方照片与下方奶油色区域直接相接，中间没有分隔线、间隙或边框。\n\n上方：忠实呈现上传的照片，满版铺满整个面板。\n\n下方：将同一场景转化为置于纯奶油色背景（#F7F3EC）上的极简像素艺术立体场景。使用清晰利落的 3D 体素方块，准确保留主体的形状、颜色和文字。将周围环境简化为柔和的粉彩像素，边缘逐渐消散为零散像素。在下方加入柔和的悬浮投影。再在其下方放置居中的标题，内容为照片中的主体名称或地点，使用全大写、纤细、宽字距的无衬线字体。标题下方不放置任何内容。\n\n干净的画廊海报风格，不添加数字、额外文字或水印。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Voxel art",
+      "Pixel diorama",
+      "Floating shadow",
+      "Gallery poster"
+    ],
+    "tags": [
+      "3D blocks",
+      "Scattered pixels",
+      "Cream background",
+      "Single title",
+      "3:4",
+      "体素艺术",
+      "像素微缩场景",
+      "悬浮投影",
+      "奶油色背景",
+      "上下对照"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-29",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 20 previous library entries remain unchanged. Three independent 960x1280 comparisons (3:4) show an indoor Starbucks entrance, a floating cutaway of the visible upper Flatiron facade, and Singapore temple architecture. Upper photo heights are 636/640/640 pixels; lower cream panels are 644/640/640 pixels so every full source preview fits faithfully with no added border, line or gap. The user did not require equal-height panels. Only lower art is generated. Main lettering STARBUCKS COFFEE is preserved on the storefront; the temple's principal gold plaque retains its visible left-to-right character arrangement 寺牙佛 (read 佛牙寺 from right to left). Tiny incidental signage, logo details and precise architectural geometry remain approximate. Every lower panel has one centered uppercase title below its floating shadow: STARBUCKS COFFEE, FLATIRON BUILDING or SINGAPORE; nothing is placed below that title. No year, index, added subtitle, watermark or copied attribution. Native art is raster voxel-style illustration rather than an editable 3D model.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@cicichang.journal/post/DfDrlrAn7ZQ",
+      "author": "@cicichang.journal"
+    }
+  },
+  {
+    "id": "bd48aa9b-d42c-494f-9ce8-b3e4a225278a",
+    "slug": "retro-blue-decorative-print",
+    "title": "Retro blue decorative print",
+    "shortDescription": "A full-page smoky-blue decorative print with cream serif lettering, fine hand-drawn patterns, and a faithful original-photo inset in the lower-right corner.",
+    "beforeImage": "/images/prompts/retro-blue-decorative-print/before.jpg",
+    "afterImage": "/images/prompts/retro-blue-decorative-print/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/retro-blue-decorative-print/before-2.jpg",
+        "afterImage": "/images/prompts/retro-blue-decorative-print/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/retro-blue-decorative-print/before-3.jpg",
+        "afterImage": "/images/prompts/retro-blue-decorative-print/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Using the uploaded photograph, create a 3:4 portrait retro decorative illustration poster. Let the illustration fill the entire canvas, and retain a small original-photo inset in the lower-right corner, approximately 20% of the image width, with its photographic quality unchanged.\nFirst extract the photograph's most recognizable subject. Selectively remove clutter and fragmented background details, then rearrange scale, overlap, and cropping at the edges to create a composition with clear hierarchy and a balance of dense and open areas.\nUse approximately 65% muted smoky blue throughout the illustration, complemented by cream yellow, sage green, and off-white, all in matte flat color. Simplify objects into natural, irregular planar shapes. Use thin, slightly undulating hand-drawn lines, combined with veins, stripes, checks, or spots that follow each form. Alternate dense patterns with uninterrupted color fields, and cover the blue background with tiny polka dots or groups of vertical dashes.\nAdd brief English copy related to the photograph, using cream-yellow uppercase retro serif lettering. Integrate a widely spaced title and short phrases broken into staggered lines within the open spaces. The overall effect should resemble a soft vintage multicolor print with a slight handmade quality. Avoid gradients, three-dimensional lighting or shading, thick outlines, heavy grain, and unrelated flowers or foliage.",
+      "zh": "根据上传照片，生成3:4竖版复古装饰插画海报，插画满铺，右下角保留一张约20%画面宽度的小原图，摄影质感不变。\n先提取照片中最有辨识度的主体，选择性删减杂物和细碎背景，重新安排大小、交叠与边缘裁切，形成有主次、有疏密的构图。\n插画统一使用约65%雾霾蓝，搭配奶油黄、鼠尾草绿和米白，全部哑光平涂。物体概括成自然、不规则的平面形状，用细而略有起伏的手绘线条，结合顺着形体排列的叶脉、条纹、格纹或斑点；密集纹样与完整色块交替，蓝色背景铺细小波点或成组竖向虚线。\n根据照片内容搭配简短英文，用奶油黄复古衬线大写字，疏排标题与错落分行短句融入空隙。整体像柔和的复古套色印花，保留轻微手工感，避免渐变、立体光影、粗描边、厚重颗粒和无关花草。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Retro decorative",
+      "Flat print",
+      "Smoky blue",
+      "Hand-drawn patterns"
+    ],
+    "tags": [
+      "Photo inset",
+      "Cream serif lettering",
+      "Limited palette",
+      "Polka dots",
+      "3:4",
+      "复古装饰",
+      "雾霾蓝",
+      "套色印花",
+      "手绘纹样",
+      "原图小窗"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-10-30",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New entry; all 21 previous entries remain unchanged. Three independent full-page 3:4 posters feature flower-market buckets, a café breakfast and a harbor tabby. This layout is a full-bleed illustration with a small original-photo inset, rather than two stacked panels. The complete source photo occupies exactly 20% of output width in every inset, preserving its aspect ratio, with a 4-pixel off-white keyline and 24-pixel right/bottom margins. Subject hierarchy, overlap, edge cropping, thin patterned linework and uppercase cream serif copy follow the brief. Flower motifs are tied to the flower-market photo; the breakfast and cat examples add no unrelated flowers or foliage. Generated scene details, lettering, color coverage and flatness remain approximate. A nearest-prototype RGB estimate on each illustrated base gives smoky-blue coverage of 61.5%, 58.2% and 65.6%, recorded with the method in palette-review.json; this is not exact four-color separation. Some subtle tonal variation remains. Native artwork is a raster illustration, not editable vector or print separations."
+  },
+  {
+    "id": "2e02b382-dc3d-4671-b541-a81354d82906",
+    "slug": "palette-knife-landmark-reflections",
+    "title": "Palette-knife landmark reflections",
+    "shortDescription": "A single sweep of oil paint carries a miniature landmark and its reflection across white paper, framed by sculpted ivory clouds.",
+    "beforeImage": "/images/prompts/palette-knife-landmark-reflections/before.jpg",
+    "afterImage": "/images/prompts/palette-knife-landmark-reflections/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/palette-knife-landmark-reflections/before-2.jpg",
+        "afterImage": "/images/prompts/palette-knife-landmark-reflections/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/palette-knife-landmark-reflections/before-3.jpg",
+        "afterImage": "/images/prompts/palette-knife-landmark-reflections/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "en": "Using the attached picture as a reference, create an oil painting in the style of a 3D miniature landscape. Build tangible depth with palette-knife impasto of varying thickness. Use a 3:4 portrait format and a centered diagonal composition. Choose the dominant hue from the landmark's signature color or a color commonly associated with its city. A stroke of oil paint in that hue runs from the lower left to the upper right, supporting a finely detailed landmark. Accurately depict its recognizable silhouette, structure, and materials, with only a few related details around it. Echo the building's dominant color in the paint at its base and in the water in front. Show the entire landmark clearly reflected in the water, retaining natural ripples of light and layered color. Behind the building, sculpt clusters of milky-white clouds from thick oil paint. Vary their sizes and overlap them at different depths, with visibly raised paint, palette-knife texture, and soft cast shadows. An orange-gold sun rises between the clouds. View the scene from above at an angle of about 45 degrees, in soft side light. Keep the layout minimal, leaving generous areas of textured white paper exposed. Give the paint edges natural scrapes and broken brushstrokes. No text or watermark.",
+      "zh": "attached picture，油畫風格，3D微景觀，調色刀厚塗，以厚薄不同的顏料塑造真實立體感。3:4直幅，居中斜構圖，根據地標建築本身的代表色，或大眾印象中的城市色彩，決定畫面主色調。一抹相應色調的油彩從左下向右上延伸，承托精緻的地標建築，準確呈現其標誌性輪廓、結構與材質，周圍點綴少量相關景物。底部油彩與前方水面呼應建築主色，水面清晰映出完整地標倒影，保留自然波光與色彩層次。建築後方乳白色雲團由厚油彩堆塑，大小錯落、前後疊壓，帶有明顯隆起厚度、刮刀紋理與柔軟落影，橙金色太陽從雲間升起。約45度斜俯視，柔和側光，極簡布局，大面積白色紋理紙張留白，油彩邊緣呈現自然刮擦與斷裂筆觸，無文字、無浮水印。 "
+    },
+    "category": "Poster",
+    "styles": [
+      "Impasto",
+      "Palette knife",
+      "Miniature landscape"
+    ],
+    "tags": [
+      "Oil painting",
+      "Water reflection",
+      "Textured paper",
+      "3:4",
+      "厚塗油畫",
+      "3D微景觀",
+      "調色刀",
+      "水面倒影"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-11-05",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "Three matched examples use jade for Taipei 101, harbour blue and gold for Hong Kong, and rose for Shanghai. The Taipei water is an imagined element of the painting. The generated scenes and the requested 45-degree elevated viewpoint are approximate.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ellain_tech/post/DfTRWemGiFy",
+      "author": "@ellain_tech",
+      "notes": "Adapted to use an uploaded photograph in place of the city/landmark name."
+    }
+  },
+  {
+    "id": "dc6c3425-c444-4a17-8979-811f524834bd",
+    "slug": "deckle-paper-editorial",
+    "title": "Deckle Paper Editorial",
+    "shortDescription": "A quiet 3:4 editorial poster pairing realistic photography with torn cotton paper, a soft subject overlap, a faint watercolor echo and poetic serif typography.",
+    "beforeImage": "/images/prompts/deckle-paper-editorial/before.jpg",
+    "afterImage": "/images/prompts/deckle-paper-editorial/after.png",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/deckle-paper-editorial/before-2.jpg",
+        "afterImage": "/images/prompts/deckle-paper-editorial/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/deckle-paper-editorial/before-3.jpg",
+        "afterImage": "/images/prompts/deckle-paper-editorial/after-3.png"
+      }
+    ],
+    "prompt": {
+      "en": "Use the uploaded image as the subject reference.\n3:4 vertical editorial poster, top-bottom contrast.\nTop: realistic photo of the subject in its natural setting, soft natural light, shallow depth of field, bokeh.\nBottom: off-white textured cotton paper with a torn deckle edge, laid directly over the photo with only a soft shadow. No white gap, border or dividing line.\nPart of the real subject extends onto the paper and casts a soft 3D shadow.\nOn the paper: a faint grey watercolor silhouette of the same subject, an elegant serif title with the subject's name, a small spaced uppercase subtitle, and a few lines of poetic italic text.\nMinimal, quiet, airy, muted palette, magazine aesthetic, ultra-detailed.",
+      "zh": "使用上传的图片作为主体参考。\n3:4 竖版编辑风格海报，上下形成对比。\n上部：主体在其自然环境中的真实照片，柔和的自然光，浅景深，散景。\n下部：带有撕裂毛边的米白色纹理棉纸，直接覆盖在照片上，仅有柔和的阴影。不要白色间隙、边框或分隔线。\n真实主体的一部分延伸到纸张上，并投下柔和的立体阴影。\n纸张上：同一主体的淡灰色水彩剪影、以主体名称为内容的优雅衬线体标题、字母间距疏朗的小号全大写副标题，以及几行诗意的斜体文字。\n极简、安静、轻盈、低饱和配色、杂志美学、超精细细节。"
+    },
+    "category": "Photography",
+    "styles": [
+      "Editorial",
+      "Watercolor",
+      "Minimal"
+    ],
+    "tags": [
+      "Torn paper",
+      "Cotton paper",
+      "Serif typography",
+      "3:4",
+      "Soft shadows",
+      "撕纸",
+      "水彩",
+      "编辑风格"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "Three independent examples: flower market, coffee and croissant, harbor cat. English wording and line breaks preserved; Simplified Chinese translation included. Added as a new entry at the user's request; existing entries retained.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@cicichang.journal/post/DfYSVjKH8uC",
+      "author": "@cicichang.journal"
+    }
+  },
+  {
+    "id": "9a1fba0e-b4cc-4bc1-b3da-2928f3b62ea9",
+    "slug": "paper-cut-landscape-study",
+    "title": "Paper-cut Landscape Study",
+    "shortDescription": "Pair an original photograph with the same scene rebuilt as a layered cardstock diorama, finished with quiet editorial typography in a seamless 3:4 poster.",
+    "beforeImage": "/images/prompts/paper-cut-landscape-study/before.jpg",
+    "afterImage": "/images/prompts/paper-cut-landscape-study/after.png",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/paper-cut-landscape-study/before-2.jpg",
+        "afterImage": "/images/prompts/paper-cut-landscape-study/after-2.png"
+      },
+      {
+        "beforeImage": "/images/prompts/paper-cut-landscape-study/before-3.jpg",
+        "afterImage": "/images/prompts/paper-cut-landscape-study/after-3.png"
+      }
+    ],
+    "prompt": {
+      "en": "3:4 vertical image, top and bottom halves joined seamlessly, no white line or border.\nTOP: the uploaded photo, unchanged.\nBOTTOM: the same scene and composition recreated as a layered paper-cut diorama — textured cardstock, cut edges, soft shadows between layers, muted palette from the photo, cream paper background.\nUpper-left of bottom half: editorial text — large 2-line serif title matching the mood, small spaced uppercase subtitle \"LANDSCAPE STUDY / 01\", 3 keywords, one short poetic line. Minimal, premium magazine style.",
+      "zh": "3:4 竖版图像，上下两半无缝衔接，不要白线或边框。\n上半部：上传的照片，保持不变。\n下半部：将同一场景和构图重现为多层剪纸立体景观——带纹理的卡纸、剪切边缘、层与层之间柔和的阴影、从照片中提取的低饱和配色，以及奶油色纸张背景。\n下半部左上角：编辑风格文字排版——符合氛围的大号两行衬线体标题、小号加宽字距的大写副标题“LANDSCAPE STUDY / 01”、3 个关键词，以及一句简短的诗意文字。极简、高级杂志风格。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Paper-cut",
+      "Diorama",
+      "Editorial"
+    ],
+    "tags": [
+      "Layered cardstock",
+      "Landscape study",
+      "Photo split",
+      "Serif typography",
+      "3:4",
+      "剪纸",
+      "立体纸艺",
+      "风景",
+      "编辑排版"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "New library entry. Three examples: Autumn Passage, Oirase Whispers and Ancient Stillness. The prompt preserves the supplied English wording; scene-specific titles, keywords and poetic lines appear only in generation requests. Generated photographs, scene details and lettering are approximate: the requested unchanged top photograph is not guaranteed to be pixel-identical to its Before source. No manual compositing was used.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@cicichang.journal/post/Dfqas4ukWES",
+      "author": "@cicichang.journal"
+    }
+  },
+  {
+    "id": "8f56e583-dd9a-46e6-a76a-7f3949a85e97",
+    "slug": "vintage-travel-memory-stamp",
+    "title": "Vintage Travel Memory Stamp",
+    "shortDescription": "An original photograph above a small collectible memory stamp: poetic subject reduction, handmade vintage print textures, and generous warm-paper negative space.",
+    "beforeImage": "/images/prompts/vintage-travel-memory-stamp/before.jpg",
+    "afterImage": "/images/prompts/vintage-travel-memory-stamp/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/vintage-travel-memory-stamp/before-2.jpg",
+        "afterImage": "/images/prompts/vintage-travel-memory-stamp/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/vintage-travel-memory-stamp/before-3.jpg",
+        "afterImage": "/images/prompts/vintage-travel-memory-stamp/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "zh": "请将我上传的每一张照片分别制作成一张独立的高级极简设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。\n\n上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影与独立出版物般的展览质感。为适配画幅，可自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。\n\n下半部分不要复制完整照片，也不要保留全部对象，而是只提取照片中最具识别性的主体、轮廓、结构、姿态与叙事关系，并围绕原图的含义、情绪、象征、文化联想与心理张力进行语义压缩与重构。将真实场景转化为一枚具有收藏意义的旅行纪念邮票，将普通瞬间提升为可被保存的文化记忆；邮票不是装饰边框，而是整幅画面的创意核心，是承载地点、时间、距离与私人记忆的“记忆容器”。\n\n下半部分采用 Vintage Travel Stamp / Vintage Ephemera Illustration / Travel Journal Illustration 的视觉逻辑，以邮票这一微缩载体封存一段关于原图的私人记忆。主体无论是人物、建筑、动物、植物、食物、器物还是自然景观，都应删去绝大多数非必要信息，只留下最能成立身份识别的视觉锚点，通过简化轮廓、符号化形体、手绘线条、有限色块和少量辅助细节重新组织，使其形成“现实对象 → 文化符号 → 私人记忆”的转换关系。不要描摹全部细节，不要追求完整场景，只保留最值得被记住的部分。\n\n构图强调小尺度收藏物与超级多留白的关系，运用主动负空间与格式塔式删减，让邮票成为唯一清晰的视觉核心，其余空间主动舍弃。邮票可居中、偏心、贴边或局部裁切，根据主体方向、比例与情绪自由安排，但始终保持清晰主次、视觉呼吸与编辑式平衡。留白不是空白，而是空气、距离、时间、远方与想象空间本身。\n\n材质采用 hand-drawn illustration、colored pencil texture、wax crayon marks、paper grain、screen-print imperfections 的温和手工感，保留轻微线条抖动、不均匀填色、颜色轻微越界、纸张纤维与旧纸印刷感，使画面像一本旅行手账中的一页、一枚来自某地的旧邮票，或一件被保存下来的私人收藏物，而不是光滑的数字插画。\n\n配色从上方照片中提取最具情绪价值与识别度的颜色重新调制，而不是平均复制。整体转化为温暖、柔和、复古但不陈旧的有限色盘，例如奶油白、暖米色、雾蓝、植物绿、砖橙、珊瑚红、柔黄等自然综合色。颜色应亲切、安静、带有生活温度和收藏感，避免灰脏、暗沉、过度复古、廉价糖果感和无序杂色。\n\n文字少量介入，根据照片主体、地点、情绪、文化含义或私人记忆自由生成简短标题、邮票文字、手写注释或微型标记。字体应细小、优雅、略带手工感或复古印刷感，使文字像邮票上的真实信息或旅行手账中的自然记录，而不是后期硬加的标题系统。\n\n整体风格参考 Vintage Travel Stamp Illustration × Editorial Illustration × Folk Memory Artifact，呈现复古、温暖、诗意、克制、具有收藏感与私人记忆感的视觉效果。最终效果不是把照片画成插画，而是从一张普通照片中提炼出一个可以独立成立的漂亮片刻；即使原始照片并不精美，也能通过删减、留白与重构，被转化为一件值得保存的视觉纪念物。\n\n避免完整场景复制、信息堆积、普通插画、商业明信片模板、复杂背景、过度装饰、卡通感、廉价文创感和明显数字生成感。",
+      "en": "Please turn each photograph I upload into its own independent, premium minimalist design poster. Do not combine multiple photographs; output each photograph separately. Use an overall 3:4 portrait composition, with the upper and lower regions strictly equal in height, each occupying 50% of the image.\n\nRetain the original photograph in the upper half, preserving the subject's structure, realistic texture, natural light and shadow, and original color atmosphere. Apply only subtle, refined color grading to give it the exhibition quality of art photography and an independent publication. To fit the format, the sky, ground, or surrounding background may be naturally extended, but the subject must not be stretched, distorted, or altered.\n\nIn the lower half, do not copy the entire photograph or retain every object. Extract only its most recognizable subjects, silhouettes, structures, poses, and narrative relationships, then compress and reconstruct their meaning around the original image's significance, emotion, symbolism, cultural associations, and psychological tension. Transform the real scene into a collectible travel souvenir postage stamp, elevating an ordinary moment into cultural memory that can be preserved. The stamp is not a decorative border: it is the creative core of the entire image, a “memory vessel” carrying place, time, distance, and personal memories.\n\nUse the visual logic of Vintage Travel Stamp / Vintage Ephemera Illustration / Travel Journal Illustration in the lower half, sealing a personal memory of the original image within the miniature medium of a postage stamp. Whether the subject is a person, building, animal, plant, food, object, or natural landscape, remove the vast majority of unnecessary information. Retain only the visual anchors essential to its identity, reorganizing them through simplified outlines, symbolic forms, hand-drawn lines, limited color blocks, and a few supporting details to establish the transformation “real object → cultural symbol → personal memory.” Do not render every detail or pursue a complete scene; keep only what is most worth remembering.\n\nEmphasize the relationship between a small collectible object and exceptionally generous negative space. Use active negative space and Gestalt-style reduction to make the stamp the sole clear visual focus, deliberately relinquishing the remaining space. The stamp may be centered, off-center, aligned to an edge, or partially cropped, freely arranged according to the subject's direction, proportions, and mood, while always maintaining a clear hierarchy, visual breathing room, and editorial balance. Negative space is not emptiness: it is air, distance, time, faraway places, and room for imagination itself.\n\nUse the gentle handmade qualities of hand-drawn illustration, colored pencil texture, wax crayon marks, paper grain, and screen-print imperfections. Retain slight line wobble, uneven fills, colors straying subtly beyond outlines, paper fibers, and the feel of printing on old paper. The image should resemble a page from a travel journal, an old postage stamp from somewhere, or a preserved personal collectible, rather than a smooth digital illustration.\n\nSelect and remix the colors with the greatest emotional value and recognizability from the upper photograph, rather than copying all its colors equally. Translate them into a warm, soft, vintage yet fresh limited palette, such as cream white, warm beige, misty blue, botanical green, brick orange, coral red, and soft yellow. Colors should feel approachable, quiet, warm with everyday life, and collectible. Avoid muddy grays, dull darkness, excessive aging, cheap candy colors, and disorderly mixtures.\n\nIntroduce text sparingly. Freely generate short titles, stamp lettering, handwritten annotations, or miniature marks based on the photograph's subject, location, emotion, cultural meaning, or personal memory. Typography should be small, elegant, and slightly handmade or reminiscent of vintage printing, so the words feel like genuine information on a stamp or natural notes in a travel journal, rather than a title system imposed afterward.\n\nReference Vintage Travel Stamp Illustration × Editorial Illustration × Folk Memory Artifact for an overall effect that is vintage, warm, poetic, restrained, collectible, and imbued with personal memory. The final result should not simply turn a photograph into an illustration, but distill an ordinary photograph into a beautiful moment that stands on its own. Even an unremarkable original photograph can become a visual memento worth keeping through reduction, negative space, and reconstruction.\n\nAvoid copying complete scenes, information overload, generic illustration, commercial postcard templates, complex backgrounds, excessive ornament, a cartoon look, cheap souvenir merchandise aesthetics, and an obviously digitally generated appearance."
+    },
+    "category": "Illustration",
+    "styles": [
+      "Vintage travel stamp",
+      "Editorial illustration",
+      "Hand-drawn"
+    ],
+    "tags": [
+      "travel",
+      "postage stamp",
+      "memory",
+      "negative space",
+      "paper grain",
+      "旅行",
+      "邮票",
+      "私人记忆"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "3:4 portrait posters with equal photographic and illustrated halves. A single postage stamp is the lower panel's visual focus, distilling a recognizable subject into a personal memory artifact. Generated upper photographs can contain changes in detail, crop, or color; these are illustrative examples rather than pixel-identical photo preservation. Small stamp lettering and denominations are decorative.",
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@inkacalinka/post/DfeeSJrmxO4",
+      "author": "@inkacalinka"
+    }
+  },
+  {
+    "id": "bfed5e4c-386c-4f9d-a931-52732a2c5b5b",
+    "slug": "abstract-symbol-editorial",
+    "title": "Abstract Symbol Editorial",
+    "shortDescription": "Pair a real photograph with one abstract identity mark built from geometric modules, fine arcs, negative space and tactile print textures.",
+    "beforeImage": "/images/prompts/abstract-symbol-editorial/before.jpg",
+    "afterImage": "/images/prompts/abstract-symbol-editorial/after.webp",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/abstract-symbol-editorial/before-2.jpg",
+        "afterImage": "/images/prompts/abstract-symbol-editorial/after-2.webp"
+      },
+      {
+        "beforeImage": "/images/prompts/abstract-symbol-editorial/before-3.jpg",
+        "afterImage": "/images/prompts/abstract-symbol-editorial/after-3.webp"
+      }
+    ],
+    "prompt": {
+      "zh": "请将我上传的照片制作成一张独立的3:4竖版高级设计海报；整张画布上下严格1:1划分，上半区占50%，下半区占50%，上半部分为真实摄影，下半部分为提炼自主体内核的抽象视觉符号。\n上半部分保留原图主体结构、真实质感、自然光影与原生色彩氛围，仅做轻量高级调色，达到艺术摄影、独立出版物质感。可自然延展背景适配画幅，严禁拉伸、扭曲、改动主体本身。\n下半部分提取照片核心识别信息：主体轮廓、结构、姿态、叙事关系，不复刻完整物象，压缩成可识别的抽象视觉标识。运用几何解构、模块化形态、线条结构、负空间、符号化手法，做成高端品牌标识、实验设计系统里的核心符号。抓核心气质而非细碎细节，保证极简图形仍能关联原图对象。视觉风格：post-digital graphic design、deconstructed Swiss design、generative symbol system、diagrammatic abstraction。使用几何模块、细线条、圆弧轨迹、网格、微型符号、编号逻辑、抽象节点搭建系统化符号。\n追求秩序 × 误差、精密 × 手工痕迹、数字 × 模拟、理性 × 情绪的对冲感，以最少元素塑造强识别度，拒绝繁复。构图高度克制，主体符号为唯一视觉焦点，居中或微偏移，大面积留白透气。禁止堆砌多图标、做成信息图表，对标艺术机构、建筑事务所、实验厂牌、高端品牌的核心视觉标识。文字仅作为系统组件，不做主标题；可搭配极小的编号、字母、短句，和符号形成索引关联，字体精细克制，是档案、实验刊物式的标注感。色彩从上图提取标志性色调，重构为品牌色彩体系。少量高识别色作为功能编码，如青绿、蓝、洋红、橙，搭配灰白、暖白底色形成对比；色彩是系统标记而非装饰，避开杂乱配色、廉价霓虹、流水线商业渐变。材质融合：xerox texture、risograph grain、print registration error、scanner noise、subtle paper texture。增加微弱印刷错位、颗粒、扫描噪点、边缘不完美感，赋予数字符号实体印刷质感。最终目标是从照片萃取独立自洽的视觉基因：克制精简、带有文化记忆与系统美学的抽象 Logo。",
+      "en": "Turn the photograph I upload into one independent, premium 3:4 portrait design poster. Divide the entire canvas strictly into equal upper and lower halves, each occupying 50%. The upper half is real photography; the lower half is an abstract visual symbol distilled from the subject's essence.\nIn the upper half, preserve the original subject's structure, realistic texture, natural light and shadow, and original color atmosphere. Apply only light, refined color grading to achieve the quality of art photography and an independent publication. The background may be naturally extended to fit the format, but never stretch, distort, or alter the subject itself.\nIn the lower half, extract the photograph's essential identifying information: the subject's silhouette, structure, pose, and narrative relationships. Do not reproduce the complete object; compress it into a recognizable abstract visual mark. Use geometric deconstruction, modular forms, linear structures, negative space, and symbolic methods to create the core symbol of a premium brand identity or an experimental design system. Capture the essential character rather than minute details, ensuring that even the minimal graphic still relates to the original subject. Visual style: post-digital graphic design, deconstructed Swiss design, generative symbol system, and diagrammatic abstraction. Build a systematic symbol from geometric modules, fine lines, orbital arcs, grids, miniature symbols, numbering logic, and abstract nodes.\nSeek the tension between order × error, precision × handmade traces, digital × analog, and reason × emotion. Establish strong recognizability with the fewest elements and reject complexity. Keep the composition highly restrained, with the subject symbol as the sole visual focus, centered or slightly offset, surrounded by generous breathing room. Do not pile up multiple icons or make an infographic. Aim for the core visual identities of art institutions, architecture studios, experimental labels, and premium brands. Text serves only as a system component, never as a main headline. Very small numbers, letters, or short phrases may index the symbol, using fine, restrained typography with the annotation quality of an archive or experimental publication. Extract signature colors from the upper photograph and reconstruct them as a brand color system. Use a few highly recognizable colors as functional coding, such as teal, blue, magenta, or orange, against gray-white or warm-white backgrounds. Color is a system marker rather than decoration; avoid chaotic palettes, cheap neon, and formulaic commercial gradients. Blend xerox texture, risograph grain, print registration error, scanner noise, and subtle paper texture. Add slight print misregistration, grain, scanning noise, and imperfect edges to give the digital symbol the material quality of physical printing. The ultimate goal is to extract a self-contained visual identity from the photograph: a restrained, simplified abstract logo carrying cultural memory and a systematic aesthetic."
+    },
+    "category": "Poster",
+    "styles": [
+      "Abstract symbol",
+      "Swiss design",
+      "Risograph"
+    ],
+    "tags": [
+      "Geometric identity",
+      "Photo split",
+      "Generative symbols",
+      "Print texture",
+      "3:4",
+      "抽象符号",
+      "几何解构",
+      "编辑海报"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@hirooo.photo/post/Dfwa0dbEfQh",
+      "author": "@hirooo.photo",
+      "notes": "Prompt shared in two comments. The sharing account says the original author is unknown."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17",
+    "featured": false,
+    "sample": false,
+    "notes": "Three examples: Himeji Castle, a café breakfast and a harbor cat. Generated photo panels preserve the overall subjects but may alter framing and fine details; they are not pixel-identical originals. Small labels and coordinates are graphic annotations, not verified location data."
+  },
+  {
+    "id": "46653f18-35c3-4314-a810-e168a35a21ed",
+    "slug": "two-ink-architecture-emblem",
+    "title": "Two-Ink Architecture Emblem",
+    "shortDescription": "Distill a building into a two-ink emblem with rounded outlines, offset blocks, and vintage print grain.",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before.jpg",
+    "afterImage": "/images/prompts/two-ink-architecture-emblem/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/pastel-city-landmark/before-2.jpg",
+        "afterImage": "/images/prompts/two-ink-architecture-emblem/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/pastel-city-landmark/before-3.jpg",
+        "afterImage": "/images/prompts/two-ink-architecture-emblem/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Redesign the building in the uploaded photograph as a compact East Asian–inspired geometric emblem. Keep the roofline, silhouette, and building features that make the subject recognizable. Reduce them to three to five interlocking shapes, viewed head-on or from a shallow axonometric angle.\n\nUse dark, round-ended outlines in two weights. Print the shapes in two ink families: vermilion or warm orange, and indigo or lake blue. Add dry vintage print grain, a few offset slices, and occasional translucent overlaps. Use simplified door or window grilles, cloud bands, or dots where they help the composition. Let short lines and stepped shapes resolve the base and sides.\n\nConcentrate the detail in the emblem and open up the edges into generous warm-white margins. Keep the illustration flat. Exclude gradients, realistic shadows, and rendered depth.",
+      "zh": "把上传照片里的建筑重构为一枚现代东方几何徽章。保留让建筑易辨认的屋顶轮廓、整体剪影和关键结构，把它们概括为三至五个衔接的几何形。采用正视或轻微轴测角度。\n\n用两种线宽的深墨色圆角线条勾边。使用两组印墨色：朱砂红或暖橙，以及靛蓝或湖蓝。加入干爽的旧印刷颗粒、局部错位切片和少量半透明叠印。视构图需要添加简化门窗格栅、云纹或圆点，以短横线和阶梯形收束底部及侧翼。\n\n细节集中于徽章，向外围简化，并在暖白底上留出宽裕边距。保持平面造型，避免渐变、写实阴影与三维渲染。"
+    },
+    "category": "Architecture",
+    "styles": [
+      "Geometric",
+      "Printmaking",
+      "Retro"
+    ],
+    "tags": [
+      "overprint",
+      "architecture",
+      "emblem",
+      "双色叠印",
+      "建筑徽章"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@lch1776244/post/Dgo0Pg_GPcY",
+      "author": "@lch1776244",
+      "notes": "Adapted from the two-ink architectural emblem prompt in the author’s follow-up."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "sample": false
+  },
+  {
+    "id": "62235bed-1ec9-431b-8d59-a4418614a38d",
+    "slug": "shell-mosaic-landscape",
+    "title": "Shell Mosaic Landscape",
+    "shortDescription": "Rebuild the scene from a sparse grid of matte shell tiles that dissolve into warm-white space.",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before-3.jpg",
+    "afterImage": "/images/prompts/shell-mosaic-landscape/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/retro-blue-decorative-print/before-3.jpg",
+        "afterImage": "/images/prompts/shell-mosaic-landscape/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/second-world-continuation/before-2.jpg",
+        "afterImage": "/images/prompts/shell-mosaic-landscape/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Make an individual vertical poster for each source photograph. Allocate exactly half of the canvas to each section. In the upper half, keep the subject, posture, composition, natural light, and photographic texture intact. Use light editorial grading and extend the background if needed without stretching the subject.\n\nIn the lower half, translate the scene’s defining forms and movement into a sparse pixel mosaic. Arrange up to 200 similarly sized squares on a consistent grid. The squares should look like matte chips cut from rough shell or mineral layers, with slight chipping, powdery grain, subtle relief, and visible natural strata. Cluster the tiles around the focal form and let isolated pieces thin out and disappear at the edges.\n\nTreat the mosaic as a small imprint occupying roughly 30% of the lower panel. Leave the rest as warm-white or near-white negative space, using asymmetry when it follows the source composition. Rework the photograph’s brightest colors into a clear, uplifting palette. Balance cool and warm colors, keep natural variations in the shells, and reserve stronger warm hues for tiny accents. Avoid dull grays, neon, glossy plastic, and heavy pearlescence.\n\nIf typography helps, use a short, quiet typewriter-style caption close to the mosaic or in the empty area. The effect should feel like contemporary material art on paper. Remove unnecessary details and avoid game graphics, elaborate scenery, or a busy layout.",
+      "zh": "每张源照片分别做成一张直式海报，上下区域各占一半。上半部保留主体、姿态、构图、自然光和摄影质感，只做轻微的编辑调色。需要时延展背景，避免拉伸主体。\n\n下半部把场景中最容易辨认的结构和走势转为稀疏的像素马赛克。将最多两百块大小相近的方块放在统一网格上。材料如粗粝贝壳或矿物层切成的哑光薄片，应带轻微缺口、粉质颗粒、浅浮凸与天然层理。方块在主体附近集中，向外逐渐疏落，最后以零星碎片消隐。\n\n让这枚小型拼贴约占下半区的三成，其余留作暖白或近白空间。可以顺着原图的视觉重心作不对称安排。从照片明亮的颜色出发，调制清澈而有活力的配色，用冷暖对照与少量暖色点缀，保留贝壳自然色差。避免灰浊、荧光、光滑塑料感和过强的珠光。\n\n如有需要，只用少量打字机风格的文字，安静地放在拼贴边缘或留白里。成品要有当代材料艺术和纸面展览海报的质感。舍弃无关细节，避免游戏界面、复杂背景和拥挤版式。"
+    },
+    "category": "Landscape",
+    "styles": [
+      "Mosaic",
+      "Material collage",
+      "Editorial"
+    ],
+    "tags": [
+      "shell tiles",
+      "pixel art",
+      "negative space",
+      "贝壳像素",
+      "天然拼贴"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@lch1776244/post/DggyPb2iMbX",
+      "author": "@lch1776244",
+      "notes": "Adapted from the author’s photo-and-shell-pixel poster prompt."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "sample": false
+  },
+  {
+    "id": "68d78d3c-6e71-49a9-a135-8905506327d1",
+    "slug": "travel-geometry-graphic",
+    "title": "Travel Geometry Graphic",
+    "shortDescription": "Turn the shape and colors of a travel photo into one horizontal experimental graphic with archival details.",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before-2.jpg",
+    "afterImage": "/images/prompts/travel-geometry-graphic/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/pastel-city-landmark/before-3.jpg",
+        "afterImage": "/images/prompts/travel-geometry-graphic/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/impasto-miniature-landscape/before.jpg",
+        "afterImage": "/images/prompts/travel-geometry-graphic/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Translate the uploaded photograph into a unified 3:2 landscape-format graphic poster. Study its silhouettes, orientation, structural rhythm, and relationships, then condense the scene into one recognizable abstract sign. Make the entire canvas an illustration with no inserted photography and no divisions.\n\nBuild the sign with a few geometric modules. Use fine construction lines, curves, grid fragments, small index marks, and nodes as needed. Draw on post-digital graphics and deconstructed Swiss editorial design. Put the main form near the center, allow substantial clear space around it, and keep secondary elements subordinate. Balance precise construction with small analog imperfections. Keep titles and technical annotations discreet.\n\nTake a small number of signature colors from the source and translate them into a cohesive print palette against warm white or light neutral gray. Use subtle risograph or copier grain, slight ink offsets, scanned-paper texture, and imperfect edges. Aim for a collectible contemporary design print with one clear focal point. Avoid photorealism, collage panels, generic gradients, and infographic layouts.",
+      "zh": "将上传照片转为一张完整的 3:2 横版图形海报。观察剪影、方向、结构节奏和物体关系，再把场景提炼为一个易辨认的抽象标志。整张画面统一为插画，不嵌入摄影图，也不切分画面。\n\n用少量几何模块建立标志，按需加入细结构线、弧线、局部网格、小型索引符号与节点。借鉴后数字平面设计与解构式瑞士编排。将主要图形放在中央附近，四周留出充分空间，并让辅助元素退居次要位置。在精准秩序中保留少量手工偏差。标题及技术标注应小而克制。\n\n从原照提取少量标志性色，整理成统一的印刷色谱，置于暖白或浅中性灰底上。用细微的孔版或复印颗粒、轻度套印错位、扫描纸纹与不规则边缘增加触感。成品像一张可收藏的当代设计印刷品，保持单一焦点。避免写实画面、拼贴分栏、普通渐变和信息图式布局。"
+    },
+    "category": "Travel",
+    "styles": [
+      "Geometric",
+      "Swiss design",
+      "Experimental"
+    ],
+    "tags": [
+      "graphic symbol",
+      "landscape",
+      "risograph",
+      "旅行几何",
+      "抽象图形"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@wang_fong_ya/post/Df7FpCiDwl5",
+      "author": "@wang_fong_ya",
+      "notes": "Travel examples in this thread. The underlying prompt appears in @sergeydishuk.photo’s linked thread."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "sample": false
+  },
+  {
+    "id": "988b89b1-6336-482d-9da6-b4e4150ca8cd",
+    "slug": "beyond-the-frame-editorial",
+    "title": "Beyond the Frame Editorial",
+    "shortDescription": "A photographic subject crosses a narrow color window in a quietly typeset editorial poster.",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before.jpg",
+    "afterImage": "/images/prompts/beyond-the-frame-editorial/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/retro-blue-decorative-print/before-3.jpg",
+        "afterImage": "/images/prompts/beyond-the-frame-editorial/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/second-world-continuation/before-3.jpg",
+        "afterImage": "/images/prompts/beyond-the-frame-editorial/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Create a separate 3:4 vertical editorial poster from each uploaded photograph. Divide the height evenly. In the upper half, retain the subject, pose, texture, and color atmosphere of the original, with only gentle photo grading or a natural extension of the background where needed.\n\nIn the lower half, extract the main subject and its relationship to the scene. Set it against a slim, muted geometric window that follows the subject’s direction of motion or visual axis. Let part of the subject project outside the window into the surrounding space. Retain real photographic detail, use color drawn from the source, and give the whole lower design one clear point of focus.\n\nUse warm white or very light gray with generous open space and a few barely visible lines. Add a short English title and a small amount of fine print. Aim for an airy art-magazine layout with restrained typography and a natural sense of movement.",
+      "zh": "每张上传照片独立做成一张 3:4 直式编辑海报，上下区域各占一半。上半部保留原照的主体、姿态、质感和色彩气氛，只轻微调色，必要时自然延伸背景。\n\n下半部提取主角及其与场景的关系，放进一个细长、低饱和的几何窗口。窗形方向顺着主体的动势或视觉轴线，让主体的一部分越过窗口，伸入旁边的留白。保留真实摄影细节，配色取自原照，整个下半区只保留一个主要视觉焦点。\n\n用暖白或极浅灰底、大面积留白和几条很淡的线。加入简短的英文标题及少量精致小字，做成轻盈的艺术杂志版面，文字克制，画面有自然动感。"
+    },
+    "category": "Editorial",
+    "styles": [
+      "Photographic",
+      "Geometric",
+      "Minimalist"
+    ],
+    "tags": [
+      "frame break",
+      "photo cutout",
+      "magazine",
+      "画外有光",
+      "越框构图"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ellain_tech/post/Df55JHAmvNF",
+      "author": "@ellain_tech",
+      "notes": "Adapted from the author’s 画外有光 prompt in the follow-up."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "sample": false
+  },
+  {
+    "id": "photo-to-paper-sculpture",
+    "slug": "photo-to-paper-sculpture",
+    "title": "Photo to Paper Sculpture",
+    "shortDescription": "A 3:4 split poster pairing a photograph with its folded, layered paper reconstruction and a title cut from paper.",
+    "beforeImage": "/images/prompts/photo-to-paper-sculpture/before.jpg",
+    "afterImage": "/images/prompts/photo-to-paper-sculpture/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/photo-to-paper-sculpture/before-2.jpg",
+        "afterImage": "/images/prompts/photo-to-paper-sculpture/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/photo-to-paper-sculpture/before-3.jpg",
+        "afterImage": "/images/prompts/photo-to-paper-sculpture/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "**Photography × Paper Sculpture | Split-Panel Art Poster**\nCreate a separate high-end design poster for each uploaded photograph. Use one photo per poster and output each one independently. Do not combine multiple photos into a collage. Use a vertical 3:4 canvas split horizontally at the exact midpoint, so each panel occupies 50% of the canvas height.\n\n【Upper panel】 Preserve the photograph’s main subject, including its structure, outline, proportions, pose, texture, natural light and shadows, and original color atmosphere. Apply only restrained, magazine-quality color grading for the finish of an art publication or exhibition photograph. Extend the background naturally where needed. Never stretch, distort, or alter the subject.\n\n【Lower panel】 Extract the photograph’s most recognizable silhouette, dynamic pose, core palette, and narrative relationships, and translate them into a refined three-dimensional paper sculpture collage. Instead of mechanically replicating photographic details, simplify forms through folded planes, cut facets, nested layers, assembled pieces, and positive and negative cutouts. Make the original subject immediately recognizable while giving it clear geometry and the physical character of handmade paper sculpture.\n\nThe lower composition need not be centered. Arrange it around the subject’s visual weight, contour direction, mass, and motion. Use overlapping layers, contrast in scale, diagonal tension, negative space, and positive and negative shapes to create rhythm. The subject can sit off-center or extend beyond a crop. Supporting paper pieces and geometric details should complement the main subject without becoming a second focal point. Use generous open space and keep the balance restrained and contemporary.\n\nColor: Take the signature colors from the photograph above and translate them into a harmonious paper palette. Use tonal variations, neighboring colors, and a few accents for contrast to distinguish planes and create depth. Choose an ivory, pale gray, or other light desaturated background. Keep most of it open, with subtle paper grain and only a few minimal geometric fragments.\n\nLighting: Use soft, diffuse light to bring out paper fibers, sharp folds, slightly ragged cut edges, paper thickness, and natural shadows between the layers. Keep the finish clean and delicate. Avoid shiny plastic CGI and the look of cheap cardstock.\n\n【Title and text】 Automatically create a simple English title that suits the subject of the image, using one word or a short phrase. Add one very short English caption. Build the main title directly into the paper sculpture as readable letterforms. The title may follow a contour, curve around the subject, extend along an axis, or sit within the open space. The letters should look like part of the physical structure, rather than text overlaid afterward. Set the caption in a simple, fine typeface and keep it brief and visually subordinate.\n\nOverall: Combine contemporary paper sculpture with high-end editorial design. Emphasize the texture of the material, geometric precision, depth, and the warmth of handcraft. Make the photograph above and paper sculpture below closely related, with thoughtful visual echoes.\n\nAvoid cartoon origami, childish styling, rigid symmetry, clutter, e-commerce poster styling, template layouts, plastic-looking 3D renders, shiny CGI, watermarks, garbled text, distorted subjects, and compositions that combine multiple photos.",
+      "zh": "**实拍×纸雕重构｜上下分版艺术海报**\n为每张上传照片独立制作一张高端设计海报，禁止拼接合成，单图单海报。3:4竖版构图，画面沿高度严格1:1上下对半分割，上下区域各占50%画布高度。 【上半区】保留原图主体，维持主体结构、轮廓比例、姿态、纹理、自然光影与原生色彩氛围，仅做克制高级的杂志级摄影调色，达到艺术出版物、展览摄影质感；背景可自然延展补全，主体严禁拉伸、变形、改动。 【下半区】提取原图辨识度最高的主体轮廓、动态姿态、色彩基调、画面叙事关系，转译为精致立体纸雕拼贴作品。不机械复刻照片细节，依靠折面、切面、叠层嵌套、纸片组合、正负形裁切简化造型，一眼可识别原型，带有清晰几何结构与真实手工纸艺雕塑感。 下半区构图不强制居中，依照主体视觉重心、轮廓走向、体量、动势排布；依靠层级遮挡、大小对比、斜向张力、留白、正负形塑造视觉节奏，主体可偏置、局部裁切延伸；辅助纸片、几何装饰只做衬托，不能形成第二个视觉焦点，大面积留白营造松弛呼吸感，兼顾现代版式克制平衡。 色彩：从上半实拍画面提取标志性主色，生成适配纸雕的和谐色调；依靠同色系明暗、邻近色、少量对比色区分折面层级与空间纵深；背景选用米白、浅灰、低饱和浅底色，大面积留白，仅点缀细微纸纹、极简几何碎片。 光影：柔和漫射柔光，着重表现纸纤维肌理、锋利折痕、裁切毛边、纸张厚度、层叠自然投影，画面干净细腻，拒绝塑料CG反光、廉价卡纸质感。 【文字标题规则】自动生成贴合画面主题的简约英文主标题（单词/短词组，贴合图片景物），搭配一行极简短英文注释；主标题直接做成纸雕构件，和纸雕造型融合一体，可沿轮廓排布、弧形环绕、轴线延伸、悬浮留白处，文字清晰可读，是画面结构的一部分，不是后期叠加浮字；辅助注释字体简约纤细，篇幅极短，克制不抢视觉重心。 整体调性：当代纸雕艺术+高级版式设计，突出纸材质感、几何精度、空间层次、手工温度；实拍上半部分和纸雕下半部分拥有强关联、巧妙呼应。 禁止：卡通折纸、童趣风格、死板对称构图、元素堆砌、电商海报、模板化设计、塑料三维渲染、强反光CG、水印、文字错乱、主体变形、多图拼接。"
+    },
+    "category": "Paper art",
+    "styles": [
+      "Paper sculpture",
+      "Editorial",
+      "Typography"
+    ],
+    "tags": [
+      "Paper sculpture",
+      "Folded paper",
+      "Cut-paper type",
+      "50/50 split",
+      "3:4",
+      "实拍",
+      "立体纸雕",
+      "纸雕文字"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "sample": false,
+    "notes": "Choose a photo with a recognizable silhouette and room to frame it in a 3:2 landscape panel. The examples pair a cropped camera photo above a generated paper reconstruction. Photo credits: David Kernan (Hallstatt), Denys Gromov (dunes), and Manishprabhune (Mount Fuji and Chūrei-tō Pagoda)."
+  },
+  {
+    "id": "miniature-glass-jar",
+    "slug": "miniature-glass-jar",
+    "title": "Miniature Glass Jar",
+    "shortDescription": "A real landscape above a handcrafted scale model inside a clear glass jar, presented as a text-free 3:4 editorial cover.",
+    "beforeImage": "/images/prompts/miniature-glass-jar/before.jpg",
+    "afterImage": "/images/prompts/miniature-glass-jar/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/miniature-glass-jar/before-2.jpg",
+        "afterImage": "/images/prompts/miniature-glass-jar/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/miniature-glass-jar/before-3.jpg",
+        "afterImage": "/images/prompts/miniature-glass-jar/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "**Minimalist Glass Jar Miniature × High-End Editorial Magazine Cover**\nGeneration prompt: Use a vertical 3:4 canvas with a strict 50/50 horizontal split. The two panels must be exactly the same height, with a clean, natural transition.\n\nUpper half: Use realistic landscape photography. Faithfully preserve the reference image’s main subject, terrain, silhouettes, light and shadow, and overall color palette. Apply only soft, refined color grading. Keep the subject’s shape intact and avoid warping the image. Extend the background naturally if needed and keep the atmosphere of the original scene.\n\nLower half: Use a pale natural wood tabletop against a softly blurred warm-white minimalist studio background, with no extra objects. Set one simple, thin-walled clear glass jar with rounded contours on the tabletop. The glass is transparent, with subtle, natural reflections and refraction. Fit it with a tightly seated pale solid-wood lid. Inside the jar, build a collectible physical miniature landscape distilled from the scene above. Keep the most recognizable features and their spatial relationships, simplify distracting details, and use a thin grass, moss, or pale sand base. Keep the layers airy and allow plenty of open space. Avoid the look of a crowded terrarium. Use soft natural light from one side, a macro viewpoint, and shallow depth of field for the feel of still-life photography.\n\nEcho the palette across both halves. Keep the result clear, soft, and restrained, with the quiet, poetic, delicate quality of a museum collectible. Use no text. Avoid oversaturated colors, plastic-looking materials, piled-up decoration, strong effects, and an abrupt pasted-together look. The jar should hold a handcrafted miniature model of the scene, never a photograph scaled down to fit. Aim for the finish of a high-end art magazine cover.",
+      "zh": "**极简微缩玻璃罐 × 高端编辑杂志封面**\n生成提示词：3:4 竖幅构图，画面沿水平方向严格上下 50/50 对半均分，上下两块区域等高，过渡自然干净。 画面上半部分：写实风光摄影，完整保留参考图里的主体、地形、轮廓、光影氛围与色彩基调，仅做柔和高级调色，不改动主体造型、不扭曲画面，可自然延展背景，保持原生实景氛围感。 画面下半部分：浅色原木桌面，暖白极简摄影棚柔焦背景，无多余杂物；桌面上放置一只简约轻薄圆角透明玻璃罐，玻璃通透，只有克制自然的折射反光，罐子配有严丝合缝的浅色实木密封盖子；罐内是根据上半部分实景提炼制作的收藏级实体微缩模型景观，遵循少即是多，保留原图核心辨识度主体与空间关系，删减冗余杂乱元素，使用薄草地、浅苔藓、浅沙地作为基底，层次疏朗留白充足，不是拥挤生态缸；柔和侧向自然光，微距拍摄，浅景深，静物摄影质感。 整体色彩上下呼应，清透柔和克制，博物馆藏品美学，安静诗意精致轻盈，无文字，拒绝过饱和色彩、塑料感、堆砌装饰、强烈特效、生硬拼贴感；罐内是手工微缩模型，不是直接缩小的照片，高级艺术杂志封面质感"
+    },
+    "category": "Poster",
+    "styles": [
+      "Diorama",
+      "Miniature",
+      "Editorial",
+      "Still life"
+    ],
+    "tags": [
+      "Glass jar",
+      "Handcrafted miniature",
+      "Macro photography",
+      "50/50 split",
+      "3:4",
+      "微缩景观",
+      "玻璃罐",
+      "杂志封面"
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "sample": false,
+    "notes": "Choose a landscape with two or three recognizable features that fit a small model. The examples pair camera photographs with generated glass-jar still lifes. Photo credits: Svein-Magne Tunli (La Digue), Francisco José Puentes Iglesias (Neuschwanstein Castle), and Firdaus Samsuri (Titiwangsa Lake)."
+  },
+  {
+    "id": "e4afde02-dab6-40fe-9d03-0411b0d7691c",
+    "slug": "experimental-graphic-symbol",
+    "title": "Experimental Graphic Symbol",
+    "shortDescription": "Turn a photograph into one horizontal experimental identity poster with modular geometry, restrained typography and print texture.",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before-2.jpg",
+    "afterImage": "/images/prompts/experimental-graphic-symbol/after.jpg",
+    "imagePairs": [
+      {
+        "beforeImage": "/images/prompts/experimental-graphic-symbol/before-2.jpg",
+        "afterImage": "/images/prompts/experimental-graphic-symbol/after-2.jpg"
+      },
+      {
+        "beforeImage": "/images/prompts/experimental-graphic-symbol/before-3.jpg",
+        "afterImage": "/images/prompts/experimental-graphic-symbol/after-3.jpg"
+      }
+    ],
+    "prompt": {
+      "en": "Use the uploaded photograph as the basis for one 3:2 landscape poster. Use a single abstract graphic across the canvas. Omit the original photograph, photorealistic imagery, collages and split panels.\n\nDistill the subject’s silhouette, proportions, direction and relationships into one recognizable mark. Work with modular shapes, curved paths, fine construction lines and negative space. Draw on deconstructed Swiss graphic design and diagrammatic abstraction. Grid fragments, small nodes, indexing marks and tiny symbols may expose the structure of the design. Combine geometric precision with small signs of handmade imperfection.\n\nKeep the mark as the dominant focal point, centered or slightly offset on a generous field of off-white, warm white or neutral gray. Extract a few colors that are distinctive in the source photograph and use them as controlled accents. Set any index numbers, letter codes or notes in small archival-style type. Avoid a display headline, an array of decorative symbols, infographic layouts and generic gradients.\n\nAdd subtle risograph grain, photocopy or scan noise, minor ink misregistration and paper texture. Aim for a collectible experimental print whose main form still evokes the photographed subject.",
+      "zh": "根据上传的照片制作一张 3:2 横版海报。整张画面使用一个统一的抽象构图，不放入原照、写实图像、照片拼贴或上下分栏。\n\n从主体的轮廓、比例、方向和结构关系中提炼一枚可辨识的标识。用模块化几何、弧线、细构造线和负空间来组织图形，参考解构式瑞士平面设计和图解式抽象。可以用局部网格、细小节点、索引标和简洁符号显示构造关系。严谨的几何中保留一点手工痕迹。\n\n主标识居中或略微偏移，周围留出大面积暖白、灰白或中性灰。从原照提取少量有辨识度的颜色作为点缀。编号、字母代号或说明使用小号档案式字体。避免醒目大标题、装饰图标堆叠、信息图表布局和普通渐变。\n\n加入轻微的孔版印刷颗粒、复印或扫描噪点、油墨套印误差和纸张肌理。完成的图形要有独立设计出版物的质感，同时保留与原始主体的联系。"
+    },
+    "category": "Poster",
+    "styles": [
+      "Abstract symbol",
+      "Swiss design",
+      "Risograph"
+    ],
+    "tags": [
+      "Geometric identity",
+      "Single panel",
+      "3:2",
+      "横版海报",
+      "实验图形"
+    ],
+    "reference": {
+      "platform": "Threads",
+      "url": "https://www.threads.com/@sergeydishuk.photo/post/Df5A5eNDrOL",
+      "author": "@sergeydishuk.photo",
+      "notes": "Prompt shared in the parent discussion. @wang_fong_ya contributed travel examples in that discussion."
+    },
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "featured": false,
+    "sample": false,
+    "notes": "The full-width generated graphic is shown alongside its source photo in Prompt Atlas’s comparison view."
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "reviewedAt": "2026-11-17",
+  "method": "Saved Threads reviewed through browser cursor; prompt text and comments checked against published entries.",
+  "matches": [
+    {
+      "id": "9a1fba0e-b4cc-4bc1-b3da-2928f3b62ea9",
+      "author": "@cicichang.journal",
+      "url": "https://www.threads.com/@cicichang.journal/post/Dfqas4ukWES",
+      "evidence": "Exact English prompt including LANDSCAPE STUDY / 01, shared in text attachment to saved post DfqatAZEUy4."
+    },
+    {
+      "id": "8f56e583-dd9a-46e6-a76a-7f3949a85e97",
+      "author": "@inkacalinka",
+      "url": "https://www.threads.com/@inkacalinka/post/DfeeSJrmxO4",
+      "evidence": "Exact Chinese Vintage Travel Stamp prompt in text attachment, including memory vessel, Gestalt reduction, palette and negative instructions."
+    },
+    {
+      "id": "dc6c3425-c444-4a17-8979-811f524834bd",
+      "author": "@cicichang.journal",
+      "url": "https://www.threads.com/@cicichang.journal/post/DfYSVjKH8uC",
+      "evidence": "Exact English deckle-paper prompt verified in expanded text attachment."
+    },
+    {
+      "id": "2e02b382-dc3d-4671-b541-a81354d82906",
+      "author": "@ellain_tech",
+      "url": "https://www.threads.com/@ellain_tech/post/DfTRWemGiFy",
+      "notes": "Adapted to use an uploaded photograph in place of the city/landmark name.",
+      "evidence": "Same Chinese palette-knife prompt, full text verified; opening city/landmark placeholder replaced with attached picture in library."
+    },
+    {
+      "id": "49a620d7-5208-412e-8c47-9137dd29fbe2",
+      "author": "@yusradalyilmaz",
+      "url": "https://www.threads.com/@yusradalyilmaz/post/DfFsPV_jBYz",
+      "notes": "Translated and adapted from the shared prompt.",
+      "evidence": "Expanded text verifies distinctive 70% shrink, rectangles/squares prohibition, allowed shape list and Didot/Bodoni/Didone type; wording differs through translation."
+    },
+    {
+      "id": "c136d304-0fa0-4738-b7f7-dfdb19a64e43",
+      "author": "@cicichang.journal",
+      "url": "https://www.threads.com/@cicichang.journal/post/DfDrlrAn7ZQ",
+      "evidence": "Exact English voxel prompt verified in expanded text attachment, including F7F3EC background and nothing under title."
+    },
+    {
+      "id": "langkawi-minimal",
+      "author": "@cicichang.journal",
+      "url": "https://www.threads.com/@cicichang.journal/post/DeVeCrTnyqX",
+      "evidence": "Exact English line-displacement prompt in comment text attachment; full accessible text checked."
+    },
+    {
+      "id": "penang-sketch",
+      "author": "@cicichang.journal",
+      "url": "https://www.threads.com/@cicichang.journal/post/DeP9xtEEuzn",
+      "evidence": "Exact English color-palette prompt including 45/55 layout, E8E0CF, baseline and hex-code caption."
+    },
+    {
+      "id": "singapore-paper",
+      "author": "@ryobiyori",
+      "url": "https://www.threads.com/@ryobiyori/post/DeN9-wZk60m",
+      "evidence": "Exact Chinese prompt in pinned author comment, five exact hex colors and geometric negative-space instructions."
+    },
+    {
+      "id": "amsterdam-isometric",
+      "author": "@alveenjauhar",
+      "url": "https://www.threads.com/@alveenjauhar/post/DeF9MxMgfwZ",
+      "notes": "The post credits @ryobiyori as inspiration.",
+      "evidence": "Exact English candy sticker prompt in text attachment; separate author comment DeF9NK3gRe9 credits ryobiyori."
+    },
+    {
+      "id": "b5b6c14a-1ff1-4433-955c-d06ad136d53e",
+      "author": "@grace.hollin192026",
+      "url": "https://www.threads.com/@grace.hollin192026/post/Dd3vDCVma0W",
+      "notes": "Translated and adapted from the shared Second World prompt.",
+      "evidence": "Expanded full prompt matches distinctive continuous source structure, paper seam, 0–3 interacting figures and no Same..., different... caption. Library adds introduction and 2–6 word caption constraint."
+    },
+    {
+      "id": "f60572db-89c3-4f9b-a555-161a61607ac1",
+      "author": "@nowinto",
+      "url": "https://www.threads.com/@nowinto/post/DdekNfrH1Ug",
+      "evidence": "Exact full English Minimal Travel Illustration prompt verified in expanded attachment, including stamp proportions, no typography and Okinawa inspiration."
+    },
+    {
+      "id": "tokyo-miniature",
+      "author": "@inkacalinka",
+      "url": "https://www.threads.com/@inkacalinka/post/DddBLOIFD0K",
+      "evidence": "Exact English Photo & Paper Editorial text apart from Markdown formatting, including 10–20% subject scale, four-color cap and avoid list.",
+      "additionalVerifiedPost": {
+        "author": "@levelsio.ai",
+        "url": "https://www.threads.com/@levelsio.ai/post/Dc829O1iTcT",
+        "evidence": "Earlier longer version with matching 10–20% scale, four colors and same avoid list. Found in hidden replies."
+      }
+    },
+    {
+      "id": "klcc-travel-poster",
+      "author": "@lch1776244",
+      "url": "https://www.threads.com/@lch1776244/post/DdX5RZBm7Wc",
+      "evidence": "Exact Chinese Paper Sculpture Editorial prompt; 2–4 supporting text groups, no year, folding/cutting/layering and typography interactions verified."
+    },
+    {
+      "id": "colmar-storybook",
+      "author": "@lch1776244",
+      "url": "https://www.threads.com/@lch1776244/post/DdX5RZBm7Wc",
+      "notes": "Expanded and translated adaptation of the shared paper-sculpture prompt.",
+      "evidence": "Same distinctive core, colors, 2–4 text groups, prohibited years and full typography arrangement list. Library expands paper construction and negative instructions."
+    },
+    {
+      "id": "bfed5e4c-386c-4f9d-a931-52732a2c5b5b",
+      "author": "@hirooo.photo",
+      "url": "https://www.threads.com/@hirooo.photo/post/Dfwa0dbEfQh",
+      "notes": "Prompt shared in two comments. The sharing account says the original author is unknown.",
+      "evidence": "Added as a new entry at the user request. Complete Chinese prompt transcribed from comments Dfx_bU2Et7d and Dfx_bUVknsU; faithful English translation provided.",
+      "addedAfterInitialReview": true
+    }
+  ],
+  "relatedButDifferent": [
+    {
+      "url": "https://www.threads.com/@mielm_ori/post/DfzFChgGIpo",
+      "reason": "Related abstract geometric style; wording and some instructions differ."
+    },
+    {
+      "url": "https://www.threads.com/@lch1776244/post/Dfn8XJam0gs",
+      "reason": "Point-line geometry: squares required and triangles prohibited; opposite to published abstract prompt."
+    },
+    {
+      "url": "https://www.threads.com/@lch1776244/post/DfhIHsPmwLv",
+      "reason": "Woodcut storybook prompt, no corresponding published entry."
+    },
+    {
+      "url": "https://www.threads.com/@cicichang.journal/post/DfQkd31H1jF",
+      "reason": "Photorealistic pop-out rectangle poster, not any current published prompt."
+    },
+    {
+      "url": "https://www.threads.com/@inkacalinka/post/Dd8neQiGz0-",
+      "reason": "3x3 nine-icon grid differs from current pastel crayon memory prompt."
+    },
+    {
+      "url": "https://www.threads.com/@lch1776244/post/Dd3Rlylm1bL",
+      "reason": "Minimal isometric illustration differs from current photorealistic isometric travel journal."
+    },
+    {
+      "url": "https://www.threads.com/@lch1776244/post/DdkqNe9kfsg",
+      "reason": "Torn-paper reveal style is related, but current prompt changes composition ratios, structure and wording extensively; no attribution asserted."
+    },
+    {
+      "url": "https://www.threads.com/@lch1776244/post/DdgJg23G1pj",
+      "reason": "Layered geometric illustration not any current prompt."
+    },
+    {
+      "url": "https://www.threads.com/@cicichang.journal/post/DdaJS--HyIG",
+      "reason": "Photo below, cute illustration above; different from current Japanese watercolor prompt."
+    },
+    {
+      "url": "https://www.threads.com/@miaopax/post/Dc-gsYfG18i",
+      "reason": "Hidden reply contains generic minimal geometric poster; not current abstract geometric instructions."
+    }
+  ],
+  "status": "complete",
+  "reviewBoundary": {
+    "reachedEndOfSavedList": true,
+    "oldestVisibleSavedPostDate": "2025-11-19",
+    "verification": "Scrolled to the final saved card; further downward scrolling produced no new posts or loading indicator."
+  },
+  "unmatchedEntries": [
+    {
+      "id": "hong-kong-cinematic",
+      "title": "Impasto Memory Poster",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "kyoto-teahouse",
+      "title": "Isometric travel journal",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "7aadfe9d-3113-414f-8f47-432d38fd5c77",
+      "title": "Vintage travel keepsake",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "676e311c-eb91-4da0-a335-20806d4fbe32",
+      "title": "Tilt-shift miniature",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "7c48dac3-03bb-43e3-84db-018476cdcd26",
+      "title": "Torn-paper reveal",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "227689b8-4e99-4aee-9cfe-20e589fc4025",
+      "title": "Korean flat illustration",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "61a22a53-ff10-4220-9bb8-cc4b55eec1a8",
+      "title": "Impasto miniature landscape",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "0687dcf3-e60c-4d66-bb26-dc32a6b066da",
+      "title": "Pastel crayon memory",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "3286d6d7-9ec4-47d7-a6da-0877eca57383",
+      "title": "Pastel city landmark",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "3e4d8458-f815-4c40-926f-2c6e72ee48b1",
+      "title": "Japanese watercolor art print",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    },
+    {
+      "id": "bd48aa9b-d42c-494f-9ce8-b3e4a225278a",
+      "title": "Retro blue decorative print",
+      "reason": "No sufficiently matching prompt text verified in accessible saved posts; no credit guessed."
+    }
+  ],
+  "additionalReviewedPosts": [
+    {
+      "url": "https://www.threads.com/@s7325507/post/Dc2S8rtGQNZ",
+      "result": "Different 4:3 left/right oil-painting prompt."
+    },
+    {
+      "url": "https://www.threads.com/@inkacalinka/post/Dc4sw7gGWRb",
+      "result": "Different landscape rubber-stamp travel-journal prompt."
+    },
+    {
+      "url": "https://www.threads.com/@inkacalinka/post/Dc2Joyimp-7",
+      "result": "Different souvenir-magnet poster prompt."
+    },
+    {
+      "url": "https://www.threads.com/@miaopax/post/Dcxtpmtm-y8",
+      "result": "Hidden reply uses minimalist isometric illustration, different from current isometric travel-journal prompt."
+    },
+    {
+      "url": "https://www.threads.com/@dhc6.j/post/DcvUGzSiRFu",
+      "result": "Links to earlier full Photo & Paper Editorial version at inkacalinka DcsNNuBFBHw; same core as already credited entry."
+    },
+    {
+      "url": "https://www.threads.com/@sunsunwy/post/Dc4FRBpADkt",
+      "result": "No accessible matching prompt text."
+    }
+  ]
+}

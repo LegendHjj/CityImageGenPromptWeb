@@ -1,0 +1,35 @@
+[
+  {
+    "example": 1,
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaker_on_the_river.jpg",
+    "author": "Dan Cox, U.S. Fish and Wildlife Service",
+    "license": "Public domain (PD-author)",
+    "date": "Not recorded; transferred to Commons 2013-02-28",
+    "camera": "Not recorded",
+    "provenance": "Photographer and agency credited on source page and embedded copyright metadata; explicit worldwide public-domain release. Invalid 1899 placeholder EXIF date is not a capture date.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kayaker_on_the_river.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kayaker_on_the_river.jpg/960px-Kayaker_on_the_river.jpg"
+  },
+  {
+    "example": 2,
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg",
+    "author": "André Silva",
+    "license": "CC0 1.0",
+    "date": "2019-08-08",
+    "camera": "Sony ILCE-6000",
+    "provenance": "Photographer, camera EXIF and Flickr CC0 license review verified on source page; Commons FlickreviewR 2 review dated 2024-04-02.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Amsterdam_Canal_%2849000703426%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amsterdam_Canal_%2849000703426%29.jpg/960px-Amsterdam_Canal_%2849000703426%29.jpg"
+  },
+  {
+    "example": 3,
+    "page": "https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg",
+    "author": "Rarisan",
+    "license": "CC0 1.0",
+    "date": "2026-10-15",
+    "camera": "Canon EOS M200",
+    "provenance": "Own camera photograph; photographer, CC0 release and camera EXIF verified on source page.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Morisekinoshita_Station_20261015.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Morisekinoshita_Station_20261015.jpg/960px-Morisekinoshita_Station_20261015.jpg"
+  }
+]

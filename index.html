@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f5" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%prompt-atlas-favicon.png?v=2" />
+    <meta
+      name="description"
+      content="A personal visual library of AI image prompts. Discover, compare and adapt your next idea."
+    />
+    <title>Prompt Atlas</title>
+    <script>
+      if (sessionStorage.getItem("atlas-redirect")) {
+        var p = sessionStorage.getItem("atlas-redirect");
+        sessionStorage.removeItem("atlas-redirect");
+        history.replaceState(null, "", p);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

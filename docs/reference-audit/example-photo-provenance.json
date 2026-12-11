@@ -1,0 +1,214 @@
+[
+  {
+    "id": "f60572db-89c3-4f9b-a555-161a61607ac1",
+    "title": "Minimal Travel Illustration",
+    "source": {
+      "platform": "Own",
+      "url": "",
+      "author": "",
+      "notes": ""
+    }
+  },
+  {
+    "id": "tokyo-miniature",
+    "title": "Photo & Paper Editorial",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied prompt and reference photographs. Each after image was generated separately with the built-in image generation tool."
+    }
+  },
+  {
+    "id": "klcc-travel-poster",
+    "title": "Paper Sculpture Editorial",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Chinese prompt and reference photographs. Full English translation included. Each after poster was generated separately with the built-in image generation tool."
+    }
+  },
+  {
+    "id": "hong-kong-cinematic",
+    "title": "Impasto Memory Poster",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Chinese prompt and reference photographs. Full English translation included. Each after poster was generated separately using the built-in image generation tool."
+    }
+  },
+  {
+    "id": "colmar-storybook",
+    "title": "Paper Relief Editorial",
+    "source": {
+      "platform": "Own",
+      "notes": "English prompt supplied in the attached text file; full Chinese translation included. User-supplied reference photographs. Each after poster was generated separately with the built-in image generation tool."
+    }
+  },
+  {
+    "id": "langkawi-minimal",
+    "title": "Line Displacement Editorial",
+    "source": {
+      "platform": "Own",
+      "author": "User supplied prompt",
+      "notes": "Before images are real camera photographs licensed CC0 on Wikimedia Commons: Durdle Door by Will Broomfield (https://commons.wikimedia.org/wiki/File:Durdle_Door_(Unsplash).jpg); Matterhorn by 風景写真が好き (https://commons.wikimedia.org/wiki/File:20240622_Matterhorn.jpg); Grand Canyon by Bernard Spragg (https://commons.wikimedia.org/wiki/File:The_Grand_Canyon.Arizona._(38293685305).jpg). After posters were generated separately with the built-in image generation tool."
+    }
+  },
+  {
+    "id": "penang-sketch",
+    "title": "Color Palette Poster",
+    "source": {
+      "platform": "Own",
+      "author": "User supplied prompt",
+      "notes": "Before images are camera photographs licensed CC0 on Wikimedia Commons: Kyoto Station by MaedaAkihiko (https://commons.wikimedia.org/wiki/File:Kyoto-STA_Central.jpg); Montserrat cable car by Thomas Hall (https://commons.wikimedia.org/wiki/File:Yellow_cable_car_travelling_through_valley_(Unsplash).jpg); Sydney Opera House by Mike Wilson (https://commons.wikimedia.org/wiki/File:Sydney_Opera_House,_Sydney,_Australia_(Unsplash_fLEw4UdS0D0).jpg). After posters were generated separately with the built-in image generation tool."
+    }
+  },
+  {
+    "id": "singapore-paper",
+    "title": "Five-color geometric split",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Traditional Chinese prompt, preserved verbatim, with a faithful English translation. Attached finished posters were used only as style references. Three before photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Kanda Myojin gate, Ocdp, 22 June 2013, Nikon D5000 — https://commons.wikimedia.org/wiki/File:Kanda-Myojin_2013_001.jpg ; (2) Enjuji temple in Yanaka, Daderot, 7 September 2013, Sony DSC-RX100 — https://commons.wikimedia.org/wiki/File:Enjuji_temple,_Yanaka,_Tait%C5%8D,_Tokyo,_Japan_-_DSC08943.JPG ; (3) Tokyo Tower, Tokumeigakarinoaoshima, 28 March 2015, Panasonic DMC-TZ60 — https://commons.wikimedia.org/wiki/File:Tokyo_Tower_(4).JPG . Photographer, license, own-work origin, and camera EXIF verified on each source page. Original downloaded photo bytes are retained as the before images. Each after poster was generated independently using the built-in image generation tool with the shared Chinese prompt and scene guidance."
+    }
+  },
+  {
+    "id": "amsterdam-isometric",
+    "title": "Candy sticker split",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt preserved verbatim, with a faithful Traditional Chinese translation. Attached completed posters were style references only. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Farmhouse on the edge of town, Ogimachi, Shirakawa — DimiTalen, 1 April 2016, Nikon D3200 — https://commons.wikimedia.org/wiki/File:Farmhouse_on_the_edge_of_town,_Ogimachi,_Shirakawa.jpg ; (2) Entry gate, Portland Japanese Garden — Daderot, 1 November 2017, Sony DSC-RX100M3 — https://commons.wikimedia.org/wiki/File:Entry_gate_-_Portland_Japanese_Garden_-_Portland,_Oregon_-_DSC08118.jpg ; (3) Japanese Garden, Lotusland, Montecito — Daderot, 3 June 2026, Sony DSC-RX100 — https://commons.wikimedia.org/wiki/File:Japanese_Garden_-_Lotusland,_Montecito,_CA_-_DSC04200.jpg . Own-work origin, photographers, CC0 licenses and camera metadata verified on the source pages. Before images retain the original downloaded photo bytes. Each after poster was generated separately with the built-in image generation tool using the shared English prompt and brief scene guidance; the first poster received a targeted revision to round the farmhouse roof."
+    }
+  },
+  {
+    "id": "kyoto-teahouse",
+    "title": "Isometric travel journal",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt preserved verbatim, with a faithful Traditional Chinese translation. Attached finished posters were layout/style references only; their attribution overlays, signatures and watermarks were not copied. Three authentic camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Himeji Castle — Drivephotographer, 29 December 2020, Xiaomi Mi 9 — https://commons.wikimedia.org/wiki/File:Himeji_castle.jpg ; (2) Tower Bridge, London — Andy Li (Onthewings), 15 March 2025, Google Pixel 8 Pro — https://commons.wikimedia.org/wiki/File:Tower_Bridge_2025-03-15.jpg ; (3) Belem Tower, Lisbon — E.3, 22 June 2014, Apple iPhone 5 — https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_in_the_Evening.jpg . Photographer, own-work origin, CC0 license and camera metadata were verified on each source page. Original downloaded photo bytes are retained as the before images. Each after poster was generated independently with the built-in image generation tool using the shared English prompt plus scene guidance. The large Tower Bridge photo was resized only for generator input. Example generation was guided with checked landmark names and approximate landmark coordinates (not camera GPS); coordinate references: https://en.wikipedia.org/wiki/Himeji_Castle , https://en.wikipedia.org/wiki/Tower_Bridge , https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower ."
+    }
+  },
+  {
+    "id": "7aadfe9d-3113-414f-8f47-432d38fd5c77",
+    "title": "Vintage travel keepsake",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Traditional Chinese prompt preserved verbatim, with a faithful English translation. Attached finished designs were style references only. Three authentic camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Gyeongbokgung Palace, Seoul — Endearing9721, 9 September 2026, Samsung SM-G970U — https://commons.wikimedia.org/wiki/File:Gyeongbokgung_20260909_122140.jpg ; (2) Prague Castle from Charles Bridge — Kawon Kez Sel, 6 August 2025, Samsung Galaxy A55 5G — https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge,_August_2025.jpg ; (3) Aerial view of Cappadocia from hot air balloon 64 — Netha Hussain, 23 September 2022, Huawei VOG-L29 — https://commons.wikimedia.org/wiki/File:Aerial_view_of_Cappadocia_from_hot_air_balloon_64.jpg . Each source page's photographer, own-work origin, CC0 license and camera metadata were verified. Original downloaded photo bytes are retained as before images. Only the lower ticket panels were generated with the built-in image generation tool, using the shared Chinese prompt and brief verified scene guidance. Seoul and Prague received revisions to simplify their illustrations. Final comparisons were assembled by copying the original decoded photo pixels into the top half, with the generated design fitted only to the lower half. Matching top/source pixel hashes and lossless-output verification are recorded in /images/prompts/vintage-travel-keepsake/pixel-verification.json ."
+    }
+  },
+  {
+    "id": "676e311c-eb91-4da0-a335-20806d4fbe32",
+    "title": "Tilt-shift miniature",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt preserved verbatim, with a faithful Traditional Chinese translation. Attached finished images were style references only; their scenes, captions and watermarks were not copied. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Amsterdam Canal — André Silva, 8 August 2019, Sony ILCE-6000 — https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg ; originally posted to Flickr and confirmed CC0 by FlickreviewR 2 on 2 April 2024. (2) Cat in a bay — Timothy Meinberg, 28 April 2017, Fujifilm X-Pro2 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg ; Commons records its pre-5 June 2017 Unsplash CC0 publication. (3) Morisekinoshita Station, Natori, Japan — Rarisan, 15 October 2026, Canon EOS M200 — https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg . Photographer, license history and camera/photo provenance were checked on each source page. The before files are the unmodified downloaded 960x640 Commons preview JPEGs, not the full-resolution originals. Preview and original image URLs are recorded in /images/prompts/tilt-shift-miniature-comparison/photo-sources.json . Only the lower miniature scenes were generated, individually, with the built-in image generation tool using the shared English prompt and scene guidance. Final comparisons were assembled in exactly equal panels; source pixels were copied unchanged into the top half. Pixel hashes and final dimensions are recorded in /images/prompts/tilt-shift-miniature-comparison/pixel-verification.json ."
+    }
+  },
+  {
+    "id": "49a620d7-5208-412e-8c47-9137dd29fbe2",
+    "title": "Abstract geometric editorial",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, with a faithful English translation. Attached finished posters were style references only; their photographic fragments, typography, captions and watermarks were not copied. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) View of flower beds, Longwood Gardens — Daderot, 7 May 2013, Sony DSC-RX100 — https://commons.wikimedia.org/wiki/File:View_of_flower_beds_-_Longwood_Gardens_-_DSC00960.JPG ; (2) Cat in a bay — Timothy Meinberg, 28 April 2017, Fujifilm X-Pro2 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg ; Commons records its pre-5 June 2017 Unsplash CC0 publication. (3) Japanese Garden, Lotusland, Montecito — Daderot, 3 June 2026, Sony DSC-RX100 — https://commons.wikimedia.org/wiki/File:Japanese_Garden_-_Lotusland,_Montecito,_CA_-_DSC04200.jpg . Source pages were checked for photographer, license and camera/photo provenance. Before images are the unmodified downloaded 960x640 Commons preview JPEGs, not the full-resolution originals. Source and download URLs are in /images/prompts/abstract-geometric-editorial/photo-sources.json . Only the lower panels were generated individually with the built-in image generation tool using the shared Chinese prompt and scene guidance. Flower and cat panels received size revisions for more negative space. The original decoded photo pixels were copied into the top half; only generated lower panels were resized. Final WebP encoding is lossless, with matching top/source hashes in /images/prompts/abstract-geometric-editorial/pixel-verification.json ."
+    }
+  },
+  {
+    "id": "7c48dac3-03bb-43e3-84db-018476cdcd26",
+    "title": "Torn-paper reveal",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including its supplied ending, with a faithful English translation. Attached finished images were style references only; their captions, slogans, watermarks and scene objects were not copied. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Coffee,_breakfast,_croissant.jpg — Kurt Kaiser, 2019-06-20, OnePlus 6T (ONEPLUS A6013), CC0 1.0 — https://commons.wikimedia.org/wiki/File:Coffee,_breakfast,_croissant.jpg . Own work; camera EXIF verified. (2) Flower_market_buckets_(Unsplash).jpg — Alisa Anton, 2017-02-27, Sony DSLR-A700, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Flower_market_buckets_(Unsplash).jpg . Commons documents pre-5 June 2017 Unsplash CC0 publication; source https://unsplash.com/photos/gBaXljNA6HI ; Sony camera EXIF verified. (3) Birthday_cake_with_seven_candles.jpg — Jeevan Singla, 2014-11-26, Canon EOS 600D, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Birthday_cake_with_seven_candles.jpg . Pixabay file669971 CC0; Commons license review by Speravir on 17 July 2017; camera EXIF verified. The before files are the unmodified downloaded Commons 960px previews, not AI images or full-resolution originals. Source-page photographer, camera metadata and license history were checked. Complete source and image-download URLs are in /images/prompts/torn-paper-reveal/photo-sources.json . Each after poster was generated separately using the built-in image generation tool with the shared Chinese prompt, brief scene guidance, and one attached material/style reference. The cafe example received a revision to emphasize visibly folded paper in the lower scene. Selected native PNGs, the prompt/guidance manifest and web asset dimensions are saved in the same asset folder."
+    }
+  },
+  {
+    "id": "227689b8-4e99-4aee-9cfe-20e589fc4025",
+    "title": "Korean flat illustration",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim as one paragraph, with a faithful English translation. Attached finished posters were material/style examples only; their photographic subjects, wording, signatures and watermarks were not copied. Three genuine camera photographs from Wikimedia Commons: (1) Dan Cox, U.S. Fish and Wildlife Service; Not recorded; transferred to Commons 2013-02-28; Not recorded; Public domain (PD-author); https://commons.wikimedia.org/wiki/File:Kayaker_on_the_river.jpg . Photographer and agency credited on source page and embedded copyright metadata; explicit worldwide public-domain release. Invalid 1899 placeholder EXIF date is not a capture date. (2) André Silva; 2019-08-08; Sony ILCE-6000; CC0 1.0; https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg . Photographer, camera EXIF and Flickr CC0 license review verified on source page; Commons FlickreviewR 2 review dated 2024-04-02. (3) Rarisan; 2026-10-15; Canon EOS M200; CC0 1.0; https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg . Own camera photograph; photographer, CC0 release and camera EXIF verified on source page. Amsterdam and station preview files were reused byte-for-byte from previously verified camera-photo assets; their source pages were checked again. The kayaker's photographer/agency credit and public-domain release were verified; its camera model and actual capture date are not recorded. Before files are actual unmodified Commons 960x640 preview JPEGs, not AI images or full-resolution originals. Source and image-download URLs are in /images/prompts/korean-flat-illustration/photo-sources.json . Three lower landscape panels were generated separately with the built-in image generation tool using the exact shared Chinese prompt, scene guidance and the user's train poster as a style-only reference. The river panel received a revision to reduce detail/shading. Original source pixels were copied directly into the top half; only the lower illustrations were fitted to panel dimensions. Final lossless WebP dimensions and matching source/top pixel hashes are in /images/prompts/korean-flat-illustration/pixel-verification.json . Generation prompts and selected native outputs are retained in the same folder."
+    }
+  },
+  {
+    "id": "b5b6c14a-1ff1-4433-955c-d06ad136d53e",
+    "title": "Second-world continuation",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including paragraph breaks and blank-line tabs, with a faithful English translation. Attached finished posters were style/continuity references only; their scenery, captions, signatures and watermarks were not copied. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Patrick Tomasso, 2016-10-18 (source page; EXIF records 2016-10-17), Panasonic DMC-G7, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Autumn_road_(Unsplash).jpg . Commons documents pre-5 June 2017 Unsplash CC0 publication, original source https://unsplash.com/photos/5hvn-2WW6rY ; photographer and Panasonic camera EXIF verified. (2) Daderot, 2017-08-09, Sony DSC-RX100M3, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01256.jpg . Own photograph; photographer, CC0 release and camera metadata verified. (3) RegalShave, 2013-05-18, Canon EOS 5D Mark III, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Royal_Oak_Tree.jpg . Pixabay file2018822 explicitly released under CC0; Commons review by Leoboudv dated 2019-02-19; camera metadata verified. The original downloaded Commons preview JPEG bytes are retained as before images. Source-page credits, camera metadata and license histories were verified. Photo and download URLs are in /images/prompts/second-world-continuation/photo-sources.json . Top photographs are prepared using proportional 3:2 crops only: the road loses one top row; the stream is unchanged; the oak is framed around its main trunk with a subject-aware crop and uniform resize. Exact crop boxes are in preparation.json. Connected lower worlds were generated individually with the built-in image generation tool using the exact shared Chinese prompt and scene/anchor guidance, with subsequent road and stream revisions. Final assembly restores the prepared real-photo pixels above the midpoint and fits only generated lower panels below it. Native selected lower PNGs, the prompt manifest and lossless WebP verification are retained in this folder."
+    }
+  },
+  {
+    "id": "61a22a53-ff10-4220-9bb8-cc4b55eec1a8",
+    "title": "Impasto miniature landscape",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including the bracketed content/color placeholders, paragraph breaks and zero-width character after the second line's first sentence, with a faithful English translation. The attached finished posters were style references only; their scenes, Chinese mood lines and AI/WorkBuddy marks were not copied. The exact tiny text 'prompt by awen' is explicitly requested by the user and retained as a prompt credit in the generated lower artwork. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Toa Heftiba, 2017-01-12 (source publication; capture EXIF 2016-01-05), Canon EOS 7D, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Mountain_Cabin_(Unsplash).jpg . Commons records pre-5 June 2017 Unsplash CC0 publication; https://unsplash.com/photos/2GMervuSEs4 . Photographer and camera metadata verified. Source location labels are inconsistent; examples are described as a snowy alpine resort without asserting a precise location. (2) Artem Beliaikin, 2018-09-26, Canon EOS 80D, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Silhouette_of_palm_trees_at_tropical_sunset_on_Bali_island._(44817340244).jpg . Flickr source https://www.flickr.com/photos/artembali/44817340244/ ; Commons FlickreviewR 2 confirmed CC0 on 2021-05-11. Photographer, camera and capture date verified. Visible scene includes palms and a shrine/parasol silhouette; no coastline is invented. (3) Daderot, 2017-08-09, Sony DSC-RX100M3, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01256.jpg . Own work; photographer, CC0 license and camera metadata checked. Actual source preview reused unchanged from the previous verified entry. Original downloaded Commons 960x640 preview JPEG bytes are saved as before images; these are not AI photographs or the full-resolution source files. Source credits, licensing history and camera provenance were verified. All source and download URLs are in /images/prompts/impasto-miniature-landscape/photo-sources.json . Three lower panels were generated separately using the built-in image generation tool with the exact shared Chinese prompt, six source-derived color families per scene, scene guidance and an attached material/style reference. Alpine and forest scenes were revised to emphasize raised miniatures and reduce background density. Native selected PNGs and the full prompt/guidance manifest are saved in the same folder. Final comparisons copy the actual source-photo pixels unchanged into the upper half and fit only the generated lower panels. Final output is lossless WebP, verified after encoding with matching source/top hashes in pixel-verification.json."
+    }
+  },
+  {
+    "id": "0687dcf3-e60c-4d66-bb26-dc32a6b066da",
+    "title": "Pastel crayon memory",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including its paragraph breaks, literal emphasis markers and trailing ellipsis, with a faithful English translation. The three attached finished posters are style references only; their scenes and captions are not used as source photographs. Written small-scale outlines and negative-space requirements take priority over the references' denser drawings. No new captions are added because the supplied prompt does not explicitly request them. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Timothy Meinberg, 2017-04-28, Fujifilm X-Pro2 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg ; Commons documents pre-5 June 2017 Unsplash CC0 publication, source https://unsplash.com/photos/AL2-t0GrSko . (2) Alisa Anton, 2017-02-27, Sony DSLR-A700 — https://commons.wikimedia.org/wiki/File:Flower_market_buckets_(Unsplash).jpg ; Commons documents pre-5 June 2017 Unsplash CC0 publication, source https://unsplash.com/photos/gBaXljNA6HI . (3) André Silva, 2019-08-08, Sony ILCE-6000 — https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg ; Flickr source https://www.flickr.com/photos/141426339@N02/49000703426/ , Commons FlickreviewR 2 verified CC0 on 2024-04-02. Photographer, license and camera provenance checked on source pages. Actual 960x640 Commons camera-photo preview JPEG bytes reused unchanged from earlier verified entries, not AI photos and not full-resolution originals. Source and download URLs are saved in /images/prompts/pastel-crayon-memory/photo-sources.json . Lower panels generated separately with the built-in image generation tool using the exact shared Chinese prompt plus scene/material guidance and one attached texture reference; each was revised for smaller scale and less detail. Native selected generated PNGs and full prompt/revision manifest are included. Final posters copy the complete source-photo pixels unchanged above the generated lower panel; exact upper preservation verified after lossless WebP encoding in pixel-verification.json."
+    }
+  },
+  {
+    "id": "3286d6d7-9ec4-47d7-a6da-0877eca57383",
+    "title": "Pastel city landmark",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including paragraph breaks and tab-only blank lines, with a faithful English translation. Three attached finished comparisons used as style references only; their scenes, possible signatures or incidental marks are not source photographs or instructions. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Himeji Castle, Drivephotographer, 2020-12-29, Xiaomi Mi 9 — https://commons.wikimedia.org/wiki/File:Himeji_castle.jpg ; (2) Tower Bridge, London, Andy Li (Onthewings), 2025-03-15, Google Pixel 8 Pro — https://commons.wikimedia.org/wiki/File:Tower_Bridge_2025-03-15.jpg ; (3) Belém Tower, Lisbon, E.3, 2014-06-22, Apple iPhone 5 — https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_in_the_Evening.jpg . Own-work origin, camera EXIF, photographer and CC0 licensing checked on each source page. Belém source also has VRT permission ticket 2018122210004452. Original full-resolution downloaded JPEG bytes reused unchanged from the earlier verified isometric-travel-journal examples and saved as before images. Source credits are in photo-sources.json. To fit the requested 1080x960 half-panels, camera photos receive only centered proportional 9:8 framing: about 7.6–7.8% removed from each side, with no vertical crop, stretching, color grading or AI resynthesis. Exact crop boxes and original byte hashes are in photo-framing.json. Each lower panel was independently generated with the built-in image generation tool, exact shared Chinese prompt, checked landmark guidance and the second attached finished example as a style reference. No text, branding or copied captions were requested in the generated art. Native selected PNGs and complete generation prompts are saved in generation-manifest.json. Final 1080x1920 comparisons use equal 1080x960 halves, no added gap or border, and lossless WebP encoding. Pixel verification proves the top matches the proportionally framed photo-panel PNG, not the uncropped full source file."
+    }
+  },
+  {
+    "id": "3e4d8458-f815-4c40-926f-2c6e72ee48b1",
+    "title": "Japanese watercolor art print",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved verbatim, including paragraph breaks, punctuation, percentages and the middle-dot character, with a faithful English translation. Attached finished comparisons are style references only; their photographic scenes and captions were not used as before sources. Three genuine camera photographs from Wikimedia Commons: (1) Morisekinoshita Station, Rarisan, 2026-10-15, Canon EOS M200, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg . Own work; photographer, camera EXIF and CC0 verified. (2) Harbor tabby, Timothy Meinberg, 2017-04-28, Fujifilm X-Pro2, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg . Commons documents pre-5 June 2017 Unsplash CC0 publication; source https://unsplash.com/photos/AL2-t0GrSko . (3) River kayaker, Dan Cox, U.S. Fish and Wildlife Service, public domain (PD-author) — https://commons.wikimedia.org/wiki/File:Kayaker_on_the_river.jpg . Explicit worldwide public-domain release, agency/photographer attribution and embedded copyright metadata verified; actual capture date and camera model are not recorded. Commons transfer date is 2013-02-28; the invalid 1899 metadata placeholder is not used as a capture date. These are actual 960x640 Commons camera-photo preview JPEG bytes reused unchanged from earlier verified examples, not AI photos and not full-resolution originals. Source and download URLs are in photo-sources.json. Three lower panels generated independently with the built-in image generation tool, exact shared Chinese prompt, scene-specific guidance and the second attached example as a material/style reference. The revised station panel additionally guided layout/scale for the other two without transferring its subject or caption. Station and river were revised for scale; the harbor scene was revised for hand-painted material and then scale. Native selected generated PNGs, exact production prompts, revision prompts and captions are saved in generation-manifest.json. Visual scale estimates are in illustration-scale-review.json. Complete source-photo pixels are copied unchanged into the upper half; only generated lower panels are proportionally resized. Final lossless WebP output is checked after encoding with identical source/top hashes in pixel-verification.json."
+    }
+  },
+  {
+    "id": "c136d304-0fa0-4738-b7f7-dfdb19a64e43",
+    "title": "Voxel gallery diorama",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt preserved verbatim, with its paragraph breaks and punctuation, plus a faithful Simplified Chinese translation. The three attached finished posters are style references only; their photographs, Mount Fuji scenes and attribution overlays are not source assets or instructions. Three new genuine camera photographs downloaded from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Starbucks Coffee at Markville, Raysonho @ Open Grid Scheduler / Grid Engine, 2013-11-22, Nikon D5100 — https://commons.wikimedia.org/wiki/File:StarBucksCoffee.JPG . Own camera photograph, author, camera EXIF and CC0 checked. (2) Flatiron Building, Anthony Delanoix, capture date and camera model not recorded — https://commons.wikimedia.org/wiki/File:Flatiron_Building_by_Anthony-delanoix-14635.jpg . Original named-photographer source https://unsplash.com/photos/Aa8_X_YgrO4 ; Commons reviewer Daphne Lantier confirmed CC0 on 2017-03-16, before the Unsplash licensing change. Missing capture metadata is not inferred. (3) Traditional temple architecture in Singapore, Hannah Sellers, source publication 2015-06-21 and camera EXIF capture 2015-06-08, Canon EOS 6D — https://commons.wikimedia.org/wiki/File:Building_in_Singapore_(Unsplash).jpg . Commons documents pre-5 June 2017 Unsplash CC0 publication; original source https://unsplash.com/photos/B0w6T0yl198 . Photographer, licensing history and camera EXIF checked. The Singapore title uses the verified city name. Actual downloaded Commons 960-pixel-wide photo preview JPEG bytes are retained as before images, not generated photographs or full-resolution originals. Source/download URLs and credits are in photo-sources.json and download-records.json. Lower dioramas, shadows and titles generated independently with the built-in image generation tool, exact shared English prompt, scene guidance and the second attached finished poster as a style reference. Native selected RGBA PNGs and complete generation/revision prompts are included in generation-manifest.json. Starbucks was revised to remove invented potted plants; Flatiron was revised for stepped voxel construction. Native artwork is proportionally fitted and alpha-composited onto exact #F7F3EC cream. The complete original preview pixels are copied above with no crop, recoloring, stretching or AI redraw. Final lossless WebP encoding is checked with matching source/top hashes and exact cream corner RGB in pixel-verification.json."
+    }
+  },
+  {
+    "id": "bd48aa9b-d42c-494f-9ce8-b3e4a225278a",
+    "title": "Retro blue decorative print",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Chinese prompt preserved verbatim with its paragraph breaks, plus a faithful English translation. The three attached finished posters were treated as style examples only; their captions, scenes and embedded photographs were not source assets or instructions. Three genuine camera photographs from Wikimedia Commons, all CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/): (1) Flower market buckets, Alisa Anton, source publication 2017-02-27, Sony DSLR-A700 — https://commons.wikimedia.org/wiki/File:Flower_market_buckets_(Unsplash).jpg ; original source https://unsplash.com/photos/gBaXljNA6HI . (2) Coffee, breakfast, croissant, Kurt Kaiser, 2019-06-20, OnePlus 6T / ONEPLUS A6013 — https://commons.wikimedia.org/wiki/File:Coffee,_breakfast,_croissant.jpg . (3) Cat in a bay, Timothy Meinberg, source publication 2017-04-28, Fujifilm X-Pro2 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg ; original source https://unsplash.com/photos/AL2-t0GrSko . Photographer, license and camera provenance checked; Commons documents pre-5 June 2017 Unsplash CC0 publication for examples 1 and 3. Existing downloaded 960-pixel-wide camera-photo previews were reused unchanged as before JPEGs, not AI photographs or full-resolution originals. Source/download URLs and credits are recorded in photo-sources.json. Each illustrated base was generated independently using the built-in image generation tool, the exact shared Chinese prompt and scene guidance. Examples 1 and 2 also used the second attachment as a style reference; example 3 used written style guidance without a separate style image to avoid unrelated botanical motifs. Complete generation/revision prompts and selected native PNGs are saved in generation-manifest.json and illustration*.png. Each full source photo was proportionally resized without cropping, recoloring or retouching and composited into a 192-pixel-wide lower-right inset on the 960x1280 final poster. Lossless WebP output was reopened and verified against the expected resized source pixels; matching hashes and bounds are recorded in pixel-verification.json."
+    }
+  },
+  {
+    "id": "2e02b382-dc3d-4671-b541-a81354d82906",
+    "title": "Palette-knife landmark reflections",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Chinese prompt and three visual style references. The three original camera photographs are CC0 1.0. Taipei 101 from Elephant Mountain was photographed by george17168 using a Canon EOS 80D (https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Skyline_sunset_2017.jpg). Hong Kong Convention and Exhibition Centre with Central Plaza was photographed by lumoplank (https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_12_-_HongKong8487.jpg). Shanghai's Oriental Pearl Tower was photographed by Gary Todd using a Canon EOS 600D (https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower,_Pudong,_Shanghai_(22407088375).jpg). The three after posters were generated separately using the built-in image generator from these photos and the supplied style examples."
+    }
+  },
+  {
+    "id": "dc6c3425-c444-4a17-8979-811f524834bd",
+    "title": "Deckle Paper Editorial",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt and three finished-poster style references. Reference-image text and watermarks are not instructions and were not copied. Three genuine camera photographs reused unchanged from project assets, all CC0 1.0: (1) Flower market buckets, Alisa Anton, Sony DSLR-A700 — https://commons.wikimedia.org/wiki/File:Flower_market_buckets_(Unsplash).jpg ; (2) Coffee, breakfast, croissant, Kurt Kaiser, OnePlus 6T — https://commons.wikimedia.org/wiki/File:Coffee,_breakfast,_croissant.jpg ; (3) Cat in a bay, Timothy Meinberg, Fujifilm X-Pro2 — https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg . Photographer, camera provenance and CC0 licenses verified against Commons. Before files are previously downloaded 960-pixel-wide camera-photo previews, not generated photographs or full-resolution originals. Details in photo-sources.json. Each after poster generated separately with the built-in image generation tool using the shared prompt, matched original and an attached style reference. Coffee revised once for subject overlap. These are generated reinterpretations and do not preserve every original photo detail."
+    }
+  },
+  {
+    "id": "9a1fba0e-b4cc-4bc1-b3da-2928f3b62ea9",
+    "title": "Paper-cut Landscape Study",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied English prompt, with a faithful Simplified Chinese translation. The three attached finished posters are style references only, not original camera-photo inputs. Three genuine CC0 1.0 camera photographs reused from the project's documented source assets; source pages rechecked 2026-11-17: (1) Autumn road, Patrick Tomasso, Panasonic DMC-G7 — https://commons.wikimedia.org/wiki/File:Autumn_road_(Unsplash).jpg ; (2) Oirase Mountain Stream, Daderot, Sony DSC-RX100M3 — https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01256.jpg ; (3) Royal Oak Tree, RegalShave, Canon EOS 5D Mark III — https://commons.wikimedia.org/wiki/File:Royal_Oak_Tree.jpg . Unmodified downloaded photo previews are the Before files. Each After poster was generated independently using the built-in image generator, its matching photograph, the shared prompt, scene-specific text and the attached dango poster as a style reference. See photo-sources.json and generation-manifest.json."
+    }
+  },
+  {
+    "id": "8f56e583-dd9a-46e6-a76a-7f3949a85e97",
+    "title": "Vintage Travel Memory Stamp",
+    "source": {
+      "platform": "Own",
+      "notes": "User-supplied Simplified Chinese prompt preserved with its paragraph breaks; English is a faithful translation. Three attached finished posters used only as style references. Before images reuse the original camera-photo bytes already held in this library, with source pages and camera metadata rechecked on 2026-11-17. All three photographs are CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Pair 1: Gyeongbokgung Palace, Seoul — Endearing9721, 9 September 2026, Samsung SM-G970U; https://commons.wikimedia.org/wiki/File:Gyeongbokgung_20260909_122140.jpg . Pair 2: Prague Castle from Charles Bridge — Kawon Kez Sel, 6 August 2025, Samsung Galaxy A55 5G; https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge,_August_2025.jpg . Pair 3: Aerial view of Cappadocia from hot air balloon 64 — Netha Hussain, 23 September 2022, Huawei VOG-L29; https://commons.wikimedia.org/wiki/File:Aerial_view_of_Cappadocia_from_hot_air_balloon_64.jpg . After images generated separately with the built-in image generation tool using the shared Chinese prompt, one original photo, one attached layout reference, and brief scene-specific directions."
+    }
+  }
+]

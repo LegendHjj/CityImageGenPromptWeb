@@ -1,0 +1,38 @@
+[
+  {
+    "example": 1,
+    "width": 4032,
+    "height": 6048,
+    "panelHeight": 3024,
+    "sourcePixelSha256": "4a7e30828bb644251dec828ca018f43615596767c87c662e782c6c2a1612d86e",
+    "topPixelSha256": "4a7e30828bb644251dec828ca018f43615596767c87c662e782c6c2a1612d86e",
+    "topPixelsIdentical": true,
+    "gapPixels": 0,
+    "finalFile": "after.webp",
+    "losslessWebpPixelsEqualVerifiedPng": true
+  },
+  {
+    "example": 2,
+    "width": 4080,
+    "height": 6120,
+    "panelHeight": 3060,
+    "sourcePixelSha256": "ee7534ffe5bbc6e0d50a7970baed888ba86c481f578adf5e1b2ac2ff65691bc0",
+    "topPixelSha256": "ee7534ffe5bbc6e0d50a7970baed888ba86c481f578adf5e1b2ac2ff65691bc0",
+    "topPixelsIdentical": true,
+    "gapPixels": 0,
+    "finalFile": "after-2.webp",
+    "losslessWebpPixelsEqualVerifiedPng": true
+  },
+  {
+    "example": 3,
+    "width": 3648,
+    "height": 5472,
+    "panelHeight": 2736,
+    "sourcePixelSha256": "d323aca4b04435d9ded50c3d7402563a7a49e3dbbc24ba97a56ab0a3bb5200a5",
+    "topPixelSha256": "d323aca4b04435d9ded50c3d7402563a7a49e3dbbc24ba97a56ab0a3bb5200a5",
+    "topPixelsIdentical": true,
+    "gapPixels": 0,
+    "finalFile": "after-3.webp",
+    "losslessWebpPixelsEqualVerifiedPng": true
+  }
+]

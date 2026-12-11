@@ -1,0 +1,44 @@
+[
+  {
+    "example": 1,
+    "file": "before.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:StarBucksCoffee.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/StarBucksCoffee.JPG",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/StarBucksCoffee.JPG/960px-StarBucksCoffee.JPG",
+    "bytes": 111597,
+    "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "date": "2013-11-22",
+    "camera": "Nikon D5100",
+    "license": "CC0 1.0",
+    "subject": "Starbucks Coffee at Markville",
+    "provenance": "Own camera photograph; author, CC0 and Nikon camera EXIF verified on Commons."
+  },
+  {
+    "example": 2,
+    "file": "before-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Flatiron_Building_by_Anthony-delanoix-14635.jpg/960px-Flatiron_Building_by_Anthony-delanoix-14635.jpg",
+    "bytes": 138657,
+    "author": "Anthony Delanoix",
+    "date": "Unknown; published before 2017-03-16",
+    "camera": "Not recorded on Commons; only resolution metadata retained",
+    "license": "CC0 1.0",
+    "subject": "Flatiron Building, New York City",
+    "provenance": "Named photographer and original Unsplash source https://unsplash.com/photos/Aa8_X_YgrO4 ; Commons reviewer Daphne Lantier confirmed CC0 on 2017-03-16. Capture date and camera model are unavailable and not inferred."
+  },
+  {
+    "example": 3,
+    "file": "before-3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_in_Singapore_%28Unsplash%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Building_in_Singapore_%28Unsplash%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Building_in_Singapore_%28Unsplash%29.jpg/960px-Building_in_Singapore_%28Unsplash%29.jpg",
+    "bytes": 155010,
+    "author": "Hannah Sellers",
+    "date": "2015-06-21 (source publication); camera EXIF 2015-06-08",
+    "camera": "Canon EOS 6D",
+    "license": "CC0 1.0",
+    "subject": "Traditional temple architecture in Singapore",
+    "provenance": "Commons documents pre-5 June 2017 Unsplash CC0 publication. Original source https://unsplash.com/photos/B0w6T0yl198 ; named photographer and Canon camera EXIF verified. Caption uses verified city name SINGAPORE rather than asserting a more specific site name."
+  }
+]

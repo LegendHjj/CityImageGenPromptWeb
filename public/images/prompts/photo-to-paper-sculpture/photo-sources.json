@@ -1,0 +1,48 @@
+[
+  {
+    "example": 1,
+    "subject": "Hallstatt waterfront and churches",
+    "author": "David Kernan",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Hallstatt_waterfront_and_churches_from_Hallst%C3%A4tter_See.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "date": "2025-08-07",
+    "camera": "Sony ILCE-7M2",
+    "provenance": "Original JPEG from Wikimedia Commons.",
+    "beforeImage": "/images/prompts/photo-to-paper-sculpture/before.jpg",
+    "afterImage": "/images/prompts/photo-to-paper-sculpture/after.jpg",
+    "beforeSHA256": "b518da7f7e353ca7b74fc48e193ea44f9e41e65db2f28528ea3c15417c4f6302",
+    "after": "Original camera photograph center-cropped and resized to the upper panel. Lower paper-scene artwork and lettering generated from the prompt with scene-specific composition guidance. The panels are assembled into an exact 50/50, 3:4 poster."
+  },
+  {
+    "example": 2,
+    "subject": "A woman walking in the dunes",
+    "author": "Denys Gromov",
+    "page": "https://www.pexels.com/photo/a-barefooted-woman-in-a-dress-walking-in-a-desert-4813562/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "date": "2020-01-15",
+    "camera": "Sony ILCE-7M3",
+    "provenance": "Camera photograph served by Pexels at 1600 pixels wide.",
+    "beforeImage": "/images/prompts/photo-to-paper-sculpture/before-2.jpg",
+    "afterImage": "/images/prompts/photo-to-paper-sculpture/after-2.jpg",
+    "beforeSHA256": "2a8ac720907f83e376be61fa8d968915ff4aff660a2bbe85d0ad3d61b00d8c8d",
+    "after": "Original camera photograph center-cropped and resized to the upper panel. Lower paper-scene artwork and lettering generated from the prompt with scene-specific composition guidance. The panels are assembled into an exact 50/50, 3:4 poster."
+  },
+  {
+    "example": 3,
+    "subject": "Mount Fuji and Chūrei-tō Pagoda",
+    "author": "Manishprabhune",
+    "page": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "date": "2016-04-17",
+    "provenance": "Original JPEG from Wikimedia Commons. The author lists the photograph as their own work.",
+    "afterLicense": "CC BY-SA 4.0",
+    "afterLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "beforeImage": "/images/prompts/photo-to-paper-sculpture/before-3.jpg",
+    "afterImage": "/images/prompts/photo-to-paper-sculpture/after-3.jpg",
+    "beforeSHA256": "5ac7bfad50b986cef672631f855bc4d01aa69a4727e5f43898b6bffee2ee304c",
+    "after": "Original camera photograph center-cropped and resized to the upper panel. Lower paper-scene artwork and lettering generated from the prompt with scene-specific composition guidance. The panels are assembled into an exact 50/50, 3:4 poster."
+  }
+]

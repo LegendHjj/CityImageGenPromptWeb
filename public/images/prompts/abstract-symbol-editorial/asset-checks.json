@@ -1,0 +1,32 @@
+[
+  {
+    "example": 1,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "nativeSHA256": "aaf58b1488fe1db59e2b5ad9efde0da35b091ee98d6a1dddee158054b631f449",
+    "webSHA256": "cd09ccef0556fa8b2d976aee90df4830a16a055fdb84c14d39ae891df5788239",
+    "webBytes": 334764
+  },
+  {
+    "example": 2,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "nativeSHA256": "9850d36b00e63579d70e27e17848c901ad5e084816326d0fbb1223abe824bbdd",
+    "webSHA256": "6504e04ca6feb5f37db854d6e8394dd8296604dbdac63e631d0caa669b7a15cb",
+    "webBytes": 451420
+  },
+  {
+    "example": 3,
+    "dimensions": [
+      1086,
+      1448
+    ],
+    "nativeSHA256": "4ac3dedfbc0753c19957699b729d2df75f0fdfedc8c5d3381bff3dfe31f55a22",
+    "webSHA256": "f7443fe7aa1e365bc6382357292493c6fce99175d852b63926b64d5ac05a7eb3",
+    "webBytes": 442212
+  }
+]

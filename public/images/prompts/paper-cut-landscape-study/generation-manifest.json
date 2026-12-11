@@ -1,0 +1,29 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-11-17",
+  "styleReference": "User attachment codex-clipboard-6b047aaa-e9dd-4d84-8c00-acea43e5c453.png; style only",
+  "sharedPrompt": "3:4 vertical image, top and bottom halves joined seamlessly, no white line or border.\nTOP: the uploaded photo, unchanged.\nBOTTOM: the same scene and composition recreated as a layered paper-cut diorama — textured cardstock, cut edges, soft shadows between layers, muted palette from the photo, cream paper background.\nUpper-left of bottom half: editorial text — large 2-line serif title matching the mood, small spaced uppercase subtitle \"LANDSCAPE STUDY / 01\", 3 keywords, one short poetic line. Minimal, premium magazine style.",
+  "examples": [
+    {
+      "example": 1,
+      "before": "before.jpg",
+      "after": "after.png",
+      "prompt": "3:4 vertical image, top and bottom halves joined seamlessly, no white line or border.\nTOP: the uploaded photo, unchanged.\nBOTTOM: the same scene and composition recreated as a layered paper-cut diorama — textured cardstock, cut edges, soft shadows between layers, muted palette from the photo, cream paper background.\nUpper-left of bottom half: editorial text — large 2-line serif title matching the mood, small spaced uppercase subtitle \"LANDSCAPE STUDY / 01\", 3 keywords, one short poetic line. Minimal, premium magazine style.\n\nMake ONE independent poster, 3:4 portrait. Source image 1 is the real photograph to use on top and reinterpret below. Source image 2 is STYLE REFERENCE ONLY; do not copy its location, brand or watermark. Equal 50/50 panels. Lower paper scene retains centered receding asphalt road, yellow centerline, mist and autumn canopy. Make fine cut cardstock foliage and layered roadside edges tactile. Upper left lower-half text on quiet cream paper: title two lines 'Autumn' / 'Passage'; subtitle 'LANDSCAPE STUDY / 01'; keywords 'AMBER / ROAD / STILLNESS'; poetic line 'The road carries autumn into silence.' Keep the road centered and recognizable while leaving text clear. No border, no watermark. Preserve the top photograph faithfully.",
+      "review": "Visually inspected: recognizable matched subject, roughly equal stacked panels, 3:4 canvas, tactile layered cardstock, upper-left two-line serif title, correct subtitle, three keywords and poetic line; no reference watermark. Photography and scene details are approximate, not pixel-identical."
+    },
+    {
+      "example": 2,
+      "before": "before-2.jpg",
+      "after": "after-2.png",
+      "prompt": "undefined\n\nCreate ONE separate 3:4 portrait poster. First input is the original camera photo to preserve in TOP 50% and reinterpret in BOTTOM 50%. Second input is style reference only, don't copy its scene, watermark or brand. Bottom: same Oirase forest stream, river flows from upper right toward lower left, mossy rocks, slim trunks and layered green canopy, rendered in tactile muted sage cardstock with soft shadows, cream paper backing. Keep photographic perspective and arrangement. Reserve quiet cream upper-left bottom space for two-line large serif title 'Oirase' / 'Whispers', subtitle 'LANDSCAPE STUDY / 01', keywords 'FOREST / WATER / STILLNESS', poetic line 'Green shadows follow the water home.' Panels touch edge to edge, no dividing stripe or margin. No watermarks.",
+      "review": "Visually inspected: recognizable matched subject, roughly equal stacked panels, 3:4 canvas, tactile layered cardstock, upper-left two-line serif title, correct subtitle, three keywords and poetic line; no reference watermark. Photography and scene details are approximate, not pixel-identical."
+    },
+    {
+      "example": 3,
+      "before": "before-3.jpg",
+      "after": "after-3.png",
+      "prompt": "3:4 vertical image, top and bottom halves joined seamlessly, no white line or border.\nTOP: the uploaded photo, unchanged.\nBOTTOM: the same scene and composition recreated as a layered paper-cut diorama — textured cardstock, cut edges, soft shadows between layers, muted palette from the photo, cream paper background.\nUpper-left of bottom half: editorial text — large 2-line serif title matching the mood, small spaced uppercase subtitle \"LANDSCAPE STUDY / 01\", 3 keywords, one short poetic line. Minimal, premium magazine style.\n\nCreate ONE independent 3:4 portrait poster, exactly equal upper and lower halves touching without a stripe. Source 1: real oak tree photograph, use it faithfully as top half; reconstruct the same huge spreading oak tree, low twisting limbs and leaf-strewn earth in bottom half as an exquisite handmade cut-paper diorama. Source 2: style only, don't use its subjects, watermark or branding. Bottom muted olive, bark brown and warm cream, physically layered leaves and branches cut from textured cardstock, small cast shadows, wide horizontal sprawling canopy recognizable. Keep original trunk and major branch arrangement, not a generic new tree. Upper-left of bottom panel: quiet cream negative space supporting large two-line serif title 'Ancient' / 'Stillness'; small spaced subtitle 'LANDSCAPE STUDY / 01'; keywords 'ROOTS / LIGHT / TIME'; poetic line 'Every branch remembers the light.' Bottom illustration should fill the scene with cream visible around canopy and text, premium restrained magazine style. No border or watermarks.",
+      "review": "Visually inspected: recognizable matched subject, roughly equal stacked panels, 3:4 canvas, tactile layered cardstock, upper-left two-line serif title, correct subtitle, three keywords and poetic line; no reference watermark. Photography and scene details are approximate, not pixel-identical."
+    }
+  ]
+}

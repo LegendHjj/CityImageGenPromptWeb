@@ -1,0 +1,35 @@
+[
+  {
+    "example": 1,
+    "author": "Toa Heftiba",
+    "date": "2017-01-12 (source publication; capture EXIF 2016-01-05)",
+    "camera": "Canon EOS 7D",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_Cabin_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mountain_Cabin_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mountain_Cabin_%28Unsplash%29.jpg/960px-Mountain_Cabin_%28Unsplash%29.jpg",
+    "provenance": "Commons records pre-5 June 2017 Unsplash CC0 publication; https://unsplash.com/photos/2GMervuSEs4 . Photographer and camera metadata verified. Source location labels are inconsistent; examples are described as a snowy alpine resort without asserting a precise location."
+  },
+  {
+    "example": 2,
+    "author": "Artem Beliaikin",
+    "date": "2018-09-26",
+    "camera": "Canon EOS 80D",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Silhouette_of_palm_trees_at_tropical_sunset_on_Bali_island._(44817340244).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Silhouette_of_palm_trees_at_tropical_sunset_on_Bali_island._%2844817340244%29.jpg",
+    "preview": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Silhouette_of_palm_trees_at_tropical_sunset_on_Bali_island._%2844817340244%29.jpg/960px-Silhouette_of_palm_trees_at_tropical_sunset_on_Bali_island._%2844817340244%29.jpg",
+    "provenance": "Flickr source https://www.flickr.com/photos/artembali/44817340244/ ; Commons FlickreviewR 2 confirmed CC0 on 2021-05-11. Photographer, camera and capture date verified. Visible scene includes palms and a shrine/parasol silhouette; no coastline is invented."
+  },
+  {
+    "example": 3,
+    "author": "Daderot",
+    "date": "2017-08-09",
+    "camera": "Sony DSC-RX100M3",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01256.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg/960px-Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg",
+    "provenance": "Own work; photographer, CC0 license and camera metadata checked. Actual source preview reused unchanged from the previous verified entry."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "example": 1,
+    "subject": "Kayaker on a river",
+    "author": "Dan Cox, U.S. Fish and Wildlife Service",
+    "license": "Public domain (PD-author)",
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaker_on_the_river.jpg",
+    "date": "Not recorded; transferred to Commons 2013-02-28",
+    "camera": "Not recorded",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before.jpg",
+    "afterImage": "/images/prompts/beyond-the-frame-editorial/after.jpg",
+    "beforeSHA256": "15c74548b609751cf4743f0b4dd7f601df6a3ac60c991536cd7703a0ad088a4f",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Upper half assembled from the original camera image, resized and center cropped to its panel. Lower artwork generated from the published prompt with scene guidance."
+  },
+  {
+    "example": 2,
+    "subject": "Cat walking beside a harbor",
+    "author": "Timothy Meinberg",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg",
+    "date": "2017-04-28",
+    "camera": "X-Pro2",
+    "beforeImage": "/images/prompts/retro-blue-decorative-print/before-3.jpg",
+    "afterImage": "/images/prompts/beyond-the-frame-editorial/after-2.jpg",
+    "beforeSHA256": "cbd61cf501a177615ada7f22e0876aa0cc864f349b3f939649d1aa514bb90896",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Upper half assembled from the original camera image, resized and center cropped to its panel. Lower artwork generated from the published prompt with scene guidance."
+  },
+  {
+    "example": 3,
+    "subject": "Broad oak tree",
+    "author": "RegalShave",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Oak_Tree.jpg",
+    "date": "2013-05-18",
+    "camera": "Canon EOS 5D Mark III",
+    "beforeImage": "/images/prompts/second-world-continuation/before-3.jpg",
+    "afterImage": "/images/prompts/beyond-the-frame-editorial/after-3.jpg",
+    "beforeSHA256": "91aa1db762d04b062fbaeb6cd0d2725615c12f42fd02cf314b093f88bd6977e2",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Upper half assembled from the original camera image, resized and center cropped to its panel. Lower artwork generated from the published prompt with scene guidance."
+  }
+]

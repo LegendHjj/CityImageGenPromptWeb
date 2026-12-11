@@ -1,0 +1,50 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "224e51fda6169ab0c231eb746fd47c7f355362c00540dc9c803038c08d75a28a",
+    "topPixelSha256": "224e51fda6169ab0c231eb746fd47c7f355362c00540dc9c803038c08d75a28a",
+    "topPixelsIdentical": true,
+    "photoOperation": "None: no crop, stretch, extension, color grading, text or resynthesis",
+    "input": "Unmodified 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "lossless WebP",
+    "bytes": 1579390
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "adfa8d9876572de19b4d54b443f0ac8f2099e226cbeb8890c40170e2b545556c",
+    "topPixelSha256": "adfa8d9876572de19b4d54b443f0ac8f2099e226cbeb8890c40170e2b545556c",
+    "topPixelsIdentical": true,
+    "photoOperation": "None: no crop, stretch, extension, color grading, text or resynthesis",
+    "input": "Unmodified 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "lossless WebP",
+    "bytes": 1147210
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "d8a0a2b3c743b217ba123c8b0cf4342c8e1e3a95a1519794e1d10883451a3774",
+    "topPixelSha256": "d8a0a2b3c743b217ba123c8b0cf4342c8e1e3a95a1519794e1d10883451a3774",
+    "topPixelsIdentical": true,
+    "photoOperation": "None: no crop, stretch, extension, color grading, text or resynthesis",
+    "input": "Unmodified 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "lossless WebP",
+    "bytes": 2121192
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 1080,
+    "height": 1920,
+    "panelHeight": 960,
+    "aspectRatio": "9:16",
+    "gapPixels": 0,
+    "nativeLowerSize": [
+      1330,
+      1182
+    ],
+    "preparedPhotoPixelSha256": "52dfa8dc3c058afcd5cfba315ae47c3f74c7ad6631293504348d6d2c6a5fd90e",
+    "topPixelSha256": "52dfa8dc3c058afcd5cfba315ae47c3f74c7ad6631293504348d6d2c6a5fd90e",
+    "topMatchesPreparedPhoto": true,
+    "originalJpegBytesUnchanged": true,
+    "originalJpegSha256": "2bad23a6faf83fced8a3a6c0164b0757d32220b79718d55e4cf87eacfca7ec03",
+    "photoOperation": "Proportional 9:8 framing recorded in photo-framing.json; no stretching, color grading or AI resynthesis",
+    "lowerOperation": "Proportional resize and sub-pixel aspect fit only",
+    "encoding": "lossless WebP",
+    "bytes": 2514182
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 1080,
+    "height": 1920,
+    "panelHeight": 960,
+    "aspectRatio": "9:16",
+    "gapPixels": 0,
+    "nativeLowerSize": [
+      1330,
+      1182
+    ],
+    "preparedPhotoPixelSha256": "9df86c56c4e2f1d12259aa96692ce1056626d1f7f04f0ccb3a8dab8dd6d93081",
+    "topPixelSha256": "9df86c56c4e2f1d12259aa96692ce1056626d1f7f04f0ccb3a8dab8dd6d93081",
+    "topMatchesPreparedPhoto": true,
+    "originalJpegBytesUnchanged": true,
+    "originalJpegSha256": "64d8e9083319676148a1dc433fd8f92d0b55ea57508074d8a4519266076f8644",
+    "photoOperation": "Proportional 9:8 framing recorded in photo-framing.json; no stretching, color grading or AI resynthesis",
+    "lowerOperation": "Proportional resize and sub-pixel aspect fit only",
+    "encoding": "lossless WebP",
+    "bytes": 2265106
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 1080,
+    "height": 1920,
+    "panelHeight": 960,
+    "aspectRatio": "9:16",
+    "gapPixels": 0,
+    "nativeLowerSize": [
+      1330,
+      1182
+    ],
+    "preparedPhotoPixelSha256": "b26a04736ce43447d9cb148aa8bced01d966aa7290476fb64a5e733642731b01",
+    "topPixelSha256": "b26a04736ce43447d9cb148aa8bced01d966aa7290476fb64a5e733642731b01",
+    "topMatchesPreparedPhoto": true,
+    "originalJpegBytesUnchanged": true,
+    "originalJpegSha256": "4e1e662a4bc8b48b1f0d5cd7e74b4dbfb8199a07ca0c8e003ad4fc183da641a7",
+    "photoOperation": "Proportional 9:8 framing recorded in photo-framing.json; no stretching, color grading or AI resynthesis",
+    "lowerOperation": "Proportional resize and sub-pixel aspect fit only",
+    "encoding": "lossless WebP",
+    "bytes": 2287004
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "method": "Visual bounds estimated from native generated PNGs, excluding caption; soft outer watercolor edges make boundaries approximate.",
+  "nativeCanvas": [
+    1536,
+    1024
+  ],
+  "examples": [
+    {
+      "example": 1,
+      "approximateBounds": [
+        490,
+        280,
+        1045,
+        668
+      ],
+      "approximateWidthPercent": 36.1
+    },
+    {
+      "example": 2,
+      "approximateBounds": [
+        510,
+        306,
+        1010,
+        670
+      ],
+      "approximateWidthPercent": 32.6
+    },
+    {
+      "example": 3,
+      "approximateBounds": [
+        472,
+        305,
+        1065,
+        684
+      ],
+      "approximateWidthPercent": 38.6
+    }
+  ]
+}

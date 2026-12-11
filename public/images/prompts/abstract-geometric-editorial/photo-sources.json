@@ -1,0 +1,23 @@
+[
+  {
+    "example": 1,
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_flower_beds_-_Longwood_Gardens_-_DSC00960.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/View_of_flower_beds_-_Longwood_Gardens_-_DSC00960.JPG",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/View_of_flower_beds_-_Longwood_Gardens_-_DSC00960.JPG/960px-View_of_flower_beds_-_Longwood_Gardens_-_DSC00960.JPG",
+    "camera": "DSC-RX100"
+  },
+  {
+    "example": 2,
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg/960px-Cat_in_a_bay_%28Unsplash%29.jpg",
+    "camera": "X-Pro2"
+  },
+  {
+    "example": 3,
+    "page": "https://commons.wikimedia.org/wiki/File:Japanese_Garden_-_Lotusland%2C_Montecito%2C_CA_-_DSC04200.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Japanese_Garden_-_Lotusland%2C_Montecito%2C_CA_-_DSC04200.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Japanese_Garden_-_Lotusland%2C_Montecito%2C_CA_-_DSC04200.jpg/960px-Japanese_Garden_-_Lotusland%2C_Montecito%2C_CA_-_DSC04200.jpg",
+    "camera": "DSC-RX100"
+  }
+]

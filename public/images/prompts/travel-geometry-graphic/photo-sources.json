@@ -1,0 +1,44 @@
+[
+  {
+    "example": 1,
+    "subject": "Amsterdam canal",
+    "author": "André Silva",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_(49000703426).jpg",
+    "date": "2019-08-08",
+    "camera": "Sony ILCE-6000",
+    "beforeImage": "/images/prompts/korean-flat-illustration/before-2.jpg",
+    "afterImage": "/images/prompts/travel-geometry-graphic/after.jpg",
+    "beforeSHA256": "1ea51c89f591be5766ecb26465a52996286fa1dbf7b10fca9df072b55fee0e6f",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  },
+  {
+    "example": 2,
+    "subject": "Belém Tower, Lisbon",
+    "author": "E.3",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_in_the_Evening.jpg",
+    "date": "2014-06-22",
+    "camera": "Apple iPhone 5",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before-3.jpg",
+    "afterImage": "/images/prompts/travel-geometry-graphic/after-2.jpg",
+    "beforeSHA256": "4e1e662a4bc8b48b1f0d5cd7e74b4dbfb8199a07ca0c8e003ad4fc183da641a7",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  },
+  {
+    "example": 3,
+    "subject": "Snowy alpine resort",
+    "author": "Toa Heftiba",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_Cabin_(Unsplash).jpg",
+    "date": "2017-01-12 (source publication; capture EXIF 2016-01-05)",
+    "camera": "Canon EOS 7D",
+    "beforeImage": "/images/prompts/impasto-miniature-landscape/before.jpg",
+    "afterImage": "/images/prompts/travel-geometry-graphic/after-3.jpg",
+    "beforeSHA256": "37fe96e6c7160789d77f2053d5d8265b534421c78ddd04613a08339dbb1ee6cd",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  }
+]

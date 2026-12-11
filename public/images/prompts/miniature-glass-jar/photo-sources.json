@@ -1,0 +1,49 @@
+[
+  {
+    "example": 1,
+    "subject": "Anse Source d’Argent, La Digue, Seychelles",
+    "author": "Svein-Magne Tunli",
+    "page": "https://commons.wikimedia.org/wiki/File:Anse_source_dagent_beach_la_digue.jpg",
+    "camera": "Canon EOS 5D Mark II",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "afterLicense": "CC BY-SA 4.0",
+    "afterLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "beforeImage": "/images/prompts/miniature-glass-jar/before.jpg",
+    "afterImage": "/images/prompts/miniature-glass-jar/after.jpg",
+    "beforeSHA256": "9cd1eb5b57fadae72f7953c2e83fca0b224d676fc9e5db6836b3cd247be72610",
+    "provenance": "Original camera JPEG obtained from the Wikimedia Commons file page.",
+    "after": "Original camera photograph resized and cropped where needed for the upper panel. The lower panel is a generated still life of a miniature jar, based on the reusable prompt and the source scene. Both panels were assembled into an exact 50/50, 3:4 cover."
+  },
+  {
+    "example": 2,
+    "subject": "Neuschwanstein Castle from Marienbrücke, Bavaria",
+    "author": "Francisco José Puentes Iglesias (Fjpuentes)",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Neuschwanstein_common.jpg",
+    "date": "2011-07-25",
+    "camera": "Nikon D7000",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "beforeImage": "/images/prompts/miniature-glass-jar/before-2.jpg",
+    "afterImage": "/images/prompts/miniature-glass-jar/after-2.jpg",
+    "beforeSHA256": "cec849749017a2317a437fc5f4a233eea529c5970cf795c747a483182bb19b74",
+    "provenance": "Original camera JPEG obtained from the Wikimedia Commons file page.",
+    "after": "Original camera photograph resized and cropped where needed for the upper panel. The lower panel is a generated still life of a miniature jar, based on the reusable prompt and the source scene. Both panels were assembled into an exact 50/50, 3:4 cover."
+  },
+  {
+    "example": 3,
+    "subject": "Kuala Lumpur skyline from Titiwangsa Lake Garden",
+    "author": "Firdaus Samsuri",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Titiwangsa_Lake_Garden_(3).jpg",
+    "date": "2022-05-09",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "afterLicense": "CC BY-SA 4.0",
+    "afterLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "beforeImage": "/images/prompts/miniature-glass-jar/before-3.jpg",
+    "afterImage": "/images/prompts/miniature-glass-jar/after-3.jpg",
+    "beforeSHA256": "a13bd3e417d4ce46f107c213c3b1eb2039e3a25f2e087524a5c4c36d2320cfa5",
+    "provenance": "Original camera JPEG obtained from the Wikimedia Commons file page.",
+    "after": "Original camera photograph resized and cropped where needed for the upper panel. The lower panel is a generated still life of a miniature jar, based on the reusable prompt and the source scene. Both panels were assembled into an exact 50/50, 3:4 cover."
+  }
+]

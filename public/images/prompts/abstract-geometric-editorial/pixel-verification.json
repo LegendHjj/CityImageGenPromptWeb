@@ -1,0 +1,47 @@
+[
+  {
+    "example": 1,
+    "file": "after.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "5dfe2a5b9e1dfd85d7bb76071ca4ec5d655afe5b5d12f48f1fe55f8be2a9250c",
+    "topPixelSha256": "5dfe2a5b9e1dfd85d7bb76071ca4ec5d655afe5b5d12f48f1fe55f8be2a9250c",
+    "topPixelsIdentical": true,
+    "input": "Uncropped 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "Lossless WebP",
+    "bytes": 1643658
+  },
+  {
+    "example": 2,
+    "file": "after-2.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "bd2b6d98745a60edc8abfcf348b7a9f50a71969b9e203adb4d399600f258404d",
+    "topPixelSha256": "bd2b6d98745a60edc8abfcf348b7a9f50a71969b9e203adb4d399600f258404d",
+    "topPixelsIdentical": true,
+    "input": "Uncropped 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "Lossless WebP",
+    "bytes": 1115874
+  },
+  {
+    "example": 3,
+    "file": "after-3.webp",
+    "width": 960,
+    "height": 1280,
+    "panelHeight": 640,
+    "aspectRatio": "3:4",
+    "gapPixels": 0,
+    "sourcePixelSha256": "a28017d15d9060dc7b9faf7894b12aee22e8897a53d7f309b241ff2cf7aa3b54",
+    "topPixelSha256": "a28017d15d9060dc7b9faf7894b12aee22e8897a53d7f309b241ff2cf7aa3b54",
+    "topPixelsIdentical": true,
+    "input": "Uncropped 960x640 Wikimedia Commons camera-photo preview",
+    "encoding": "Lossless WebP",
+    "bytes": 1642266
+  }
+]

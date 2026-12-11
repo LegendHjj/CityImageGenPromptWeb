@@ -1,0 +1,47 @@
+[
+  {
+    "example": 1,
+    "beforeDimensions": [
+      960,
+      720
+    ],
+    "afterDimensions": [
+      1024,
+      1536
+    ],
+    "encoding": "WebP quality94, native generated dimensions",
+    "bytes": 437044,
+    "upperPanel": "Generated photographic reinterpretation; not pixel-identical to the real source photo",
+    "layout": "Approx.47% photograph / 53% torn-paper relief; feathered tonal join"
+  },
+  {
+    "example": 2,
+    "beforeDimensions": [
+      960,
+      640
+    ],
+    "afterDimensions": [
+      1086,
+      1448
+    ],
+    "encoding": "WebP quality94, native generated dimensions",
+    "bytes": 580642,
+    "upperPanel": "Generated photographic reinterpretation; not pixel-identical to the real source photo",
+    "layout": "Approx.47% photograph / 53% torn-paper relief; feathered tonal join"
+  },
+  {
+    "example": 3,
+    "beforeDimensions": [
+      960,
+      640
+    ],
+    "afterDimensions": [
+      1086,
+      1448
+    ],
+    "encoding": "WebP quality94, native generated dimensions",
+    "bytes": 454696,
+    "upperPanel": "Generated photographic reinterpretation; not pixel-identical to the real source photo",
+    "layout": "Approx.47% photograph / 53% torn-paper relief; feathered tonal join"
+  }
+]

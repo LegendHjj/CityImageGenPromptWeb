@@ -1,0 +1,44 @@
+[
+  {
+    "example": 1,
+    "subject": "Himeji Castle",
+    "author": "Drivephotographer",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle.jpg",
+    "date": "2020-12-29",
+    "camera": "Xiaomi Mi 9",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before.jpg",
+    "afterImage": "/images/prompts/two-ink-architecture-emblem/after.jpg",
+    "beforeSHA256": "2bad23a6faf83fced8a3a6c0164b0757d32220b79718d55e4cf87eacfca7ec03",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  },
+  {
+    "example": 2,
+    "subject": "Tower Bridge, London",
+    "author": "Andy Li (Onthewings)",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_2025-03-15.jpg",
+    "date": "2025-03-15",
+    "camera": "Google Pixel 8 Pro",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before-2.jpg",
+    "afterImage": "/images/prompts/two-ink-architecture-emblem/after-2.jpg",
+    "beforeSHA256": "64d8e9083319676148a1dc433fd8f92d0b55ea57508074d8a4519266076f8644",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  },
+  {
+    "example": 3,
+    "subject": "Belém Tower, Lisbon",
+    "author": "E.3",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Tower_in_the_Evening.jpg",
+    "date": "2014-06-22",
+    "camera": "Apple iPhone 5",
+    "beforeImage": "/images/prompts/pastel-city-landmark/before-3.jpg",
+    "afterImage": "/images/prompts/two-ink-architecture-emblem/after-3.jpg",
+    "beforeSHA256": "4e1e662a4bc8b48b1f0d5cd7e74b4dbfb8199a07ca0c8e003ad4fc183da641a7",
+    "provenance": "Existing credited camera photograph reused byte-for-byte from its Prompt Atlas asset path. Photographer and reuse terms are recorded on the Commons source page.",
+    "after": "Illustration generated from the prompt style and the photographed subject. The graphic reinterprets details of the original scene."
+  }
+]

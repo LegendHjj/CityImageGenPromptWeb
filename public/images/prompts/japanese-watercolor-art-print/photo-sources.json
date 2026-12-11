@@ -1,0 +1,36 @@
+[
+  {
+    "example": 1,
+    "page": "https://commons.wikimedia.org/wiki/File:Morisekinoshita_Station_20261015.jpg",
+    "author": "Rarisan",
+    "license": "CC0 1.0",
+    "date": "2026-10-15",
+    "camera": "Canon EOS M200",
+    "provenance": "Own camera photograph; photographer, CC0 release and camera EXIF verified on source page.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Morisekinoshita_Station_20261015.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Morisekinoshita_Station_20261015.jpg/960px-Morisekinoshita_Station_20261015.jpg"
+  },
+  {
+    "example": 2,
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_in_a_bay_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cat_in_a_bay_%28Unsplash%29.jpg/960px-Cat_in_a_bay_%28Unsplash%29.jpg",
+    "camera": "X-Pro2",
+    "bytes": 160923,
+    "author": "Timothy Meinberg",
+    "date": "2017-04-28",
+    "license": "CC0 1.0",
+    "provenance": "Fujifilm X-Pro2 EXIF; Commons documented pre-5 June 2017 Unsplash CC0 publication."
+  },
+  {
+    "example": 3,
+    "page": "https://commons.wikimedia.org/wiki/File:Kayaker_on_the_river.jpg",
+    "author": "Dan Cox, U.S. Fish and Wildlife Service",
+    "license": "Public domain (PD-author)",
+    "date": "Not recorded; transferred to Commons 2013-02-28",
+    "camera": "Not recorded",
+    "provenance": "Photographer and agency credited on source page and embedded copyright metadata; explicit worldwide public-domain release. Invalid 1899 placeholder EXIF date is not a capture date.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kayaker_on_the_river.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kayaker_on_the_river.jpg/960px-Kayaker_on_the_river.jpg"
+  }
+]

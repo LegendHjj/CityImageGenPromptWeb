@@ -1,0 +1,65 @@
+[
+  {
+    "example": 1,
+    "originalFile": "before.jpg",
+    "originalDimensions": [
+      4000,
+      3000
+    ],
+    "cropBoxOriginalPixels": [
+      312.5,
+      0,
+      3687.5,
+      3000
+    ],
+    "outputDimensions": [
+      1080,
+      960
+    ],
+    "operation": "Centered 9:8 horizontal crop of side context only, then proportional resampling; no stretching, recoloring or resynthesis",
+    "sourceBytesSha256": "2bad23a6faf83fced8a3a6c0164b0757d32220b79718d55e4cf87eacfca7ec03",
+    "preparedTopPixelSha256": "52dfa8dc3c058afcd5cfba315ae47c3f74c7ad6631293504348d6d2c6a5fd90e"
+  },
+  {
+    "example": 2,
+    "originalFile": "before-2.jpg",
+    "originalDimensions": [
+      8160,
+      6144
+    ],
+    "cropBoxOriginalPixels": [
+      624.0,
+      0,
+      7536.0,
+      6144
+    ],
+    "outputDimensions": [
+      1080,
+      960
+    ],
+    "operation": "Centered 9:8 horizontal crop of side context only, then proportional resampling; no stretching, recoloring or resynthesis",
+    "sourceBytesSha256": "64d8e9083319676148a1dc433fd8f92d0b55ea57508074d8a4519266076f8644",
+    "preparedTopPixelSha256": "9df86c56c4e2f1d12259aa96692ce1056626d1f7f04f0ccb3a8dab8dd6d93081"
+  },
+  {
+    "example": 3,
+    "originalFile": "before-3.jpg",
+    "originalDimensions": [
+      3264,
+      2448
+    ],
+    "cropBoxOriginalPixels": [
+      255.0,
+      0,
+      3009.0,
+      2448
+    ],
+    "outputDimensions": [
+      1080,
+      960
+    ],
+    "operation": "Centered 9:8 horizontal crop of side context only, then proportional resampling; no stretching, recoloring or resynthesis",
+    "sourceBytesSha256": "4e1e662a4bc8b48b1f0d5cd7e74b4dbfb8199a07ca0c8e003ad4fc183da641a7",
+    "preparedTopPixelSha256": "b26a04736ce43447d9cb148aa8bced01d966aa7290476fb64a5e733642731b01"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "method": "Approximate four-ink-family classification of the illustrated base before photographic inset, sampled at 240x320 and assigned to the nearest suggested RGB prototype. This is a design-balance estimate, not a strict color quantization or perceptual ground truth.",
+  "prototypes": {
+    "smoky_blue": [
+      83,
+      126,
+      155
+    ],
+    "cream_yellow": [
+      242,
+      215,
+      138
+    ],
+    "sage_green": [
+      159,
+      171,
+      125
+    ],
+    "off_white": [
+      245,
+      238,
+      219
+    ]
+  },
+  "examples": [
+    {
+      "example": 1,
+      "approximateInkFamiliesPercent": {
+        "smoky_blue": 61.5,
+        "cream_yellow": 11.8,
+        "sage_green": 19.3,
+        "off_white": 7.4
+      }
+    },
+    {
+      "example": 2,
+      "approximateInkFamiliesPercent": {
+        "smoky_blue": 58.2,
+        "cream_yellow": 12.7,
+        "sage_green": 6.8,
+        "off_white": 22.3
+      }
+    },
+    {
+      "example": 3,
+      "approximateInkFamiliesPercent": {
+        "smoky_blue": 65.6,
+        "cream_yellow": 16.5,
+        "sage_green": 11.3,
+        "off_white": 6.6
+      }
+    }
+  ]
+}

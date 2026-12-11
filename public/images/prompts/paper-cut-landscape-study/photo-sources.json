@@ -1,0 +1,35 @@
+[
+  {
+    "example": 1,
+    "author": "Patrick Tomasso",
+    "camera": "Panasonic DMC-G7",
+    "date": "2016-10-18 (source page; EXIF records 2016-10-17)",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Autumn_road_(Unsplash).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Autumn_road_%28Unsplash%29.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Autumn_road_%28Unsplash%29.jpg/960px-Autumn_road_%28Unsplash%29.jpg",
+    "provenance": "Commons documents pre-5 June 2017 Unsplash CC0 publication, original source https://unsplash.com/photos/5hvn-2WW6rY ; photographer and Panasonic camera EXIF verified."
+  },
+  {
+    "example": 2,
+    "author": "Daderot",
+    "camera": "Sony DSC-RX100M3",
+    "date": "2017-08-09",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_-_Towada,_Aomori_-_DSC01256.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg/960px-Oirase_Mountain_Stream_-_Towada%2C_Aomori_-_DSC01256.jpg",
+    "provenance": "Own photograph; photographer, CC0 release and camera metadata verified."
+  },
+  {
+    "example": 3,
+    "author": "RegalShave",
+    "camera": "Canon EOS 5D Mark III",
+    "date": "2013-05-18",
+    "license": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Oak_Tree.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Royal_Oak_Tree.jpg",
+    "preview": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Royal_Oak_Tree.jpg/960px-Royal_Oak_Tree.jpg",
+    "provenance": "Pixabay file2018822 explicitly released under CC0; Commons review by Leoboudv dated 2019-02-19; camera metadata verified."
+  }
+]
