@@ -8,16 +8,7 @@ import {
   useNavigate,
   useSearchParams,
 } from "react-router-dom";
-import {
-  Search,
-  Plus,
-  X,
-  ArrowRight,
-  Columns2,
-  Images,
-  Folders,
-  Archive,
-} from "lucide-react";
+import { Layers, Search, Plus, X, ArrowRight, Columns2 } from "lucide-react";
 import { useStore } from "./Store";
 import { Gallery } from "../pages/Gallery";
 import { Empty } from "../components/Controls";
@@ -57,28 +48,35 @@ export default function App() {
       </a>
       <header className="site-header">
         <Link className="brand" to="/">
-          <img
-            className="brand-mark"
-            src={`${import.meta.env.BASE_URL}prompt-atlas-landscape.png?v=2`}
-            width={34}
-            height={34}
-            alt=""
-          />
+          <span className="brand-mark">
+            <Layers size={36} strokeWidth={1.7} />
+          </span>
           <span>Prompt Atlas</span>
         </Link>
         <nav className="primary-nav" aria-label="Main navigation">
-          <NavLink to="/" end>
-            <Images size={16} /> Gallery
+          <NavLink
+            to="/"
+            end
+            className={({ isActive }) =>
+              isActive || location.pathname.startsWith("/prompt/")
+                ? "active"
+                : ""
+            }
+          >
+            Gallery
           </NavLink>
-          <NavLink to="/collections">
-            <Folders size={16} /> Collections
-          </NavLink>
-          <NavLink to="/tools/library">
-            <Archive size={16} /> Workspace
+          <NavLink to="/collections">Collections</NavLink>
+          <NavLink
+            to="/tools/library"
+            className={({ isActive }) =>
+              isActive || location.pathname === "/tools/add" ? "active" : ""
+            }
+          >
+            Workspace
           </NavLink>
         </nav>
         <div className="search-box">
-          <Search size={17} />
+          <Search size={20} />
           <input
             ref={search}
             aria-label="Search prompts"
@@ -126,7 +124,7 @@ export default function App() {
           to="/tools/add"
           aria-label="Add prompt"
         >
-          <Plus size={17} />
+          <Plus size={19} />
           <span>Add prompt</span>
         </Link>
       </header>
@@ -153,9 +151,9 @@ export default function App() {
       </main>
       <footer className="site-footer">
         <span>Prompt Atlas</span>
-        <span>A personal archive of visual possibilities.</span>
+        <span>Image prompt library</span>
         <Link to="/tools/library">
-          Your data stays yours
+          Manage drafts and backups
           <ArrowRight size={13} />
         </Link>
       </footer>

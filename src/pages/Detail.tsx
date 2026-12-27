@@ -1,6 +1,12 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowDown, Copy } from "lucide-react";
+import {
+  ChevronLeft,
+  Copy,
+  Link as LinkIcon,
+  FileText,
+  Folder,
+} from "lucide-react";
 import { useStore } from "../app/Store";
 import { recordViewed } from "../lib/storage";
 import {
@@ -24,42 +30,61 @@ export function PromptContent({
   preview?: boolean;
 }) {
   const { personal, update, entries } = useStore();
+  const { state } = useLocation();
+  const origin: string = state?.returnTo ?? "/";
+  const [example, setExample] = useState<number>(state?.example ?? 0);
   const raw = languageText(entry.prompt, personal.language);
   const related = similarPrompts(entry, entries);
   return (
     <>
-      <div className="detail-heading">
-        <div>
-          <span className="eyebrow">Prompt study · {entry.category}</span>
-          <h1>{entry.title}</h1>
-          <p>{entry.shortDescription}</p>
-          <div className="detail-meta">
-            {entry.styles.filter(Boolean).join(" · ")}
-          </div>
-        </div>
-        {!preview && (
-          <div className="detail-shortcuts">
-            <a className="button primary" href="#prompt-text">
-              Read prompt <ArrowDown size={15} />
-            </a>
-          </div>
-        )}
-      </div>
-      <BeforeAfter entry={entry} />
-      {entry.sample && (
-        <p className="sample-note">
-          Sample entry · Both images are AI-created examples, not a documented
-          result of this exact prompt.
-        </p>
-      )}
-      {!preview && <PromptActions entry={entry} />}
-      <div className="detail-body">
-        <div>
-          <div
-            className="prompt-section-heading"
-            id={preview ? undefined : "prompt-text"}
-            tabIndex={-1}
+      {!preview && (
+        <div className="detail-nav">
+          <Link
+            className="back-link"
+            to={origin}
+            state={{ returnPrompt: entry.id, returnExample: example }}
           >
+            <ChevronLeft size={19} />
+            {origin.startsWith("/collections/")
+              ? "Back to collection"
+              : "Back to gallery"}
+          </Link>
+          <CopyButton
+            label="Copy link"
+            icon={LinkIcon}
+            text={
+              new URL(
+                `${import.meta.env.BASE_URL}prompt/${entry.slug}`,
+                location.origin,
+              ).href
+            }
+          />
+        </div>
+      )}
+      <div className="detail-heading">
+        <h1>{entry.title}</h1>
+        <p>{entry.shortDescription}</p>
+      </div>
+      <div className="detail-body">
+        <div className="viewer">
+          <BeforeAfter
+            entry={entry}
+            example={example}
+            onExampleChange={setExample}
+          />
+          {entry.sample && (
+            <p className="sample-note">
+              Sample entry · Both images are AI-created examples. They may
+              differ from the result of this exact prompt.
+            </p>
+          )}
+          {!preview && <PromptActions entry={entry} />}
+        </div>
+        <section
+          className="prompt-block"
+          id={preview ? undefined : "prompt-text"}
+        >
+          <div className="section-top">
             <h2>The prompt</h2>
             <LanguageToggle
               value={raw.language}
@@ -69,29 +94,43 @@ export function PromptContent({
           </div>
           {raw.language !== personal.language && (
             <p className="muted">
-              Showing {raw.language === "en" ? "English" : "Chinese"}; your
-              preferred language is not available.
+              Showing {raw.language === "en" ? "English" : "Chinese"} because
+              your preferred language is unavailable.
             </p>
           )}
-          <section className="prompt-block">
-            <div className="section-top">
-              <CopyButton text={raw.text} shortcut={!preview} />
-            </div>
-            <p className="prompt-text" lang={raw.language}>
-              {raw.text}
-            </p>
-          </section>
-        </div>
-        <aside className="detail-aside">
-          <Reference entry={entry} />
+          <p
+            key={raw.language}
+            className="prompt-text"
+            lang={raw.language}
+            tabIndex={0}
+          >
+            {raw.text}
+          </p>
+          <div className="reader-actions">
+            <CopyButton
+              key={raw.language}
+              text={raw.text}
+              shortcut={!preview}
+            />
+          </div>
+        </section>
+      </div>
+      <aside className="detail-aside">
+        <Reference entry={entry} />
+        <div className="aside-section">
           {entry.notes && (
-            <div className="aside-section">
-              <h3>Notes</h3>
+            <>
+              <h3>
+                <FileText size={19} /> Notes
+              </h3>
               <p>{entry.notes}</p>
-            </div>
+            </>
           )}
-          <div className="aside-section">
+          <div className="filed-under">
             <h3>Filed under</h3>
+            <p>
+              {[entry.category, ...entry.styles].filter(Boolean).join(" · ")}
+            </p>
             <div className="tags">
               {entry.tags.map((t) => (
                 <Link key={t} to={`/?search=${encodeURIComponent(t)}`}>
@@ -100,59 +139,47 @@ export function PromptContent({
               ))}
             </div>
           </div>
-          {!preview && (
-            <>
-              <div className="aside-section">
-                <h3>In your workspace</h3>
-                <p>Edit examples or start a new draft from this prompt.</p>
-                <div className="button-row">
-                  <Link className="button" to={`/tools/add?edit=${entry.slug}`}>
-                    Edit images
-                  </Link>
-                  <Link
-                    className="button"
-                    to={`/tools/add?variant=${entry.slug}`}
-                  >
-                    <Copy size={15} />
-                    Create variant
-                  </Link>
-                </div>
-              </div>
-              <label className="rating">
-                Personal rating
-                <select
-                  value={personal.items[entry.id]?.rating ?? ""}
-                  onChange={(e) =>
-                    update((p) => ({
-                      ...p,
-                      items: {
-                        ...p.items,
-                        [entry.id]: {
-                          ...p.items[entry.id],
-                          rating: e.target.value as "" | "Good" | "Excellent",
-                        },
+        </div>
+        {!preview && (
+          <div className="aside-section">
+            <h3>
+              <Folder size={19} /> In your workspace
+            </h3>
+            <p>Edit examples or start a new draft from this prompt.</p>
+            <div className="button-row">
+              <Link className="button" to={`/tools/add?edit=${entry.slug}`}>
+                Edit images
+              </Link>
+              <Link className="button" to={`/tools/add?variant=${entry.slug}`}>
+                <Copy size={15} />
+                Create variant
+              </Link>
+            </div>
+            <label className="rating">
+              Personal rating
+              <select
+                value={personal.items[entry.id]?.rating ?? ""}
+                onChange={(e) =>
+                  update((p) => ({
+                    ...p,
+                    items: {
+                      ...p.items,
+                      [entry.id]: {
+                        ...p.items[entry.id],
+                        rating: e.target.value as "" | "Good" | "Excellent",
                       },
-                    }))
-                  }
-                >
-                  <option value="">Not rated</option>
-                  <option>Good</option>
-                  <option>Excellent</option>
-                </select>
-              </label>
-              <CopyButton
-                label="Copy link"
-                text={
-                  new URL(
-                    `${import.meta.env.BASE_URL}prompt/${entry.slug}`,
-                    location.origin,
-                  ).href
+                    },
+                  }))
                 }
-              />
-            </>
-          )}
-        </aside>
-      </div>
+              >
+                <option value="">Not rated</option>
+                <option>Good</option>
+                <option>Excellent</option>
+              </select>
+            </label>
+          </div>
+        )}
+      </aside>
       {!preview && related.length > 0 && (
         <section className="related">
           <h2>Keep exploring</h2>
@@ -168,8 +195,6 @@ export function PromptContent({
 }
 export default function Detail() {
   const { slug } = useParams();
-  const { state } = useLocation();
-  const origin: string = state?.returnTo ?? "/";
   const { entries, update } = useStore();
   const entry = entries.find((p) => p.slug === slug);
   useEffect(() => {
@@ -177,19 +202,7 @@ export default function Detail() {
     window.scrollTo(0, 0);
   }, [entry?.id]);
   return entry ? (
-    <>
-      <Link
-        className="back-link"
-        to={origin}
-        state={{ returnPrompt: entry.id }}
-      >
-        <ArrowLeft size={16} />
-        {origin.startsWith("/collections/")
-          ? "Back to collection"
-          : "Back to gallery"}
-      </Link>
-      <PromptContent key={entry.id} entry={entry} />
-    </>
+    <PromptContent key={entry.id} entry={entry} />
   ) : (
     <Empty title="Prompt not found">
       <p>This link may belong to an unpublished draft.</p>

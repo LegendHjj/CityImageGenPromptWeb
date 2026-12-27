@@ -3,12 +3,11 @@ import { Link, useLocation } from "react-router-dom";
 import {
   Heart,
   Bookmark,
-  Check,
+  CircleCheck,
   Columns2,
-  ChevronDown,
+  FolderPlus,
   ChevronLeft,
   ChevronRight,
-  Layers2,
 } from "lucide-react";
 import { useStore } from "../app/Store";
 import { imagePairs, languageText, type PromptEntry } from "../lib/core";
@@ -16,12 +15,35 @@ import { toggleItem } from "../lib/storage";
 import { ImagePair } from "./Images";
 import { CopyButton } from "./Controls";
 import { CollectionPicker } from "./CollectionPicker";
+function FavoriteButton({ id, compact }: { id: string; compact: boolean }) {
+  const { personal, update } = useStore();
+  const favorite = !!personal.items[id]?.favorite;
+  return (
+    <button
+      className={compact ? "icon-button" : "button"}
+      type="button"
+      aria-label="Favorite"
+      title={favorite ? "Remove from favorites" : "Add to favorites"}
+      aria-pressed={favorite}
+      onClick={() => update((p) => toggleItem(p, id, "favorite"))}
+    >
+      <Heart
+        size={compact ? 21 : 18}
+        fill={favorite ? "currentColor" : "none"}
+      />
+      {!compact && "Favorite"}
+    </button>
+  );
+}
+
 export function PromptActions({
   entry,
   compact = false,
+  children,
 }: {
   entry: PromptEntry;
   compact?: boolean;
+  children?: React.ReactNode;
 }) {
   const { personal, update, notify } = useStore();
   const item = personal.items[entry.id] ?? {};
@@ -33,7 +55,7 @@ export function PromptActions({
       {(
         [
           { key: "want", label: "Want to try", Icon: Bookmark },
-          { key: "tried", label: "Tried", Icon: Check },
+          { key: "tried", label: "Tried", Icon: CircleCheck },
         ] as const
       ).map(({ key, label, Icon }) => (
         <button
@@ -52,33 +74,26 @@ export function PromptActions({
   );
   return (
     <div className={`prompt-actions ${compact ? "compact-actions" : ""}`}>
-      <button
-        className={compact ? "icon-button" : "button"}
-        type="button"
-        aria-label="Favorite"
-        title="Favorite"
-        aria-pressed={!!item.favorite}
-        onClick={() => update((p) => toggleItem(p, entry.id, "favorite"))}
-      >
-        <Heart size={16} fill={item.favorite ? "currentColor" : "none"} />
-        {!compact && "Favorite"}
-      </button>
+      {children}
+      {!compact && <FavoriteButton id={entry.id} compact={false} />}
       {compact ? (
         <button
-          className="card-tool"
+          className="icon-button organize"
+          aria-label="Organize"
+          title="Organize and add to collection"
           type="button"
           aria-expanded={organizing}
           aria-controls={optionsId}
           onClick={() => setOrganizing(!organizing)}
         >
-          Organize <ChevronDown size={13} />
+          <FolderPlus size={20} />
         </button>
       ) : (
         organizeActions
       )}
       <button
         type="button"
-        className={compact ? "card-tool" : "button"}
+        className={compact ? "icon-button" : "button"}
         title="Select for comparison"
         aria-label="Select for comparison"
         aria-pressed={selected}
@@ -97,14 +112,11 @@ export function PromptActions({
           }));
         }}
       >
-        <Columns2 size={16} />
-        Compare
+        <Columns2 size={compact ? 20 : 18} />
+        {!compact && "Compare"}
       </button>
       {compact && (
-        <CopyButton
-          shortLabel="Copy"
-          text={languageText(entry.prompt, personal.language).text}
-        />
+        <CopyButton text={languageText(entry.prompt, personal.language).text} />
       )}
       {compact && (
         <div className="organize-actions" id={optionsId} hidden={!organizing}>
@@ -117,11 +129,13 @@ export function PromptActions({
 export function PromptCard({
   entry,
   preview = false,
+  initialExample = 0,
 }: {
   entry: PromptEntry;
   preview?: boolean;
+  initialExample?: number;
 }) {
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(initialExample);
   const location = useLocation();
   const returnTo =
     location.pathname === "/" || location.pathname.startsWith("/collections/")
@@ -129,80 +143,77 @@ export function PromptCard({
       : undefined;
   const pairs = imagePairs(entry);
   const current = Math.min(index, pairs.length - 1);
+  const link = {
+    to: `/prompt/${entry.slug}`,
+    state: { returnTo, example: current },
+  };
+  const images = (
+    <ImagePair entry={entry} pair={pairs[current]} thumbnail={!preview} />
+  );
+  const navigation = pairs.length > 1 && (
+    <div className="card-example-nav">
+      <button
+        type="button"
+        aria-label={`Previous example for ${entry.title}`}
+        onClick={() => setIndex((current + pairs.length - 1) % pairs.length)}
+      >
+        <ChevronLeft size={17} />
+      </button>
+      <span
+        aria-live="polite"
+        aria-label={`Example ${current + 1} of ${pairs.length}`}
+      >
+        {current + 1} / {pairs.length}
+      </span>
+      <button
+        type="button"
+        aria-label={`Next example for ${entry.title}`}
+        onClick={() => setIndex((current + 1) % pairs.length)}
+      >
+        <ChevronRight size={17} />
+      </button>
+    </div>
+  );
   return (
     <article className="prompt-card" data-testid="prompt-card">
       <div className="card-visual">
         {preview ? (
-          <ImagePair entry={entry} pair={pairs[current]} />
+          images
         ) : (
           <Link
             className="card-image-link"
-            to={`/prompt/${entry.slug}`}
-            state={{ returnTo }}
+            {...link}
             aria-label={`View ${entry.title}`}
           >
-            <ImagePair entry={entry} pair={pairs[current]} />
+            {images}
           </Link>
         )}
       </div>
-      <div className="card-index-row">
-        <span className="card-category">
-          <Layers2 size={12} />
-          {entry.category}
-        </span>
-        {pairs.length > 1 && (
-          <div className="card-example-nav">
-            <button
-              type="button"
-              aria-label={`Previous example for ${entry.title}`}
-              onClick={() =>
-                setIndex((current + pairs.length - 1) % pairs.length)
-              }
-            >
-              <ChevronLeft size={17} />
-            </button>
-            <span
-              aria-live="polite"
-              aria-label={`Example ${current + 1} of ${pairs.length}`}
-            >
-              {current + 1} / {pairs.length}
-            </span>
-            <button
-              type="button"
-              aria-label={`Next example for ${entry.title}`}
-              onClick={() => setIndex((current + 1) % pairs.length)}
-            >
-              <ChevronRight size={17} />
-            </button>
-          </div>
-        )}
-      </div>
       <div className="card-heading">
-        <h2>
-          {preview ? (
-            entry.title
-          ) : (
-            <Link
-              id={`card-${entry.id}`}
-              to={`/prompt/${entry.slug}`}
-              state={{ returnTo }}
-            >
-              {entry.title}
-            </Link>
-          )}
-        </h2>
+        <div>
+          <h2>
+            {preview ? (
+              entry.title
+            ) : (
+              <Link id={`card-${entry.id}`} {...link}>
+                {entry.title}
+              </Link>
+            )}
+          </h2>
+          <p className="card-meta">
+            {entry.styles.slice(0, 2).join(" · ") || entry.category}
+            {entry.sample && " · Sample"}
+          </p>
+        </div>
+        {!preview && <FavoriteButton id={entry.id} compact />}
       </div>
-      <p className="card-description">
-        {entry.shortDescription || entry.category}
-      </p>
-      <div className="card-meta">
-        <span>{entry.styles.slice(0, 2).join(" · ")}</span>
-        <span className="language-badge">
-          {entry.languages.map((l) => (l === "en" ? "EN" : "中文")).join(" / ")}
-        </span>
-        {entry.sample && <span className="sample-label">Sample</span>}
-      </div>
-      {!preview && <PromptActions entry={entry} compact />}
+      {preview ? (
+        navigation
+      ) : (
+        <PromptActions entry={entry} compact>
+          {navigation}
+        </PromptActions>
+      )}
     </article>
   );
 }

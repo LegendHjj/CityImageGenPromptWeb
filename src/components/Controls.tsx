@@ -4,12 +4,14 @@ import { referenceSchema, type Language, type PromptEntry } from "../lib/core";
 export function CopyButton({
   text,
   label = "Copy prompt",
+  icon: Icon = Copy,
   shortLabel,
   compact = false,
   shortcut = false,
 }: {
   text: string;
   label?: string;
+  icon?: typeof Copy;
   shortLabel?: string;
   compact?: boolean;
   shortcut?: boolean;
@@ -58,7 +60,7 @@ export function CopyButton({
         title={label}
         aria-label={state === "Copied" ? "Copied" : label}
       >
-        {state === "Copied" ? <Check size={16} /> : <Copy size={16} />}
+        {state === "Copied" ? <Check size={18} /> : <Icon size={18} />}
         <span className={compact ? "sr-only" : ""}>
           {state === "Copied" ? "Copied" : (shortLabel ?? label)}
         </span>
