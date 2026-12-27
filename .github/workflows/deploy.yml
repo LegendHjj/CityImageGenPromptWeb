@@ -23,14 +23,9 @@ jobs:
       - run: npm run test:e2e
       - uses: actions/configure-pages@v5
       - name: Build for GitHub Pages
-        run: |
-          REPO_NAME="${GITHUB_REPOSITORY#*/}"
-          if [[ "$REPO_NAME" == *.github.io ]]; then
-            export VITE_BASE_PATH="/"
-          else
-            export VITE_BASE_PATH="/$REPO_NAME/"
-          fi
-          npm run build
+        env:
+          VITE_BASE_PATH: '/'
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
